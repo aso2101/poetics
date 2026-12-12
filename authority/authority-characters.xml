@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Characters (authority file)</title></titleStmt>
+      <publicationStmt><p>Working authority file for the Māyurāja edition (draft). Dramatis personae and epic/mythological figures as they occur in the plays quoted in the texts. Keys are referred to as c:KEY (see authority-prefixdef.xml). Distinct from authority-persons.xml, which holds real persons: Bharata the prince is c:Bharata, Bharata the muni is p:Bharata.</p></publicationStmt>
+      <sourceDesc><p>Built from the named-entity pass over the Nāṭyadarpaṇa (natyadarpana-entities-all.tsv); notes are provisional and unverified. Keys may be renamed later provided every reference is updated together with the entry xml:id.</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <listPerson>
+      <person xml:id="Abhimanyu">
+        <persName>Abhimanyu</persName>
+      </person>
+      <person xml:id="Ahalyā">
+        <persName>Ahalyā</persName>
+        <note>Śakra/Indra and Ahalyā</note>
+      </person>
+      <person xml:id="Arjuna">
+        <persName>Arjuna</persName>
+        <note>Pārtha = Arjuna (compound pārthādīnām); Arjuna (plural, in verse)</note>
+      </person>
+      <person xml:id="Aśvatthāman">
+        <persName>Aśvatthāman</persName>
+      </person>
+      <person xml:id="Aṅgada">
+        <persName>Aṅgada</persName>
+      </person>
+      <person xml:id="Bhagadatta">
+        <persName>Bhagadatta</persName>
+        <note>Bhagadatta (in Prakrit quote; also fn55-1)</note>
+      </person>
+      <person xml:id="Bharata">
+        <persName>Bharata</persName>
+        <note>Bharata the prince (NOT the muni); Bharata, Rāma's brother (character, NOT p:Bharata)</note>
+      </person>
+      <person xml:id="Bhāmaṇḍala">
+        <persName>Bhāmaṇḍala</persName>
+        <note>Bhāmaṇḍala (character)</note>
+      </person>
+      <person xml:id="Bhānumatī">
+        <persName>Bhānumatī</persName>
+        <note>Bhānumatī (VēSaṁ); Vēṇīsaṁhāra</note>
+      </person>
+      <person xml:id="Bhīma">
+        <persName>Bhīma</persName>
+        <note>Bhīma, Arjuna, Duryōdhana; Bhīmasēna (VēSaṁ)</note>
+      </person>
+      <person xml:id="Bhīṣma">
+        <persName>Bhīṣma</persName>
+        <note>Bhīṣma (as son of Śantanu); Vēṇīsaṁhāra</note>
+      </person>
+      <person xml:id="Bhūriśravas">
+        <persName>Bhūriśravas</persName>
+        <note>Bhūriśravas (Mahābhārata)</note>
+      </person>
+      <person xml:id="Bābhravya">
+        <persName>Bābhravya</persName>
+        <note>Bābhravya (Ratnāvalī); Ratnāvalī</note>
+      </person>
+      <person xml:id="Candanadāsa">
+        <persName>Candanadāsa</persName>
+      </person>
+      <person xml:id="Candragupta">
+        <persName>Candragupta</persName>
+        <note>Candragupta; also nanda-kula; Candragupta (DēvīCa)</note>
+      </person>
+      <person xml:id="Candrakētu">
+        <persName>Candrakētu</persName>
+        <note>Candrakētu (Anaṅgasēnāharinandin)</note>
+      </person>
+      <person xml:id="Citrasēna">
+        <persName>Citrasēna</persName>
+        <note>Citrasēna (gandharva)</note>
+      </person>
+      <person xml:id="Cārudatta">
+        <persName>Cārudatta</persName>
+        <note>Cārudatta (Mr̥ccha); Cārudatta (Mr̥cchakaṭika)</note>
+      </person>
+      <person xml:id="Cārvāka">
+        <persName>Cārvāka</persName>
+        <note>Cārvāka the rakṣas (Vēṇīsaṁhāra)</note>
+      </person>
+      <person xml:id="Cāṇakya">
+        <persName>Cāṇakya</persName>
+        <note>Cāṇakya as Viṣṇugupta</note>
+      </person>
+      <person xml:id="Damayantī">
+        <persName>Damayantī</persName>
+        <note>Damayantī (Prakrit); Vanamālā character</note>
+      </person>
+      <person xml:id="Daśaratha">
+        <persName>Daśaratha</persName>
+      </person>
+      <person xml:id="Dhruvadēvī">
+        <persName>Dhruvadēvī</persName>
+      </person>
+      <person xml:id="Dhr̥tarāṣṭra">
+        <persName>Dhr̥tarāṣṭra</persName>
+        <note>Pāṇḍu + Dhr̥tarāṣṭra</note>
+      </person>
+      <person xml:id="Dhr̥ṣṭadyumna">
+        <persName>Dhr̥ṣṭadyumna</persName>
+        <note>Dhr̥ṣṭadyumna (fn55-2)</note>
+      </person>
+      <person xml:id="Draupadī">
+        <persName>Draupadī</persName>
+        <note>Draupadī as Kr̥ṣṇā (verse); Mahābhārata</note>
+      </person>
+      <person xml:id="Drupada">
+        <persName>Drupada</persName>
+      </person>
+      <person xml:id="Drōṇa">
+        <persName>Drōṇa</persName>
+        <note>Drōṇa (fn55-2); Drōṇa (in verse)</note>
+      </person>
+      <person xml:id="Dummuha">
+        <persName>Dummuha</persName>
+        <note>Durmukha (Uttararāmacarita), Prakrit</note>
+      </person>
+      <person xml:id="Durvāsas">
+        <persName>Durvāsas</persName>
+      </person>
+      <person xml:id="Duryōdhana">
+        <persName>Duryōdhana</persName>
+        <note>Suyōdhana/Duryōdhana; Suyōdhana = Duryōdhana</note>
+      </person>
+      <person xml:id="Duḥśāsana">
+        <persName>Duḥśāsana</persName>
+      </person>
+      <person xml:id="Duṣyanta">
+        <persName>Duṣyanta</persName>
+        <note>Duṣyanta (corrupt spelling)</note>
+      </person>
+      <person xml:id="Dāruṇikā">
+        <persName>Dāruṇikā</persName>
+      </person>
+      <person xml:id="Garuḍa">
+        <persName>Garuḍa</persName>
+        <note>Vainatēya; Garuḍa (Nāgānanda)</note>
+      </person>
+      <person xml:id="Gaurī">
+        <persName>Gaurī</persName>
+        <note>Gaurī, deity in Nāgānanda</note>
+      </person>
+      <person xml:id="Gautama">
+        <persName>Gautama</persName>
+        <note>Gautama (vidūṣaka, Mālavikā)</note>
+      </person>
+      <person xml:id="Gaṇadāsa">
+        <persName>Gaṇadāsa</persName>
+      </person>
+      <person xml:id="Guptamantra">
+        <persName>Guptamantra</persName>
+        <note>Guptamantra (character in Yādavābhyudaya)</note>
+      </person>
+      <person xml:id="Hanūmat">
+        <persName>Hanūmat</persName>
+        <note>Hanūmat (in compound kr̥takahanūmat-; exact string starts mid-compound)</note>
+      </person>
+      <person xml:id="Harinandin">
+        <persName>Harinandin</persName>
+        <note>Harinandin (hero)</note>
+      </person>
+      <person xml:id="Hariścandra">
+        <persName>Hariścandra</persName>
+      </person>
+      <person xml:id="Hayagrīva">
+        <persName>Hayagrīva</persName>
+        <note>Hayagrīvavadha</note>
+      </person>
+      <person xml:id="Indrajit">
+        <persName>Indrajit</persName>
+      </person>
+      <person xml:id="Indulēkhā">
+        <persName>Indulēkhā</persName>
+      </person>
+      <person xml:id="Janaka">
+        <persName>Janaka</persName>
+        <note>Janaka(s)</note>
+      </person>
+      <person xml:id="Jarāsandha">
+        <persName>Jarāsandha</persName>
+      </person>
+      <person xml:id="Jayadratha">
+        <persName>Jayadratha</persName>
+      </person>
+      <person xml:id="Jaṭāyuḥ">
+        <persName>Jaṭāyu</persName>
+        <note>Jaṭāyu, Hanūmat, Aṅgada; Jaṭāyus</note>
+      </person>
+      <person xml:id="Jīmūtavāhana">
+        <persName>Jīmūtavāhana</persName>
+        <note>hero of Nāgānanda</note>
+      </person>
+      <person xml:id="Kaikēyī">
+        <persName>Kaikēyī</persName>
+      </person>
+      <person xml:id="Kalahaṁsa">
+        <persName>Kalahaṁsa</persName>
+        <note>Kalahaṁsa (Nalavilāsa)</note>
+      </person>
+      <person xml:id="Kapiñjala">
+        <persName>Kapiñjala</persName>
+        <note>Kapiñjala (Satyahariścandra)</note>
+      </person>
+      <person xml:id="Karṇa">
+        <persName>Karṇa</persName>
+        <note>Karṇa + Aśvatthāman</note>
+      </person>
+      <person xml:id="Kauśalikā">
+        <persName>Kauśalikā</persName>
+        <note>Kauśalikā, heroine</note>
+      </person>
+      <person xml:id="Kaṁsa">
+        <persName>Kaṁsa</persName>
+        <note>Kaṁsa (Bālikāvañcitaka)</note>
+      </person>
+      <person xml:id="Khara">
+        <persName>Khara</persName>
+        <note>Khara, Dūṣaṇa, Triśiras; Khara, in Udāttarāghava verse (speaker Rāvaṇa/Śūrpaṇakhā's brother)</note>
+      </person>
+      <person xml:id="Kr̥ṣṇa">
+        <persName>Kr̥ṣṇa</persName>
+        <note>Vāsudēva = Kr̥ṣṇa; Vasudēva</note>
+      </person>
+      <person xml:id="Kumbhakarṇa">
+        <persName>Kumbhakarṇa</persName>
+      </person>
+      <person xml:id="Kumāracandragupta">
+        <persName>Kumāracandragupta</persName>
+        <note>Candragupta (DēvīCa), split "kumāracandra / guptasya"; Candragupta II in Devīcandragupta</note>
+      </person>
+      <person xml:id="Kuntala">
+        <persName>Kuntala</persName>
+        <note>Kuntala (Satyahariścandra)</note>
+      </person>
+      <person xml:id="Kāñcanamālā">
+        <persName>Kāñcanamālā</persName>
+      </person>
+      <person xml:id="Kīcaka">
+        <persName>Kīcaka</persName>
+        <note>Kīcaka (verse)</note>
+      </person>
+      <person xml:id="Lakṣmaṇa">
+        <persName>Lakṣmaṇa</persName>
+        <note>Lakṣmaṇa (Kr̥tyārāvaṇa); Kr̥tyārāvaṇa</note>
+      </person>
+      <person xml:id="Lambastanī">
+        <persName>Lambastanī</persName>
+        <note>Lambastanī (Nalavilāsa)</note>
+      </person>
+      <person xml:id="Lava">
+        <persName>Lava</persName>
+      </person>
+      <person xml:id="Lavaṅgikā">
+        <persName>Lavaṅgikā</persName>
+      </person>
+      <person xml:id="Lōmapāda">
+        <persName>Lōmapāda</persName>
+      </person>
+      <person xml:id="Mahāśvētā">
+        <persName>Mahāśvētā</persName>
+        <note>Kādambarī character</note>
+      </person>
+      <person xml:id="Makaranda">
+        <persName>Makaranda</persName>
+        <note>Mallikāmakaranda hero (speaker of verse)</note>
+      </person>
+      <person xml:id="Makarikā">
+        <persName>Makarikā</persName>
+      </person>
+      <person xml:id="Malayavatī">
+        <persName>Malayavatī</persName>
+        <note>Nāgānanda heroine</note>
+      </person>
+      <person xml:id="Mandōdarī">
+        <persName>Mandōdarī</persName>
+      </person>
+      <person xml:id="Mr̥gāṅka">
+        <persName>Mr̥gāṅka</persName>
+        <note>Mr̥gāṅka (Rōhiṇīmr̥gāṅka)</note>
+      </person>
+      <person xml:id="Mādhava">
+        <persName>Mādhava</persName>
+        <note>Mālatī + Mādhava (compound)</note>
+      </person>
+      <person xml:id="Mādhavasēnā">
+        <persName>Mādhavasēnā</persName>
+        <note>Mādhavasēnā (Dēvīcandragupta); Mādhavasēnā (DēvīCa)</note>
+      </person>
+      <person xml:id="Mādhavya">
+        <persName>Mādhavya</persName>
+        <note>Mādhavī (heroine)</note>
+      </person>
+      <person xml:id="Mālatī">
+        <persName>Mālatī</persName>
+        <note>Mālatī (Mālatīmādhava)</note>
+      </person>
+      <person xml:id="Mālavikā">
+        <persName>Mālavikā</persName>
+        <note>Mālavikā (corrupt mālatī/mālativikā)</note>
+      </person>
+      <person xml:id="Mārīca">
+        <persName>Mārīca</persName>
+      </person>
+      <person xml:id="Mūladēva">
+        <persName>Mūladēva</persName>
+        <note>Mūladēva (stock rogue hero)</note>
+      </person>
+      <person xml:id="Nala">
+        <persName>Nala</persName>
+        <note>Nala (Vidhivilasita)</note>
+      </person>
+      <person xml:id="Nandayantī">
+        <persName>Nandayantī</persName>
+        <note>Nandayantī (PuṣpaDū)</note>
+      </person>
+      <person xml:id="Nipuṇikā">
+        <persName>Nipuṇikā</persName>
+        <note>Nipuṇikā (Mālavikāgnimitra)</note>
+      </person>
+      <person xml:id="Nārada">
+        <persName>Nārada</persName>
+        <note>Nārada (Yādavābhyudaya); Nārada (Bālikāvañcitaka prologue)</note>
+      </person>
+      <person xml:id="Padmāvatī">
+        <persName>Padmāvatī</persName>
+      </person>
+      <person xml:id="Paraśurāma">
+        <persName>Paraśurāma</persName>
+        <note>Paraśurāma (Mahāvīracarita)</note>
+      </person>
+      <person xml:id="Pradyumna">
+        <persName>Pradyumna</persName>
+        <note>Pradyumna (deity, Prakrit; Skt. fn67-1 pradyumnam)</note>
+      </person>
+      <person xml:id="Purūravas">
+        <persName>Purūravas</persName>
+        <note>Purūravas (Vikramōrvaśīya? verse kvākāryaṁ śaśalakṣmaṇaḥ; work not named)</note>
+      </person>
+      <person xml:id="Puṣpalaka">
+        <persName>Puṣpalaka</persName>
+      </person>
+      <person xml:id="Pālaka">
+        <persName>Pālaka</persName>
+        <note>Pālaka (Mr̥ccha)</note>
+      </person>
+      <person xml:id="Pāṇḍava">
+        <persName>Pāṇḍava</persName>
+        <note>Pāṇḍu; Yudhiṣṭhira (epithet, vocative)</note>
+      </person>
+      <person xml:id="Ratnāvalī">
+        <persName>Ratnāvalī</persName>
+        <note>Ratnāvalī (heroine); Ratnāvalī (character)</note>
+      </person>
+      <person xml:id="Riṣṭāsura">
+        <persName>Riṣṭāsura</persName>
+        <note>Ariṣṭāsura, demon slain by Kr̥ṣṇa</note>
+      </person>
+      <person xml:id="Rukmiṇī">
+        <persName>Rukmiṇī</persName>
+        <note>Rukmiṇī (Yādavābhyudaya)</note>
+      </person>
+      <person xml:id="Rumaṇvān">
+        <persName>Rumaṇvān</persName>
+        <note>Rumaṇvat (also fn rumaṇvanmiśraiḥ, l.501 rumaṇvāvan); Rumaṇvat</note>
+      </person>
+      <person xml:id="Rādhā">
+        <persName>Rādhā</persName>
+        <note>Rādhā (Karṇa's foster-mother); Rādhā (verse)</note>
+      </person>
+      <person xml:id="Rākṣasa">
+        <persName>Rākṣasa</persName>
+        <note>Rākṣasa (minister); Rākṣasa (minister, Mudrārākṣasa)</note>
+      </person>
+      <person xml:id="Rāma">
+        <persName>Rāma</persName>
+        <note>Rāma as exemplary hero; plays on Rāma</note>
+      </person>
+      <person xml:id="Rāmagupta">
+        <persName>Rāmagupta</persName>
+      </person>
+      <person xml:id="Rāvaṇa">
+        <persName>Rāvaṇa</persName>
+        <note>Daśakandhara = Rāvaṇa (fem. adj. form); Paulastya = Rāvaṇa</note>
+      </person>
+      <person xml:id="Rōhitāśva">
+        <persName>Rōhitāśva</persName>
+      </person>
+      <person xml:id="Sahadēva">
+        <persName>Sahadēva</persName>
+      </person>
+      <person xml:id="Sahasrārjuna">
+        <persName>Sahasrārjuna</persName>
+        <note>Sahasrārjuna/Kārtavīrya</note>
+      </person>
+      <person xml:id="Sambhramaka">
+        <persName>Sambhramaka</persName>
+      </person>
+      <person xml:id="Samudradatta">
+        <persName>Samudradatta</persName>
+        <note>Samudradatta (Puṣpadūṣitaka); Samudradatta (PuṣpaDū)</note>
+      </person>
+      <person xml:id="Samudravijaya">
+        <persName>Samudravijaya</persName>
+      </person>
+      <person xml:id="Sindhurāja">
+        <persName>Sindhurāja</persName>
+        <note>Jayadratha</note>
+      </person>
+      <person xml:id="Sugrīva">
+        <persName>Sugrīva</persName>
+      </person>
+      <person xml:id="Sumantra">
+        <persName>Sumantra</persName>
+      </person>
+      <person xml:id="Sundaraka">
+        <persName>Sundaraka</persName>
+        <note>Sundaraka (Vēṇīsaṁhāra)</note>
+      </person>
+      <person xml:id="Susaṅgatā">
+        <persName>Susaṅgatā</persName>
+        <note>Susaṅgatā (Ratnāvalī)</note>
+      </person>
+      <person xml:id="Sāgarabuddhi">
+        <persName>Sāgarabuddhi</persName>
+        <note>Sāgarabuddhi (character in Rāghavābhyudaya)</note>
+      </person>
+      <person xml:id="Sāgarikā">
+        <persName>Sāgarikā</persName>
+        <note>Sāgarikā (Ratnāvalī); Ratnāvalī</note>
+      </person>
+      <person xml:id="Sītā">
+        <persName>Sītā</persName>
+        <note>Vaidēhī = Sītā; Kr̥tyārāvaṇa</note>
+      </person>
+      <person xml:id="Sūryahāsa">
+        <persName>Sūryahāsa</persName>
+        <note>Sūryahāsa (character)</note>
+      </person>
+      <person xml:id="Trijaṭā">
+        <persName>Trijaṭā</persName>
+      </person>
+      <person xml:id="Udayana">
+        <persName>Udayana</persName>
+        <note>Udayana in quoted phrase (source not named)</note>
+      </person>
+      <person xml:id="Umā">
+        <persName>Umā</persName>
+        <note>Umā and Śiva (Kumārasambhava)</note>
+      </person>
+      <person xml:id="Urvaśī">
+        <persName>Urvaśī</persName>
+        <note>Urvaśī (sandhi yathā+urvaśī); divine heroine of Vikramōrvaśīya; Urvaśī (Vikramōrvaśīya, not named)</note>
+      </person>
+      <person xml:id="Vaiśampāyana">
+        <persName>Vaiśampāyana</persName>
+        <note>Kādambarī character</note>
+      </person>
+      <person xml:id="Varāhatuṇḍa">
+        <persName>Varāhatuṇḍa</persName>
+        <note>Varāhatuṇḍa, Rāvaṇa's door-keeper (Raghuvilāsa)</note>
+      </person>
+      <person xml:id="Vasantaka">
+        <persName>Vasantaka</persName>
+        <note>Vasantaka (vidūṣaka, Ratnāvalī)</note>
+      </person>
+      <person xml:id="Vasantasēnā">
+        <persName>Vasantasēnā</persName>
+        <note>Vasantasēnā (Mr̥ccha); Vasantasēnā (Mr̥cchakaṭika)</note>
+      </person>
+      <person xml:id="Vasiṣṭha">
+        <persName>Vasiṣṭha</persName>
+        <note>Vasiṣṭha, Viśvāmitra</note>
+      </person>
+      <person xml:id="Vasubhūti">
+        <persName>Vasubhūti</persName>
+        <note>Vasubhūti (SatyaHa)</note>
+      </person>
+      <person xml:id="Vatsarāja">
+        <persName>Vatsarāja</persName>
+        <note>Udayana (Ratnāvalī/Tāpasavatsarāja hero); Vatsarāja Udayana</note>
+      </person>
+      <person xml:id="Vibhīṣaṇa">
+        <persName>Vibhīṣaṇa</persName>
+        <note>Bibhīṣaṇa; Vibhīṣaṇa (verse)</note>
+      </person>
+      <person xml:id="Vicitravīrya">
+        <persName>Vicitravīrya</persName>
+      </person>
+      <person xml:id="Vijaya">
+        <persName>Vijaya</persName>
+        <note>Vijaya (MuRā)</note>
+      </person>
+      <person xml:id="Vinītaka">
+        <persName>Vinītaka</persName>
+      </person>
+      <person xml:id="Virādha">
+        <persName>Virādha</persName>
+      </person>
+      <person xml:id="Virāṭa">
+        <persName>Virāṭa</persName>
+      </person>
+      <person xml:id="Viśvāmitra">
+        <persName>Viśvāmitra</persName>
+        <note>Viśvāmitra in Anargharāghava</note>
+      </person>
+      <person xml:id="Vālin">
+        <persName>Vālin</persName>
+        <note>Aṅgada (as son of Vālin)</note>
+      </person>
+      <person xml:id="Vālmīki">
+        <persName>Vālmīki</persName>
+        <note>Vālmīki as character in Kundamālā (not as author)</note>
+      </person>
+      <person xml:id="Vāsantikā">
+        <persName>Vāsantikā</persName>
+      </person>
+      <person xml:id="Vāsavadattā">
+        <persName>Vāsavadattā</persName>
+        <note>Vāsavadattā, Udayana's queen; Vāsavadattā (Ratnā)</note>
+      </person>
+      <person xml:id="Yaugandharāyaṇa">
+        <persName>Yaugandharāyaṇa</persName>
+        <note>Yaugandharāyaṇa (Ratnā)</note>
+      </person>
+      <person xml:id="Yudhiṣṭhira">
+        <persName>Yudhiṣṭhira</persName>
+        <note>example hero</note>
+      </person>
+      <person xml:id="Yudhājit">
+        <persName>Yudhājit</persName>
+      </person>
+      <person xml:id="Āryaka">
+        <persName>Āryaka</persName>
+        <note>Āryaka (Mr̥ccha)</note>
+      </person>
+      <person xml:id="Śakuntalā">
+        <persName>Śakuntalā</persName>
+      </person>
+      <person xml:id="Śalya">
+        <persName>Śalya</persName>
+      </person>
+      <person xml:id="Śatānanda">
+        <persName>Śatānanda</persName>
+        <note>Śatānanda, Janaka, Paraśurāma</note>
+      </person>
+      <person xml:id="Śaṅkhacūḍa">
+        <persName>Śaṅkhacūḍa</persName>
+      </person>
+      <person xml:id="Śārvalika">
+        <persName>Śārvalika</persName>
+        <note>Śarvilaka (Mr̥ccha)</note>
+      </person>
+      <person xml:id="Śēkhara">
+        <persName>Śēkhara</persName>
+      </person>
+      <person xml:id="Śūrpaṇakhā">
+        <persName>Śūrpaṇakhā</persName>
+        <note>Śūrpaṇakhā (sic sū-)</note>
+      </person>
+    </listPerson>
+  </body></text>
+</TEI>

@@ -1,0 +1,9 @@
+# This repository tracks only the TEI e-texts (texts/*/*-iso.xml) and the authority files (authority/authority-*.xml).
+# Everything else in the project folder (scripts, app, docs, PDFs, TSVs, backups, builds) is ignored.
+*
+!.gitignore
+!texts/
+!texts/*/
+!texts/*/*-iso.xml
+!authority/
+!authority/authority-*.xml

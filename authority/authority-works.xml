@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Works (authority file)</title></titleStmt>
+      <publicationStmt><p>Working authority file for the Māyurāja edition (draft). Keys are referred to from the texts as w:KEY (see the prefixDef in authority-prefixdef.xml). Keys may be renamed later provided every reference is updated together with the entry xml:id.</p></publicationStmt>
+      <sourceDesc><p>Built from names-candidates.tsv (decisions by the editor), Dwivedi's list of abbreviations (Śṛṅgāraprakāśa edition, Abbreviations.xlsx), and the tags already present in Kāvyānuśāsana chapter 2.</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <listBibl>
+      <bibl xml:id="Abhinavabhāratī">
+        <title>Abhinavabhāratī</title>
+        <note>forms found: Abhinavabhāratī (7); Abhinavabhārati (2)</note>
+      </bibl>
+      <bibl xml:id="ACū">
+        <title>Alaṅkāracūḍāmaṇi</title>
+        <author ref="p:Hēmacandra"/>
+        <note>forms found: alaṅkāracūḍāmaṇi (1)</note>
+        <note>change ch. 2 to this form as well</note>
+      </bibl>
+      <bibl xml:id="AgniPu">
+        <title>agnipurāṇē</title>
+        <note>forms found: agnipurāṇē (1)</note>
+      </bibl>
+      <bibl xml:id="Amaru">
+        <title>Amaruśataka</title>
+        <idno type="Dwivedi">Amaru.</idno>
+        <note>forms found: amaru° (11); amaruśataka (6)</note>
+      </bibl>
+      <bibl xml:id="Amr̥tataraṅga">
+        <title>amr̥tataraṅgakāvyē</title>
+        <note>forms found: amr̥tataraṅgakāvyē (1)</note>
+      </bibl>
+      <bibl xml:id="Anargha">
+        <title>anargharāghava</title>
+        <note>forms found: anargharāghava (1)</note>
+      </bibl>
+      <bibl xml:id="ArjunaCa">
+        <title>arjunacaritē</title>
+        <note>forms found: arjunacaritē (1)</note>
+      </bibl>
+      <bibl xml:id="Aucityavicāracarcā">
+        <title>Aucityavicāracarcā</title>
+        <note>forms found: aucityavicāracarcāyāṁ (3)</note>
+      </bibl>
+      <bibl xml:id="Avalōka">
+        <title>Daśarūpakāvaloka (Avaloka)</title>
+        <author ref="p:Dhanika"/>
+        <idno type="Dwivedi">DaA.</idno>
+        <note>forms found: Avaloka (2)</note>
+        <note>user: Avalōka = Dhanika’s commentary on the Daśarūpaka (Dwivedi DaA.)</note>
+      </bibl>
+      <bibl xml:id="Avr̥Mā">
+        <title>abhidhāvr̥ttimātr̥kā</title>
+        <note>forms found: abhidhāvr̥ttimātr̥kā (1)</note>
+      </bibl>
+      <bibl xml:id="BālaCa">
+        <title>bālacarita</title>
+        <note>forms found: bālacarita (1)</note>
+      </bibl>
+      <bibl xml:id="BāRā">
+        <title>Bālarāmāyaṇa</title>
+        <idno type="Dwivedi">BāRā.</idno>
+        <note>forms found: bālarāmāyaṇa (16); Bālarāmāyaṇa (2)</note>
+      </bibl>
+      <bibl xml:id="Bhagavadgītā">
+        <title>Bhagavadgītā</title>
+        <note>forms found: bhagavadgītā (3)</note>
+      </bibl>
+      <bibl xml:id="BhaŚa">
+        <title>Bhallaṭaśataka</title>
+        <idno type="Dwivedi">BhaŚa.</idno>
+        <note>forms found: bhallaṭaśataka (1)</note>
+      </bibl>
+      <bibl xml:id="Bhaṭṭi">
+        <title>Bhaṭṭikāvya</title>
+        <author ref="p:Bhaṭṭi"/>
+        <idno type="Dwivedi">Bhaṭṭi.</idno>
+        <note>forms found: bhaṭṭikāvya (1)</note>
+        <note>probably overlap with #Bhaṭṭi as a name; maybe we will need prefixes</note>
+      </bibl>
+      <bibl xml:id="Bhāmaha">
+        <title>Kāvyālaṅkāra of Bhāmaha</title>
+        <author ref="p:Bhāmaha"/>
+        <idno type="Dwivedi">Bhāmahā.</idno>
+        <note>key set by the editor (Dwivedi lists Bhāmahā.; SARIT: KāA); bracket refs "[bhāmaha 2.69]" cite it by the author’s name</note>
+      </bibl>
+      <bibl xml:id="Br̥hatkathā">
+        <title>Br̥hatkathā</title>
+        <note>forms found: br̥hatkathā (3); br̥hatkathādau (1)</note>
+      </bibl>
+      <bibl xml:id="Chalita">
+        <title>chalitarāmāyaṇē</title>
+        <note>forms found: chalitarāmāyaṇē (1)</note>
+      </bibl>
+      <bibl xml:id="Citrabhāratanāṭaka">
+        <title>Citrabhāratanāṭaka</title>
+        <note>forms found: citrabhāratanāṭakē (1)</note>
+      </bibl>
+      <bibl xml:id="DaRū">
+        <title>Daśarūpaka</title>
+        <author ref="p:Dhanika"/>
+        <note>forms found: daśarūpakāvalōkē (2); Daśarūpaka (2); daśarūpaka (1)</note>
+        <note>user: Daśarūpaka itself is DaRū</note>
+      </bibl>
+      <bibl xml:id="DēŚa">
+        <title>Dēvīśataka</title>
+        <idno type="Dwivedi">DeŚa.</idno>
+        <note>forms found: dēvīśataka (28)</note>
+      </bibl>
+      <bibl xml:id="Dhva">
+        <title>Dhvanyāloka</title>
+        <idno type="Dwivedi">Dhva.</idno>
+        <note>forms found: Dhvanyāloka (7); dhvanyālōka (6); dhvanyālōkē (1)</note>
+      </bibl>
+      <bibl xml:id="Dhvanyālōkavr̥tti">
+        <title>dhyanyālōkavr̥ttau</title>
+        <note>forms found: dhyanyālōkavr̥ttau (1)</note>
+      </bibl>
+      <bibl xml:id="GāSa">
+        <title>Gāthāsaptaśatī</title>
+        <idno type="Dwivedi">GāSa.</idno>
+        <note>forms found: saptaśataka (11); gāthāsaptaśatī (10); saptaśatī (4); saptaśatakam (2); Gāthāsaptaśatī (2); gāthāsattaśatī (1)</note>
+        <note>should be GāSa</note>
+      </bibl>
+      <bibl xml:id="HaCa">
+        <title>Harṣacarita</title>
+        <idno type="Dwivedi">HaCa.</idno>
+        <note>forms found: harṣacarita (6); harṣacaritē (1)</note>
+      </bibl>
+      <bibl xml:id="Hanumannāṭaka">
+        <title>Hanumannāṭaka</title>
+        <note>forms found: hanumannāṭaka (4); Hanumannāṭaka (1); hanuman° (1)</note>
+      </bibl>
+      <bibl xml:id="Haravijaya">
+        <title>Haravijaya</title>
+        <note>forms found: haravijaya (1)</note>
+      </bibl>
+      <bibl xml:id="Haravilāsa">
+        <title>Haravilāsa</title>
+        <note>forms found: haravilāsē (4); haravilāsa (1)</note>
+      </bibl>
+      <bibl xml:id="Hariprabōdha">
+        <title>Haripraboda</title>
+        <note>forms found: hariprabōdhē (2)</note>
+      </bibl>
+      <bibl xml:id="HaVa">
+        <title>Hayagrīvavadha</title>
+        <idno type="Dwivedi">HaVa.</idno>
+        <note>forms found: hayagrīvavadhē (2); hayagrīvavadhādau (2); hayagrīvavadhādi (1)</note>
+      </bibl>
+      <bibl xml:id="HaVi">
+        <title>Harivijaya</title>
+        <idno type="Dwivedi">HaVi.</idno>
+        <note>forms found: harivijaya (5); harivijayē (4)</note>
+      </bibl>
+      <bibl xml:id="JāHa">
+        <title>Jānakīharaṇa</title>
+        <idno type="Dwivedi">JāHa.</idno>
+        <note>forms found: jānakīharaṇa (1)</note>
+      </bibl>
+      <bibl xml:id="KaKaĀ">
+        <title>Kavikaṇṭhābharaṇa</title>
+        <note>forms found: kavikaṇṭhābharaṇē (3)</note>
+      </bibl>
+      <bibl xml:id="KaMa">
+        <title>Karpūramañjarī</title>
+        <idno type="Dwivedi">KaMa.</idno>
+        <note>forms found: karpūramañjarī (1)</note>
+      </bibl>
+      <bibl xml:id="Kavīndravacanasamuccaya">
+        <title>Kavīndravacanasamuccaya</title>
+        <note>forms found: kavīndravacanasamuccaya° (1)</note>
+      </bibl>
+      <bibl xml:id="KāAnu">
+        <title>Kāvyānuśāsana</title>
+        <author ref="p:Hēmacandra"/>
+        <note>forms found: kāvyānuśāsana (7); kāvyānuśāsanam (2)</note>
+      </bibl>
+      <bibl xml:id="KāAnuVivēka">
+        <title>Kāvyānuśāsanaviveka</title>
+        <author ref="p:Hēmacandra"/>
+        <note>forms found: vivēkē (6); Viveka (3)</note>
+      </bibl>
+      <bibl xml:id="KāAVi">
+        <title>Kāvyālaṅkāravivaraṇa</title>
+        <title type="alt">Vivr̥ti of Udbhaṭa on Bhāmaha’s Kāvyālaṅkāra (Bhāmahavivaraṇa)</title>
+        <author ref="p:Udbhaṭa"/>
+        <note>forms found: [udbhaṭaḥ kāvyālaṅkāra° 1.18] (1); bhāmahavivaraṇē (1)</note>
+        <note>Udbhaṭa’s commentary (sometimes called the vivr̥ti) on Bhāmaha’s Kāvyālaṅkāra; the bracket "[udbhaṭaḥ kāvyālaṅkāra° 1.18]" cites it (editor)</note>
+      </bibl>
+      <bibl xml:id="KāĀ">
+        <title>Kāvyādarśa</title>
+        <author ref="p:Daṇḍin"/>
+        <idno type="Dwivedi">KāĀ.</idno>
+        <note>forms found: kāvyādarśa (22); Kāvyādarśa (2)</note>
+      </bibl>
+      <bibl xml:id="Kādambarī">
+        <title>Kādambarī</title>
+        <idno type="Dwivedi">Kād.</idno>
+        <note>forms found: kādambarī (4); kādambaryāṁ (1)</note>
+      </bibl>
+      <bibl xml:id="KāMī">
+        <title>Kāvyamīmāṁsā</title>
+        <idno type="Dwivedi">KāMī.</idno>
+        <note>forms found: kāvyamīmāṁsā (4); Kāvyamīmāṁsā (1)</note>
+      </bibl>
+      <bibl xml:id="KāPra">
+        <title>Kāvyaprakāśa</title>
+        <author ref="p:Mammaṭa"/>
+        <note>forms found: kāvyaprakāśa (9); Kāvyaprakāśa (3)</note>
+      </bibl>
+      <bibl xml:id="KāSāSa">
+        <title>Kāvyālaṅkārasārasaṅgraha of Udbhaṭa</title>
+        <author ref="p:Udbhaṭa"/>
+        <note>forms found: kāvyālaṅkārasārasaṅgraha (1)</note>
+        <note>cited as "[kāvyālaṅkārasārasaṅgraha 4·3]" (Udbhaṭa’s own work); key invented, not in Dwivedi list</note>
+      </bibl>
+      <bibl xml:id="KāSūVr̥">
+        <title>Kāvyālaṅkārasūtravr̥tti</title>
+        <author ref="p:Vāmana"/>
+        <idno type="Dwivedi">KāSūVṛ.</idno>
+        <note>forms found: kāvyālaṅkārasūtra (10); kāvyālaṅkāra° (2)</note>
+        <note>Vāmana’s Kāvyālaṅkārasūtra with his own vr̥tti (Dwivedi KāSūVṛ.); he wrote no work called "Kāvyālaṅkāra". Confirmed by the editor: "kāvyālaṅkāra° adhi. 5 a. 1 sū. N" (M pp. 209, 212; V p. 217) is this work</note>
+      </bibl>
+      <bibl xml:id="Kēlikandalita">
+        <title>Kēlikandalita</title>
+        <note>verse cited in Kāvyānuśāsana Viveka ch. 2 (printed bold)</note>
+      </bibl>
+      <bibl xml:id="Kirātā">
+        <title>Kirātārjunīya</title>
+        <idno type="Dwivedi">Kirātā.</idno>
+        <note>forms found: kirāta° (12); kirātārjunīya (9); kirātārjunīyādau (5); kirātārjunīyē (3); Kirātārjunīya (1); Kirāta (1)</note>
+      </bibl>
+      <bibl xml:id="KuSaṁ">
+        <title>Kumārasambhava</title>
+        <idno type="Dwivedi">KuSaṃ.</idno>
+        <note>forms found: kumāra° (32); kumārasaṁbhavē (4); kumārasaṁbhava (4); kumārasaṁbhavādau (1)</note>
+      </bibl>
+      <bibl xml:id="Kuṭṭanī">
+        <title>Kuṭṭanīmata</title>
+        <idno type="Dwivedi">Kuṭṭanī.</idno>
+        <note>forms found: kuṭṭanīmata (2)</note>
+      </bibl>
+      <bibl xml:id="Līlāvaī">
+        <title>Līlāvatī</title>
+        <note>forms found: līlāvatī (2)</note>
+      </bibl>
+      <bibl xml:id="Lōcana">
+        <title>Dhvanyālōka-locana</title>
+        <note>forms found: Locana (16); lōcana (1)</note>
+      </bibl>
+      <bibl xml:id="MahāBhā">
+        <title>Mahābhārata</title>
+        <idno type="Dwivedi">MahāBhā.</idno>
+        <note>forms found: mahābhārata (3)</note>
+      </bibl>
+      <bibl xml:id="Manu">
+        <title>Manusmr̥ti</title>
+        <idno type="Dwivedi">Manu.</idno>
+        <note>forms found: Manusmr̥ti (1); manusmr̥ti (1)</note>
+        <note>again name/text problem</note>
+      </bibl>
+      <bibl xml:id="MaVīCa">
+        <title>Mahāvīracarita</title>
+        <idno type="Dwivedi">MaVīCa.</idno>
+        <note>forms found: mahāvīracarita (4); mahāvīra° (2)</note>
+      </bibl>
+      <bibl xml:id="Śiśu">
+        <title>Śiśupālavadha</title>
+        <author ref="p:Māgha"/>
+        <idno type="Dwivedi">Māgha.</idno>
+        <note>forms found: śiśupāla° (23); śiśupālavadha (11); śiśupālavadhē (4); Śiśupālavadha (4)</note>
+      </bibl>
+      <bibl xml:id="MāMā">
+        <title>Mālatīmādhava</title>
+        <idno type="Dwivedi">MāMā.</idno>
+        <note>forms found: mālatīmādhava (5)</note>
+      </bibl>
+      <bibl xml:id="Mēghadūta">
+        <title>Mēghadūta</title>
+        <idno type="Dwivedi">Megha.</idno>
+        <note>forms found: mēghadūta (5)</note>
+      </bibl>
+      <bibl xml:id="Mr̥ccha">
+        <title>Mr̥cchakaṭika</title>
+        <idno type="Dwivedi">Mṛccha.</idno>
+        <note>forms found: mr̥cchakaṭika (2)</note>
+      </bibl>
+      <bibl xml:id="NaDa">
+        <title>Nāṭyadarpaṇa</title>
+        <note>forms found: Nāṭyadarpaṇa (1)</note>
+      </bibl>
+      <bibl xml:id="NaSāCa">
+        <title>Navasāhasāṅkacarita</title>
+        <note>forms found: navasāhasāṅkacarita (2)</note>
+      </bibl>
+      <bibl xml:id="Nāgā">
+        <title>Nāgānanda</title>
+        <idno type="Dwivedi">Nāgā.</idno>
+        <note>forms found: nāgānanda (3); nāgānandē (1)</note>
+      </bibl>
+      <bibl xml:id="NāŚā">
+        <title>Nāṭyaśāstra</title>
+        <author ref="p:Bharata"/>
+        <idno type="Dwivedi">NāŚā.</idno>
+        <note>forms found: nāṭyaśāstra (35); Nāṭyaśāstra (20)</note>
+      </bibl>
+      <bibl xml:id="PadmaPrā">
+        <title>padmaprābhr̥taka</title>
+        <note>forms found: padmaprābhr̥taka (1); Padmaprābhr̥taka (1)</note>
+      </bibl>
+      <bibl xml:id="Padyakādambarī">
+        <title>padyakādambaryām</title>
+        <note>forms found: padyakādambaryām (1)</note>
+      </bibl>
+      <bibl xml:id="PaTa">
+        <title>Pañcatantra</title>
+        <note>forms found: pañcatantrā (2)</note>
+      </bibl>
+      <bibl xml:id="PraVā">
+        <title>Pramāṇavārttika</title>
+        <idno type="Dwivedi">PraVā.</idno>
+        <note>forms found: pramāṇavārttika (1)</note>
+      </bibl>
+      <bibl xml:id="Pvi.Vr̥">
+        <title>viniścayavr̥ttau</title>
+        <note>forms found: viniścayavr̥ttau (1)</note>
+        <note>Pramāṇaviniścaya of Dharmakīrti; hisown Vr̥tti thereon</note>
+      </bibl>
+      <bibl xml:id="Raghu">
+        <title>Raghuvaṁśa</title>
+        <idno type="Dwivedi">Raghu.</idno>
+        <note>forms found: raghu° (21); raghuvaṁśē (3); raghuvaṁśa (2); raghuvaṁśādau (2)</note>
+      </bibl>
+      <bibl xml:id="Ratnā">
+        <title>Ratnāvalī</title>
+        <idno type="Dwivedi">Ratnā.</idno>
+        <note>forms found: ratnāvalī (28); ratnāvalyāṁ (2); ratnāvalyām (1); ratnāvalyā (1); Ratnāvalī (1)</note>
+      </bibl>
+      <bibl xml:id="Rāmā">
+        <title>Rāmāyaṇa</title>
+        <idno type="Dwivedi">BāRā.</idno>
+        <note>forms found: rāmāyaṇa (2); rāmāyaṇē (1)</note>
+        <note>resolution: was #BāRā</note>
+      </bibl>
+      <bibl xml:id="Rāmābhyu">
+        <title>Rāmābhyudaya</title>
+        <idno type="Dwivedi">Rāmābhyu.</idno>
+        <note>forms found: rāmābhyudayē (2)</note>
+      </bibl>
+      <bibl xml:id="Rāvaṇavijaya">
+        <title>rāvaṇavijayē</title>
+        <note>forms found: rāvaṇavijayē (1)</note>
+      </bibl>
+      <bibl xml:id="Rudraṭa">
+        <title>Kāvyālaṅkāra of Rudraṭa</title>
+        <author ref="p:Rudraṭa"/>
+        <idno type="Dwivedi">Rudraṭā.</idno>
+        <note>forms found: Kāvyālaṁkāra (1; footnote p. 372: "Rudraṭa’s Kāvyālaṁkāra")</note>
+        <note>key set by the editor (Dwivedi lists Rudraṭā. = Rudraṭālaṅkāra); bracket refs "[rudraṭa 6.19–20]" cite it by the author’s name</note>
+      </bibl>
+      <bibl xml:id="Sadukti">
+        <title>Saduktikarṇāmr̥ta</title>
+        <note>forms found: vijjākāyāḥ—saduktikarṇāmr̥tē (1)</note>
+        <note>anthology (Saduktikarṇāmr̥ta)</note>
+      </bibl>
+      <bibl xml:id="SaKaĀ">
+        <title>Sarasvatīkaṇṭhābharaṇa</title>
+        <note>forms found: sarasvatīkaṇṭhābharaṇa (2); Sarasvatīkaṇṭhābharaṇa (1)</note>
+      </bibl>
+      <bibl xml:id="SēBa">
+        <title>Sētubandha</title>
+        <idno type="Dwivedi">SeBa.</idno>
+        <note>forms found: sētubandha (4); sētubandhē (2); sētubandhādau (2); Sētubandha (2); sētubandhādi (1)</note>
+      </bibl>
+      <bibl xml:id="Siddhahēma">
+        <title>Siddhahēma</title>
+        <note>forms found: siddhahēma (2); siddhahēma. (1)</note>
+      </bibl>
+      <bibl xml:id="Subhāṣitāvalī">
+        <title>Subhāṣitāvalī</title>
+        <note>forms found: subhāṣitāvalau (15); Subhāṣitāvali (2); subhāṣitāvalyāṁ (1)</note>
+      </bibl>
+      <bibl xml:id="SūŚa">
+        <title>Sūryaśataka</title>
+        <idno type="Dwivedi">SūŚa.</idno>
+        <note>forms found: sūryaśataka (2)</note>
+      </bibl>
+      <bibl xml:id="Śatapatha">
+        <title>śatapatha-brāhmaṇa</title>
+        <note>forms found: śatapatha-brāhmaṇa (1)</note>
+      </bibl>
+      <bibl xml:id="ŚaTrA.Vai">
+        <title>vairāgya</title>
+        <note>forms found: vairāgya° (1)</note>
+        <note>Vairāgyaśataka of Bhartr̥hari’s Śatakatraya</note>
+      </bibl>
+      <bibl xml:id="Śāku">
+        <title>Abhijñānaśākuntala</title>
+        <idno type="Dwivedi">Śāku.</idno>
+        <note>forms found: śākuntala (3); śakuntalādau (1)</note>
+      </bibl>
+      <bibl xml:id="Śāntiśataka">
+        <title>Śāntiśataka</title>
+        <note>forms found: śāntiśatakam (1)</note>
+      </bibl>
+      <bibl xml:id="ŚārṅgaPa">
+        <title>Śārṅgadharapaddhati</title>
+        <note>forms found: śārṅgadharapaddhatau (1); śārṅgadharapaddhati—bhaṭṭādityasya (1)</note>
+      </bibl>
+      <bibl xml:id="ŚiMa">
+        <title>śivamahimnaḥstōtra</title>
+        <note>forms found: śivamahimnaḥstōtra (1)</note>
+      </bibl>
+      <bibl xml:id="Śr̥ṅgāratilaka">
+        <title>Śr̥ṅgāratilaka</title>
+        <note>forms found: śr̥ṅgāratilaka (1); śr̥ṅgāratilakam (1); Śr̥ṅgāratilaka (1)</note>
+      </bibl>
+      <bibl xml:id="Śr̥Pra">
+        <title>Śr̥ṅgāraprakāśa</title>
+        <idno type="Dwivedi">ŚṛPra.</idno>
+        <note>forms found: śr̥ṅgāraprakāśa (1)</note>
+      </bibl>
+      <bibl xml:id="Śr̥Śa">
+        <title>Śr̥ṅgāraśataka</title>
+        <idno type="Dwivedi">ŚṛPra.</idno>
+        <note>forms found: śr̥ṅgāra° (1)</note>
+        <note>resolution: bracket "bhartr̥hari : śr̥ṅgāra° 36"</note>
+      </bibl>
+      <bibl xml:id="TāVa">
+        <title>Tāpasavatsarāja</title>
+        <idno type="Dwivedi">TāVa.</idno>
+        <note>forms found: tāpasa° (7); tāpasavatsarāja (1); tāpasavatsarājē (1)</note>
+      </bibl>
+      <bibl xml:id="URāCa">
+        <title>Uttararāmacarita</title>
+        <idno type="Dwivedi">URāCa.</idno>
+        <note>forms found: uttararāma° (2)</note>
+      </bibl>
+      <bibl xml:id="Vakrōkti">
+        <title>Vakrōktijīvita</title>
+        <note>forms found: vakrōktijīvita (1); Vakroktijīvita (1)</note>
+      </bibl>
+      <bibl xml:id="VāPa">
+        <title>Vākyapadīya</title>
+        <idno type="Dwivedi">VāPa.</idno>
+        <note>forms found: vākyapadīyē (2); vākyapadīya (1)</note>
+      </bibl>
+      <bibl xml:id="Vāsavadattā">
+        <title>Vāsavadattā</title>
+        <note>forms found: vāsavadattā (4); vāsavadattayā (1)</note>
+      </bibl>
+      <bibl xml:id="VēSaṁ">
+        <title>Veṇīsaṁhāra</title>
+        <idno type="Dwivedi">VeSaṃ</idno>
+        <note>forms found: vēṇī° (17); Veṇī (2); vēṇīsaṁhārē (1)</note>
+      </bibl>
+      <bibl xml:id="ViBāLī">
+        <title>viṣamabāṇalīlāyām</title>
+        <note>forms found: viṣamabāṇalīlāyām (1)</note>
+      </bibl>
+      <bibl xml:id="Vikramō">
+        <title>Vikramōrvaśīya</title>
+        <idno type="Dwivedi">Vikramo.</idno>
+        <note>forms found: vikramōrvaśīyam (4)</note>
+      </bibl>
+      <bibl xml:id="ViSā">
+        <title>Viddhaśālabhañjikā</title>
+        <idno type="Dwivedi">ViSā.</idno>
+        <note>forms found: viddhaśālabhañjikā (5); viddhaśāla° (4)</note>
+      </bibl>
+      <bibl xml:id="VyaVi">
+        <title>Vyaktiviveka</title>
+        <note>forms found: vyaktiviveka (9); vyaktivivēka (4); Vyaktiviveka (3)</note>
+      </bibl>
+      <bibl xml:id="Yājñavalkyasmr̥ti">
+        <title>Yājñavalkyasmr̥ti</title>
+        <note>forms found: Yājñavalkyasmr̥ti (1)</note>
+      </bibl>
+      <bibl xml:id="YoSūBhā">
+        <title>Yōgasūtra</title>
+        <idno type="Dwivedi">YoSūBhā</idno>
+        <note>forms found: yōgasūtra (3)</note>
+      </bibl>
+      <bibl xml:id="Aṣṭā">
+        <title>Aṣṭādhyāyī</title>
+        <author ref="p:Pāṇini"/>
+        <note>cited in the Viveka by adhyāya/pāda/sūtra only</note>
+      </bibl>
+      <bibl xml:id="MuRā">
+        <title>Mudrārākṣasa</title>
+      </bibl>
+      <bibl xml:id="Kanakajānakī">
+        <title>Kanakajānakī</title>
+      </bibl>
+      <bibl xml:id="Kavikaṇṭhābharaṇa">
+        <title>Kavikaṇṭhābharaṇa</title>
+        <author ref="p:Vācaspati"/>
+        <note>cited as "kavikaṇṭhābharaṇē-bhaṭṭavācaspatēḥ"</note>
+      </bibl>
+      <bibl xml:id="URā">
+        <title>Udāttarāghava</title>
+      </bibl>
+      <bibl xml:id="ChaAnu">
+        <title>Chandōnuśāsana</title>
+        <author ref="p:Hēmacandra"/>
+        <note>invented key; verse uṣṇihīva saṁsr̥tau is Chandōnuśāsana 2.53 in the structured text (the Viveka cites "a. 2 sū. 48")</note>
+      </bibl>
+      <bibl xml:id="BhāVi">
+        <title>Bhāvanāviveka</title>
+        <idno type="Dwivedi">BhāVi.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="BraSū">
+        <title>Brahmasūtra</title>
+        <idno type="Dwivedi">BraSū.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="Br̥U">
+        <title>Br̥hadāraṇyakopaniṣad</title>
+        <idno type="Dwivedi">BṛU.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="BāBhā">
+        <title>Bālabhārata</title>
+        <idno type="Dwivedi">BāBhā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="Caupa">
+        <title>Caurapañcāśikā</title>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="ChāU">
+        <title>Chāndogyopaniṣad</title>
+        <idno type="Dwivedi">ChāU.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="CāndraVyā">
+        <title>Cāndravyākaraṇa</title>
+        <idno type="Dwivedi">CāndraVyā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="GaSū">
+        <title>Gaṇasūtra</title>
+        <idno type="Dwivedi">GaSū.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="GauVa">
+        <title>Gauḍavaho</title>
+        <idno type="Dwivedi">GauVa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="Gaṇaratna">
+        <title>Gaṇaratnamahodadhi</title>
+        <idno type="Dwivedi">Gaṇaratna.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="GāRaKo">
+        <title>Gāndhāraratnakośa</title>
+        <idno type="Dwivedi">GāRaKo.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="HePrāVyā">
+        <title>Hemacandraprākr̥tavyākaraṇa</title>
+        <idno type="Dwivedi">HePrāVyā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="Kunda">
+        <title>Kundamālā</title>
+        <idno type="Dwivedi">Kunda.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="KāSū">
+        <title>Kāmasūtra</title>
+        <idno type="Dwivedi">KāSū.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="KādaSā">
+        <title>Kādambarīkathāsāra</title>
+        <idno type="Dwivedi">KādaSā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa); Dwivedi’s list gives "Kādambarīkathāsāgara" for KādaSā.; the work cited (kādakasā., kādambakasā.) is probably Abhinanda’s Kādambarīkathāsāra</note>
+      </bibl>
+      <bibl xml:id="KāṭhakaSaṁ">
+        <title>Kāṭhakasaṁhitā</title>
+        <idno type="Dwivedi">KāṭhakaSaṃ.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="KīVa">
+        <title>Kīcakavadha</title>
+        <idno type="Dwivedi">KīVa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="MaBhā">
+        <title>Mahābhāṣya</title>
+        <idno type="Dwivedi">MaBhā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="MaiSaṁ">
+        <title>Maitrāyaṇīsaṁhitā</title>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="Mālavikā">
+        <title>Mālavikāgnimitra</title>
+        <idno type="Dwivedi">Mālavikā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="MīSū">
+        <title>Mīmāṁsāsūtra</title>
+        <idno type="Dwivedi">MīSū.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="NaCa">
+        <title>Nalacampū</title>
+        <idno type="Dwivedi">NaCa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="Nirukta">
+        <title>Nirukta</title>
+        <idno type="Dwivedi">Nirukta.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="NyāSū">
+        <title>Nyāyasūtra</title>
+        <idno type="Dwivedi">NyāSū</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="Nyāsa">
+        <title>Nyāsa</title>
+        <idno type="Dwivedi">Nyāsa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="NyāyaMaṁ">
+        <title>Nyāyamañjarī</title>
+        <idno type="Dwivedi">NyāyaMaṃ.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="NyāyaVā">
+        <title>Nyāyavārtika</title>
+        <idno type="Dwivedi">NyāyaVā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="PaMa">
+        <title>Padamañjarī</title>
+        <idno type="Dwivedi">PaMa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="PraPa">
+        <title>Prakaraṇapañcikā</title>
+        <idno type="Dwivedi">PraPa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="PraPāBhā">
+        <title>Praśastapādabhāṣya</title>
+        <idno type="Dwivedi">PraPāBhā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="PūMī">
+        <title>Pūrvamīmāṁsā</title>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="RāCa">
+        <title>Rāmacarita</title>
+        <idno type="Dwivedi">RāCa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="Sphoṭa">
+        <title>Sphoṭasiddhi</title>
+        <idno type="Dwivedi">Sphoṭa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="SūMu">
+        <title>Sūktimuktāvaī</title>
+        <idno type="Dwivedi">SūMu.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="TaVā">
+        <title>Tantravārttika</title>
+        <idno type="Dwivedi">TaVā</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="TaiBrā">
+        <title>Taitirīyabrāhmaṇa</title>
+        <idno type="Dwivedi">TaiBrā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="TaiSaṁ">
+        <title>Taitirīyasaṁhitā</title>
+        <idno type="Dwivedi">TaiSaṃ.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="TaiĀ">
+        <title>Taitirīyāraṇyaka</title>
+        <idno type="Dwivedi">TaiĀ.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="TiMa">
+        <title>Tilakamañjarī</title>
+        <idno type="Dwivedi">TiMa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="VaLa">
+        <title>Vajjālagga</title>
+        <idno type="Dwivedi">VaLa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="VaiSū">
+        <title>Vaiśeṣikasūtra</title>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="VaiŚa">
+        <title>(unidentified: vaiśa.)</title>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa); abbreviation vaiśa. not in Dwivedi’s list; to be identified</note>
+      </bibl>
+      <bibl xml:id="Vāyupu">
+        <title>Vāyupurāṇa</title>
+        <idno type="Dwivedi">Vāyupu.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="ŚaTrA.Nī">
+        <title>Nītiśataka</title>
+        <author ref="p:Bhartr̥hari"/>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa); Nītiśataka of Bhartr̥hari’s Śatakatraya</note>
+      </bibl>
+      <bibl xml:id="ŚloVā">
+        <title>Ślokavārttika</title>
+        <idno type="Dwivedi">ŚloVā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="ŚuYa">
+        <title>Śuklayajurveda</title>
+        <idno type="Dwivedi">ŚuYa.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="ŚāBhā">
+        <title>Śābarabhāṣya</title>
+        <idno type="Dwivedi">ŚāBhā.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+      <bibl xml:id="ṚVe">
+        <title>Ṛgveda</title>
+        <idno type="Dwivedi">ṚVe.</idno>
+        <note>added from Dwivedi’s abbreviations (Śr̥ṅgāraprakāśa)</note>
+      </bibl>
+          <!-- added for the Nāṭyadarpaṇa -->
+      <bibl xml:id="AbhinavaRāgh">
+        <title>Abhinavarāghava</title>
+        <author ref="p:Kṣīrasvāmin"/>
+      </bibl>
+      <bibl xml:id="AnaṅgaHari">
+        <title>Anaṅgasēnāharinandin</title>
+        <author ref="p:Śuktivāsakumāra"/>
+        <note>prakaraṇa; spelling unverified</note>
+      </bibl>
+      <bibl xml:id="Anaṅgavatī">
+        <title>Anaṅgavatī</title>
+        <note>nāṭikā (unidentified)</note>
+      </bibl>
+      <bibl xml:id="Bālikāvañcitaka">
+        <title>Bālikāvañcitaka</title>
+      </bibl>
+      <bibl xml:id="Citrōtpalāvalambitaka">
+        <title>Citrōtpalāvalambitaka</title>
+        <author ref="p:Śaṅkuka"/>
+        <note>prakaraṇa by the amātya Śaṅkuka; provisionally identified with the rasa theorist</note>
+      </bibl>
+      <bibl xml:id="DaridraCā">
+        <title>Daridracārudatta</title>
+        <note>named as a rūpaka title in a compound; possibly Bhāsa's Cārudatta</note>
+      </bibl>
+      <bibl xml:id="DēvīCa">
+        <title>Dēvīcandragupta</title>
+        <author ref="p:Viśākhadēva"/>
+      </bibl>
+      <bibl xml:id="Indulēkhā">
+        <title>Indulēkhā</title>
+        <note>called nāṭikā at Nāṭyadarpaṇa p. 114 and vīthī at p. 143; provisionally treated as one work</note>
+      </bibl>
+      <bibl xml:id="JāmadagnyaJaya">
+        <title>Jāmadagnyajaya</title>
+        <note>vyāyōga</note>
+      </bibl>
+      <bibl xml:id="KaumudīMi">
+        <title>Kaumudīmitrāṇanda</title>
+        <author ref="p:Rāmacandra"/>
+        <note>prakaraṇa, by the authors themselves</note>
+      </bibl>
+      <bibl xml:id="Kauśalikā">
+        <title>Kauśalikā</title>
+        <author ref="p:Bhavanutacūḍa"/>
+        <note>nāṭikā; the text spells kōśalikā- here</note>
+      </bibl>
+      <bibl xml:id="Kr̥tyāRā">
+        <title>Kr̥tyārāvaṇa</title>
+      </bibl>
+      <bibl xml:id="MallikāMa">
+        <title>Mallikāmakaranda</title>
+        <author ref="p:Rāmacandra"/>
+        <note>prakaraṇa, by the authors themselves</note>
+      </bibl>
+      <bibl xml:id="Manōramāvatsarāja">
+        <title>Manōramāvatsarāja</title>
+        <author ref="p:Bhīmaṭa"/>
+      </bibl>
+      <bibl xml:id="MāyāPu">
+        <title>Māyāpuṣpaka</title>
+      </bibl>
+      <bibl xml:id="NalaVi">
+        <title>Nalavilāsa</title>
+        <author ref="p:Rāmacandra"/>
+        <note>nāṭaka, by the authors themselves</note>
+      </bibl>
+      <bibl xml:id="NirbhayaBhī">
+        <title>Nirbhayabhīma</title>
+        <author ref="p:Rāmacandra"/>
+        <note>vyāyōga, by the authors themselves</note>
+      </bibl>
+      <bibl xml:id="PratimāAni">
+        <title>Pratimāniruddha</title>
+        <author ref="p:Vasunāga"/>
+      </bibl>
+      <bibl xml:id="Prayōgābhyudaya">
+        <title>Prayōgābhyudaya</title>
+      </bibl>
+      <bibl xml:id="PuṣpaDū">
+        <title>Puṣpadūṣitaka</title>
+        <note>prakaraṇa</note>
+      </bibl>
+      <bibl xml:id="PārthaVi">
+        <title>Pārthavijaya</title>
+      </bibl>
+      <bibl xml:id="Pāṇḍavānanda">
+        <title>Pāṇḍavānanda</title>
+      </bibl>
+      <bibl xml:id="RaghuVi">
+        <title>Raghuvilāsa</title>
+        <author ref="p:Rāmacandra"/>
+        <note>nāṭaka, by the authors themselves</note>
+      </bibl>
+      <bibl xml:id="RādhāVi">
+        <title>Rādhāvipralambha</title>
+        <author ref="p:Bhējjala"/>
+        <note>rāsaka</note>
+      </bibl>
+      <bibl xml:id="Rāghavābhyu">
+        <title>Rāghavābhyudaya</title>
+        <author ref="p:Rāmacandra"/>
+        <note>by the authors themselves; distinct from Yaśōvarman's Rāmābhyudaya (w:Rāmābhyu)</note>
+      </bibl>
+      <bibl xml:id="RōhiṇīMr̥">
+        <title>Rōhiṇīmr̥gāṅka</title>
+        <author ref="p:Rāmacandra"/>
+        <note>prakaraṇa, by the authors themselves</note>
+      </bibl>
+      <bibl xml:id="SatyaHa">
+        <title>Satyahariścandra</title>
+        <author ref="p:Rāmacandra"/>
+        <note>nāṭaka, by the authors themselves</note>
+      </bibl>
+      <bibl xml:id="Sudhākalaśa">
+        <title>Sudhākalaśa</title>
+        <author ref="p:Rāmacandra"/>
+        <author ref="p:Guṇacandra"/>
+        <note>by the authors themselves (asmadupajñē)</note>
+      </bibl>
+      <bibl xml:id="SvapnaVā">
+        <title>Svapnavāsavadatta</title>
+        <author ref="p:Bhāsa"/>
+        <note>attributed to Bhāsa in the Nāṭyadarpaṇa</note>
+      </bibl>
+      <bibl xml:id="Taraṅgadatta">
+        <title>Taraṅgadatta</title>
+        <note>prakaraṇa</note>
+      </bibl>
+      <bibl xml:id="UdayanaCa">
+        <title>Udayanacarita</title>
+        <note>play on Udayana</note>
+      </bibl>
+      <bibl xml:id="Vanamālā">
+        <title>Vanamālā</title>
+        <author ref="p:Rāmacandra"/>
+        <note>nāṭikā, by the authors themselves</note>
+      </bibl>
+      <bibl xml:id="Vidhivilasita">
+        <title>Vidhivilasita</title>
+        <author ref="p:Rāmacandra"/>
+        <note>play on Nala</note>
+      </bibl>
+      <bibl xml:id="VilakṣaDu">
+        <title>Vilakṣaduryōdhana</title>
+      </bibl>
+      <bibl xml:id="Yādavābhyu">
+        <title>Yādavābhyudaya</title>
+        <author ref="p:Rāmacandra"/>
+        <note>by the authors themselves</note>
+      </bibl>
+      <bibl xml:id="Bhaktāmara">
+        <title>Bhaktāmarastotra</title>
+        <note>cited as bhaktāmara° in the Kāvyānuśāsana</note>
+      </bibl>
+      <bibl xml:id="NyāSūBhā">
+        <title>Nyāyasūtrabhāṣya</title>
+        <author ref="p:Vātsyāyana"/>
+        <note>Vātsyāyana’s commentary on the Nyāyasūtra (w:NyāSū)</note>
+      </bibl>
+      <bibl xml:id="KāNīSā"><title>Kāmandakīyanītisāra</title><note>added 2026-12-11 from the Kāvyādarśa (Ratnaśrī) e-text; for the editor's review</note></bibl>
+      <bibl xml:id="Jātaka"><title>Jātakamālā</title><author ref="p:Āryaśūra"/><note>added 2026-12-11 from the Kāvyādarśa (Ratnaśrī) e-text; for the editor's review</note></bibl>
+      <bibl xml:id="PāŚi"><title>Kāśikā (Pāṇinīyakāśikā)</title><note>added 2026-12-11 from the Kāvyādarśa (Ratnaśrī) e-text; for the editor's review</note></bibl>
+      <bibl xml:id="Ratnaśrī"><title>Ratnaśrī</title><author ref="p:Ratnaśrījñāna"/><note>added 2026-12-11 from the Kāvyādarśa (Ratnaśrī) e-text; for the editor's review</note></bibl>
+    </listBibl>
+  </body></text>
+</TEI>

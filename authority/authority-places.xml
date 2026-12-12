@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Places (authority file)</title></titleStmt>
+      <publicationStmt><p>Working authority file for the Māyurāja edition (draft). Places named in the texts. Keys are referred to as pl:KEY (see authority-prefixdef.xml).</p></publicationStmt>
+      <sourceDesc><p>Built from the named-entity pass over the Nāṭyadarpaṇa (natyadarpana-entities-all.tsv); notes are provisional and unverified. Keys may be renamed later provided every reference is updated together with the entry xml:id.</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <listPlace>
+      <place xml:id="Ayōdhyā">
+        <placeName>Ayōdhyā</placeName>
+      </place>
+      <place xml:id="Dvāravatī">
+        <placeName>Dvāravatī</placeName>
+        <note>Dvārakā (verse)</note>
+      </place>
+      <place xml:id="Gōkula">
+        <placeName>Gōkula</placeName>
+      </place>
+      <place xml:id="Ikṣvāku">
+        <placeName>Ikṣvāku</placeName>
+        <note>Ikṣvāku dynasty (Prakrit)</note>
+      </place>
+      <place xml:id="Kauśāmbī">
+        <placeName>Kauśāmbī</placeName>
+        <note>Kauśāmbī, Vatsa capital; exact form is kauśāmbyāṁ; Kauśāmbī, city</note>
+      </place>
+      <place xml:id="Kiṣkindhā">
+        <placeName>Kiṣkindhā</placeName>
+        <note>Kiṣkindhā (in verse)</note>
+      </place>
+      <place xml:id="Kuru">
+        <placeName>Kuru</placeName>
+        <note>Kuru country (example)</note>
+      </place>
+      <place xml:id="Laṅkā">
+        <placeName>Laṅkā</placeName>
+      </place>
+      <place xml:id="Magadha">
+        <placeName>Magadha</placeName>
+        <note>Magadha (example)</note>
+      </place>
+      <place xml:id="Pāñcāla">
+        <placeName>Pāñcāla</placeName>
+        <note>the Pāñcāla king</note>
+      </place>
+      <place xml:id="Pāṭaliputra">
+        <placeName>Pāṭaliputra</placeName>
+        <note>Pāṭaliputra (Nalavilāsa quote / footnote chāyā)</note>
+      </place>
+      <place xml:id="Samantapañcaka">
+        <placeName>Samantapañcaka</placeName>
+        <note>Samantapañcaka (Kurukṣētra)</note>
+      </place>
+      <place xml:id="Siṁhala">
+        <placeName>Siṁhala</placeName>
+        <note>Siṁhala (Ratnāvalī)</note>
+      </place>
+      <place xml:id="Ujjayinī">
+        <placeName>Ujjayinī</placeName>
+        <note>Ujjayinī (Mr̥ccha prose quote; sandhi āryakēṇa+ujjayinyāṁ, exact string starts mid-word)</note>
+      </place>
+      <place xml:id="Vidarbha">
+        <placeName>Vidarbha</placeName>
+      </place>
+      <place xml:id="Virāṭa">
+        <placeName>Virāṭa</placeName>
+        <note>Virāṭa's city (Matsya)</note>
+      </place>
+    </listPlace>
+  </body></text>
+</TEI>

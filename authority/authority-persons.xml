@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Persons (authority file)</title></titleStmt>
+      <publicationStmt><p>Working authority file for the Māyurāja edition (draft). Keys are referred to from the texts as p:KEY (see the prefixDef in authority-prefixdef.xml). Keys may be renamed later provided every reference is updated together with the entry xml:id.</p></publicationStmt>
+      <sourceDesc><p>Built from names-candidates.tsv (decisions by the editor), Dwivedi's list of abbreviations (Śṛṅgāraprakāśa edition, Abbreviations.xlsx), and the tags already present in Kāvyānuśāsana chapter 2.</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text><body>
+    <listPerson>
+      <person xml:id="Abhinavagupta">
+        <persName>Abhinavagupta</persName>
+        <note>only tagged so far in ch. 2</note>
+      </person>
+      <person xml:id="Amaru">
+        <persName>Amaruka</persName>
+        <note>forms found: amarukasya (1)</note>
+      </person>
+      <person xml:id="Amr̥tadatta">
+        <persName>Amr̥tadatta</persName>
+        <note>forms found: amr̥tadattasya (1)</note>
+      </person>
+      <person xml:id="Guṇacandra">
+        <persName>Guṇacandra</persName>
+        <note>author of the Nāṭyadarpaṇa (Rāmacandra and Guṇacandra, with the Svopajñavivaraṇa)</note>
+      </person>
+      <person xml:id="Rāmacandra">
+        <persName>Rāmacandra</persName>
+        <note>author of the Nāṭyadarpaṇa (Rāmacandra and Guṇacandra, with the Svopajñavivaraṇa)</note>
+      </person>
+      <person xml:id="Ānandavardhana">
+        <persName>Ānandavardhana</persName>
+        <note>forms found: dhvanikāraḥ (3); dhvanyālōkavr̥ttikārasya (1); ānandavardhanasya (1); (ānandavardhanasya (1)</note>
+      </person>
+      <person xml:id="Bāṇa">
+        <persName>Bāṇa</persName>
+        <note>forms found: bhaṭṭabāṇasya (1)</note>
+      </person>
+      <person xml:id="Bhallaṭa">
+        <persName>Bhallaṭa</persName>
+        <note>forms found: bhallaṭa (4); bhallaṭa° (2)</note>
+        <note>cited by author name (as the work): Bhallaṭaśataka</note>
+      </person>
+      <person xml:id="Bharata">
+        <persName>Bharata</persName>
+        <note>forms found: bharataḥ (7); Bharata (3); bhāratī (1); bharāt (1); bharata (1); bharatamuni (1); bharatasya (1); bhāratyāṁ (1)</note>
+      </person>
+      <person xml:id="Bhartr̥hari">
+        <persName>Bhartr̥hari</persName>
+        <note>forms found: bhartr̥hariṇā (1); bhartr̥hari (1); bhartr̥hariḥ (1)</note>
+        <note>cited by author name (as the work): Bhartr̥hari (śatakas)</note>
+      </person>
+      <person xml:id="Bhaṭṭāditya">
+        <persName>Bhaṭṭāditya</persName>
+        <note>forms found: śārṅgadharapaddhati—bhaṭṭādityasya (1)</note>
+      </person>
+      <person xml:id="Bhaṭṭēndurāja">
+        <persName>Bhaṭṭēndurāja</persName>
+        <note>forms found: bhaṭṭēndurājasya (2)</note>
+      </person>
+      <person xml:id="Bhaṭṭi">
+        <persName>Bhaṭṭi</persName>
+        <note>forms found: bhaṭṭi° (2); bhattiṁ (1)</note>
+        <note>cited by author name (as the work): Bhaṭṭikāvya</note>
+      </person>
+      <person xml:id="Bhavabhūti">
+        <persName>Bhavabhūti</persName>
+        <note>forms found: bhavabhūti (1)</note>
+      </person>
+      <person xml:id="Bhāmaha">
+        <persName>Bhāmaha</persName>
+        <note>forms found: bhāmaha (7); Bhāmaha (2); bhāmahē (1)</note>
+        <note>cited by author name (as the work): Kāvyālaṅkāra of Bhāmaha</note>
+      </person>
+      <person xml:id="Bhāravi">
+        <persName>Bhāravi</persName>
+        <note>forms found: bhāravēḥ× (1)</note>
+      </person>
+      <person xml:id="Bhāsa">
+        <persName>Bhāsa</persName>
+        <note>forms found: bhāsasya (1)</note>
+      </person>
+      <person xml:id="Bhōja">
+        <persName>Bhoja</persName>
+        <note>forms found: bhōjyaṁ (1)</note>
+      </person>
+      <person xml:id="Candraka">
+        <persName>Candraka</persName>
+        <note>forms found: candrakasya (2); candrakakavēḥ (1)</note>
+      </person>
+      <person xml:id="Candrāpīḍa">
+        <persName>Candrāpīḍa</persName>
+        <note>only tagged so far in ch. 2; fictional character (Kādambarī)</note>
+      </person>
+      <person xml:id="Daṇḍin">
+        <persName>Daṇḍin</persName>
+        <note>forms found: daṇḍī (4); Daṇḍī (2); daṇḍaḥ (1)</note>
+      </person>
+      <person xml:id="Dhanika">
+        <persName>Dhanika</persName>
+        <note>forms found: dhanikasya (2)</note>
+      </person>
+      <person xml:id="Dharmakīrti">
+        <persName>Dharmakīrti</persName>
+        <note>forms found: dharmakīrtēḥ (1)</note>
+      </person>
+      <person xml:id="Ghaṇṭaka">
+        <persName>Ghaṇṭaka</persName>
+        <note>forms found: ghaṇṭakasya (1)</note>
+      </person>
+      <person xml:id="Harṣadatta">
+        <persName>Harṣadatta</persName>
+        <note>forms found: harṣadattasya (1)</note>
+      </person>
+      <person xml:id="Hēmacandra">
+        <persName>Hēmacandra</persName>
+        <note>forms found: hēmacandra (2); Hemacandra (2)</note>
+      </person>
+      <person xml:id="Jīvaka">
+        <persName>Jīvaka</persName>
+        <note>forms found: jīvakasya (1)</note>
+      </person>
+      <person xml:id="Kayyaṭa">
+        <persName>Kayyaṭa</persName>
+        <note>forms found: Kayyaṭa (1)</note>
+      </person>
+      <person xml:id="Kāpila">
+        <persName>Kāpila</persName>
+        <note>only tagged so far in ch. 2</note>
+      </person>
+      <person xml:id="Kuntaka">
+        <persName>Kuntaka</persName>
+        <note>forms found: kuntakasya (1)</note>
+      </person>
+      <person xml:id="Lollaṭa">
+        <persName>Lollaṭa</persName>
+        <note>only tagged so far in ch. 2</note>
+      </person>
+      <person xml:id="Mammaṭa">
+        <persName>Mammaṭa</persName>
+        <note>only tagged so far in ch. 2</note>
+      </person>
+      <person xml:id="Māgha">
+        <persName>Māgha</persName>
+        <note>forms found: māghasya (1); māghē (1); māgha (1)</note>
+        <note>cited by author name (as the work): Śiśupālavadha</note>
+      </person>
+      <person xml:id="Nāyaka">
+        <persName>Bhaṭṭanāyaka</persName>
+        <note>forms found: bhaṭṭanāyaka (1)</note>
+        <note>cited by author name (as the work):</note>
+      </person>
+      <person xml:id="Patañjali">
+        <persName>Patañjali</persName>
+        <note>forms found: mahābhāṣyakāraḥ (1); mahābhāṣyakārēṇā (1)</note>
+      </person>
+      <person xml:id="Pāṇini">
+        <persName>Pāṇini</persName>
+        <note>forms found: pāṇinēḥ (1)</note>
+      </person>
+      <person xml:id="Puṇyarāja">
+        <persName>Puṇyarāja</persName>
+        <note>forms found: Puṇyarāja (1)</note>
+      </person>
+      <person xml:id="Rājaśēkhara">
+        <persName>Rājaśekhara</persName>
+        <note>forms found: rājaśēkharasya (1)</note>
+      </person>
+      <person xml:id="Rudraṭa">
+        <persName>Rudraṭa</persName>
+        <note>forms found: rudraṭa (35); Rudraṭa (3); rudraṭa. (2); rudraṭēna (1); rudraṭa° (1)</note>
+        <note>cited by author name (as the work): Kāvyālaṅkāra of Rudraṭa</note>
+      </person>
+      <person xml:id="Sōmēśvara">
+        <persName>Sōmēśvara</persName>
+        <note>forms found: Someśvara (1)</note>
+      </person>
+      <person xml:id="Śabara">
+        <persName>Śabara</persName>
+        <note>forms found: śabarī (1)</note>
+      </person>
+      <person xml:id="Śaṅkuka">
+        <persName>Śaṅkuka</persName>
+        <note>only tagged so far in ch. 2</note>
+      </person>
+      <person xml:id="Śūdraka">
+        <persName>Śūdraka</persName>
+        <note>forms found: śūdrakā (1); śūdraka (1)</note>
+      </person>
+      <person xml:id="Tauta">
+        <persName>Bhaṭṭatauta</persName>
+        <note>forms found: bhaṭṭatātaḥ (1)</note>
+      </person>
+      <person xml:id="Udbhaṭa">
+        <persName>Udbhaṭa</persName>
+        <note>forms found: udbhaṭa (3)</note>
+        <note>cited by author name (as the work): Kāvyālaṅkārasaṅgraha of Udbhaṭa</note>
+      </person>
+      <person xml:id="Vāmana">
+        <persName>Vāmana</persName>
+        <note>forms found: vāmana (4); vāmanīyāḥ (3); Vāmana (3); vāmanaḥ (2); vāmanēna (1)</note>
+        <note>cited by author name (as the work): Kāvyālaṅkārasūtra of Vāmana</note>
+      </person>
+      <person xml:id="Vidyānanda">
+        <persName>Vidyānanda</persName>
+        <note>forms found: vidyānandasya (1)</note>
+      </person>
+      <person xml:id="Vijjikā">
+        <persName>Vijjikā</persName>
+        <note>forms found: vijjākāyāḥ—saduktikarṇāmr̥tē (1)</note>
+        <note>poet; the bracket reads vijjākāyāḥ—saduktikarṇāmr̥tē</note>
+      </person>
+      <person xml:id="Vyāsa">
+        <persName>Vyāsa</persName>
+        <note>forms found: vyāsasya (2)</note>
+      </person>
+      <person xml:id="Vāmanagupta">
+        <persName>Vāmanagupta</persName>
+      </person>
+      <person xml:id="Muktikalaśa">
+        <persName>Muktikalaśa</persName>
+        <note>cited as Bhaṭṭa Muktikalaśa</note>
+      </person>
+      <person xml:id="Śivasvāmin">
+        <persName>Śivasvāmin</persName>
+        <note>cited as Bhaṭṭa Śivasvāmin</note>
+      </person>
+      <person xml:id="Vācaspati">
+        <persName>Vācaspati</persName>
+        <note>cited as Bhaṭṭa Vācaspati</note>
+      </person>
+      <person xml:id="Kālidāsa">
+        <persName>Kālidāsa</persName>
+      </person>
+      <person xml:id="Kātyāyana">
+        <persName>Kātyāyana</persName>
+        <note>Vararuci (Kātyāyana), vārttikakāra</note>
+      </person>
+          <!-- added for the Nāṭyadarpaṇa -->
+      <person xml:id="Bhavanutacūḍa">
+        <persName>Bhavanutacūḍa</persName>
+        <note>bhaṭṭaśrī-bhavanutacūḍa, author of the Kauśalikā nāṭikā (name form as in the Nāṭyadarpaṇa; unverified)</note>
+      </person>
+      <person xml:id="Bhāsarvajña">
+        <persName>Bhāsarvajña</persName>
+        <note>Pāśupata Naiyāyika (Nyāyasāra); named in the Nāṭyadarpaṇa as the typical form of address of a Pāśupata</note>
+      </person>
+      <person xml:id="Bhējjala">
+        <persName>Bhējjala</persName>
+        <note>author of the Rādhāvipralambha (rāsaka)</note>
+      </person>
+      <person xml:id="Bhīmadēva">
+        <persName>Bhīmadēva</persName>
+        <note>father of Vasunāga</note>
+      </person>
+      <person xml:id="Bhīmaṭa">
+        <persName>Bhīmaṭa</persName>
+        <note>author of the Manōramāvatsarāja</note>
+      </person>
+      <person xml:id="Kōhala">
+        <persName>Kōhala</persName>
+        <note>ancient authority on nāṭya (lakṣaṇas of sāṭaka etc.); quoted in the Nāṭyadarpaṇa</note>
+      </person>
+      <person xml:id="Kṣīrasvāmin">
+        <persName>Kṣīrasvāmin</persName>
+        <note>author of the Abhinavarāghava</note>
+      </person>
+      <person xml:id="Vasunāga">
+        <persName>Vasunāga</persName>
+        <note>author of the Pratimāniruddha, son of Bhīmadēva</note>
+      </person>
+      <person xml:id="Viśākhadēva">
+        <persName>Viśākhadēva</persName>
+        <note>author of the Dēvīcandragupta (name form as in the Nāṭyadarpaṇa)</note>
+      </person>
+      <person xml:id="Vīranāga">
+        <persName>Vīranāga</persName>
+        <note>author of the Kundamālā</note>
+      </person>
+      <person xml:id="Śuktivāsakumāra">
+        <persName>Śuktivāsakumāra</persName>
+        <note>author of the Anaṅgasēnāharinandin (spelling unverified)</note>
+      </person>
+      <person xml:id="Vātsyāyana">
+        <persName>Vātsyāyana</persName>
+        <note>author of the Nyāyasūtrabhāṣya</note>
+      </person>
+      <person xml:id="Harivr̥ddha"><persName>Harivr̥ddha</persName><note>added 2026-12-11 from the Kāvyādarśa (Ratnaśrī) e-text; for the editor's review</note></person>
+      <person xml:id="Āryaśūra"><persName>Āryaśūra</persName><note>added 2026-12-11 from the Kāvyādarśa (Ratnaśrī) e-text; for the editor's review</note></person>
+      <person xml:id="Mātr̥cēṭa"><persName>Mātr̥cēṭa</persName><note>added 2026-12-11 from the Kāvyādarśa (Ratnaśrī) e-text; for the editor's review</note></person>
+      <person xml:id="Aśvaghōṣa"><persName>Aśvaghōṣa</persName><note>added 2026-12-11 from the Kāvyādarśa (Ratnaśrī) e-text; for the editor's review</note></person>
+      <person xml:id="Kambala"><persName>Kambala</persName><note>added 2026-12-11 from the Kāvyādarśa (Ratnaśrī) e-text; for the editor's review</note></person>
+      <person xml:id="Ratnaśrījñāna"><persName>Ratnaśrījñāna</persName><note>added 2026-12-11 from the Kāvyādarśa (Ratnaśrī) e-text; for the editor's review</note></person>
+    </listPerson>
+  </body></text>
+</TEI>

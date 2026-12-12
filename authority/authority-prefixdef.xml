@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- To be placed in the teiHeader of each edition file (encodingDesc). With these definitions
+     key="p:Bharata" / ref="p:Bharata" resolves to authority-persons.xml#Bharata and
+     key="w:KāĀ" to authority-works.xml#KāĀ. -->
+<listPrefixDef xmlns="http://www.tei-c.org/ns/1.0">
+  <prefixDef ident="p" matchPattern="(.+)" replacementPattern="authority-persons.xml#$1">
+    <p>Persons: authority-persons.xml.</p>
+  </prefixDef>
+  <prefixDef ident="w" matchPattern="(.+)" replacementPattern="authority-works.xml#$1">
+    <p>Works: authority-works.xml.</p>
+  </prefixDef>
+  <prefixDef ident="c" matchPattern="(.+)" replacementPattern="authority-characters.xml#$1">
+    <p>Characters (dramatis personae, epic and mythological figures): authority-characters.xml.</p>
+  </prefixDef>
+  <prefixDef ident="pl" matchPattern="(.+)" replacementPattern="authority-places.xml#$1">
+    <p>Places: authority-places.xml.</p>
+  </prefixDef>
+</listPrefixDef>
