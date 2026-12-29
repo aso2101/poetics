@@ -341,9 +341,8 @@
       </bibl>
       <bibl xml:id="Rāmā">
         <title>Rāmāyaṇa</title>
-        <idno type="Dwivedi">BāRā.</idno>
         <note>forms found: rāmāyaṇa (2); rāmāyaṇē (1)</note>
-        <note>resolution: was #BāRā</note>
+        <note>an earlier resolution wrongly gave this entry the Dwivedi abbreviation BāRā. (that is the Bālarāmāyaṇa, key BāRā); removed 2026-12-29</note>
       </bibl>
       <bibl xml:id="Rāmābhyu">
         <title>Rāmābhyudaya</title>

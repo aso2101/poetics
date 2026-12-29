@@ -23,7 +23,7 @@
     </sourceDesc>
   </fileDesc>
   <encodingDesc>
-    <projectDesc><p>Text origin: hand-keyed Devanagari XML prepared for SARIT, here transliterated to ISO 15919 (script, not yet proofread against the scan). Printed line breaks (<gi>lb</gi>) have not yet been added.</p></projectDesc>
+    <projectDesc><p>Text origin: hand-keyed Devanagari XML prepared for SARIT, here transliterated to ISO 15919 (script). Printed line breaks (<gi>lb</gi>) were added by Opus readers and single-word corrections made against the scan (2026-12-11); the full proofreading against the scan is not finished. The front matter (PDF pp. 1-28) is not transcribed.</p></projectDesc>
     <editorialDecl>
       <p>@resp="#ed" on <gi>supplied</gi> marks text that stands in square brackets in the printed edition, i.e. supplied by its editors (Thakur and Jha). <gi>gap</gi> with @reason="lost" marks the dot leaders of the print (lacunae of the manuscripts). Daṇḍin's verses are <gi>quote</gi> with @type="base-text" (a separate text embedded in the commentary); verses of other works are <gi>quote</gi> with @type="verse" and @source naming the work (w:KEY). The printed folio numbers of the manuscript are <gi>milestone</gi> with @unit="folio". Lines of asterisks in the print are left as typed. Verse-final dandas and verse numbers are not recorded in the lines (the number is @n on <gi>lg</gi>); the sentence-final danda of prose is "." with <gi>s</gi>.</p>
     </editorialDecl>
@@ -32,7 +32,7 @@
       <prefixDef ident="w" matchPattern="(.+)" replacementPattern="authority-works.xml#$1"><p>Works: authority-works.xml.</p></prefixDef>
     </listPrefixDef>
   </encodingDesc>
-  <revisionDesc><change when="2013-12-18">Initial conversion and validation (SARIT).</change><change when="2026-12-11">Converted to ISO 15919 and the project conventions (script).</change></revisionDesc>
+  <revisionDesc><change when="2013-12-18">Initial conversion and validation (SARIT).</change><change when="2026-12-11">Converted to ISO 15919 and the project conventions (script).</change><change when="2026-12-29">Citation keys checked against the authority files (Mahābhāṣya key MaBhā; four locators corrected to the print); split kārikās given @part; <gi>supplied</gi> with @resp="#ed" around empty source brackets.</change></revisionDesc>
 </teiHeader><text xml:lang="san-Latn">
 <body>
 <pb n="1" xml:id="pb1" facs="pdf29"/>
@@ -346,7 +346,7 @@
 <div type="sūtra" n="23">
 <p><s><lb/>yat pūrvaṁ <quote type="prose" source="w:KāĀ">kāvyaśarīraṁ trividhōddiṣṭaṁ padyaṁ gadyaṁ ca miśraṁ cēti</quote> <supplied resp="#ed"><ref cRef="KāĀ:1.11">1.11</ref></supplied> tatraitā<supplied resp="#ed">vatā</supplied> <lb/>padyaṁ nirdiṣṭam.</s> <s>gadyamadhikr̥tyāha—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.1.23abc" n="23abc">
+  <lg xml:id="KāĀ.1.23abc" n="23" part="I">
     <l><lb/>apādaḥ padasaṁtānō gadyamākhyāyikā kathā</l>
     <l><lb/>iti tasya prabhēdau dvau</l>
   </lg>
@@ -354,7 +354,7 @@
 <p><s><lb/>na vidyatē pādaḥ pādavyavasthā yasminniti na pādō vā apādaḥ pādasvabhāvō na bhavatī-<pb n="16" xml:id="pb16" facs="pdf44"/><lb/>tyarthaḥ.</s> <s>ēvalakṣaṇaṁ gadyam.</s> <s>padyaṁ tu pādasvabhāvaḥ padasantāna ityasaṅkaraḥ.</s> <s>katividhaṁ
 <lb/>tadityāha—ākhyāyikētyādi.</s> <s>tasya gadyasya bhēdau prakārau dvau vijñēyau.</s> <s>katham.</s> <s><lb/>ākhyāyikākathētyēvaṁ<supplied resp="#ed">rū</supplied>pau.</s> <s><supplied resp="#ed">na</supplied> anayōrbhēdaḥ.</s> <s><persName key="p:Bhāmaha">bhāmaha</persName>matēna bhēdamāha—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.1.23d" n="23d">
+  <lg xml:id="KāĀ.1.23d" n="23" part="F">
     <l><lb/>tayōrākhyāyikā kila</l>
   </lg>
 </quote>
@@ -761,7 +761,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <quote type="verse" source="w:Jātaka"><lg>
   <l><lb/>samīkṣyamāṇakṣatajaḥ kṣitīśaḥ kṣapācarairhēmavapuścakāśē</l>
   <l><lb/>sandhyābhitāmrairjalabhāranamraiḥ payōdharairmērurivōpagūḍhaḥ</l>
-</lg></quote> iti <supplied resp="#ed"><ref cRef="Jātaka:8.31"><title key="w:Jātaka"><lb/>jātakamālāyām</title> 8.41</ref></supplied></s></p>
+</lg></quote> iti <supplied resp="#ed"><ref cRef="Jātaka:8.41"><title key="w:Jātaka"><lb/>jātakamālāyām</title> 8.41</ref></supplied></s></p>
 <p><s><lb/>ētacca <persName key="p:Daṇḍin">daṇḍi</persName>nāpyatyantasaṁrādhitamiti śrūyatē.</s> <s>api ca kiyadiha vaktuṁ śakyatē.</s> <s><lb/>sarvamēva hi vaidarbhakāvyaṁ bandhatrayātmakamupalabhyatē.</s> <s>tadanēna vyākhyānēna avaidarbhaḥ prasajyēta.</s> <s><lb/>nacaivam.</s> <s>dr̥ṣṭavirōdhāt.</s> <s>tadana<supplied resp="#ed">va</supplied>gāhitagranthakārābhiprāyasyaitat vyākhyā<supplied resp="#ed">na</supplied>miti <lb/>pratīmaḥ.</s> <s>tasmāttrayō ’pi bandhā yathāvasaramiṣyantē dākṣiṇātyaiḥ, bandhavai<supplied resp="#ed">ṣa</supplied>myamēva tu<lb break="no"/>tairbahu manyatē.</s></p>
 <p><s><lb/>yatpunaḥ—<quote type="prose" source="w:KāĀ"><lb/>bandhaśaithilyadōṣastu darśitaḥ sa<supplied resp="#ed">rva</supplied>kōmala</quote> iti <supplied resp="#ed"><ref cRef="KāĀ:1.69"><lb/>1.69</ref></supplied> <pb n="35" xml:id="pb35" facs="pdf63"/> <lb/>yacca <quote type="prose" source="w:KāĀ">kr̥cchrōdyaṁ nyakṣēṇētyādi</quote> <supplied resp="#ed"><ref cRef="KāĀ:1.72">1.72</ref></supplied> tatsukumārāvasarē cintitam.</s> <s><lb/>bandhaśaithilyakarō ’nuprāsaḥ, dīptamiti ca kr̥cchrōdyaṁ gauḍairbadhyatē, na vaidarbhairityanyatra vā <lb/>tatrārthaḥ.</s> <s>natvayaṁ mr̥dusphuṭabandhaniṣēdhaḥ.</s> <s>iti kiṁ kēna saṁ<milestone n="21a" unit="folio"/>gatam.</s> <s>tasmāt <lb/>trayō ’pi bandhā dākṣiṇātyairiṣyantē, bandhavaiṣamyaṁ tu nēṣṭamiti.</s></p>
 </div>
@@ -824,7 +824,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
   </lg>
 </quote>
 <p><s><lb/>varṇasya svaravyañjanalakṣaṇasya āvr̥ttiḥ punaḥpunaruccāraṇam ityanūdyānuprāsō <lb/>vēditavya iti vighīyatē.</s> <s>prathamastasya prathamaprayuktasyākṣarasya <milestone n="22b" unit="folio"/> anu paścādāsa <lb/>upakṣēpaḥ prayōgaḥ anuprāsaḥ.</s> <s>kvāsau sambhavītyāha—pādēṣvityādi.</s> <s>pādēṣu parvāpēkṣayā <lb/>padēṣu cētyētattu gadyāpēkṣayā draṣṭavyam.</s> <s>dvayōrapi kāvyatayādhikārāt.</s> <s>yadvakṣyati—<quote type="prose" source="w:KāĀ"><lb/>ētad gadyasya jīvitamiti</quote> <supplied resp="#ed"><ref cRef="KāĀ:1.80"><lb/>1.80</ref></supplied></s></p>
-<p><s><lb/>anuṣṭubādau br̥hati ca vr̥ttē gadyē ca sarvatra sannikarṣatō draṣṭavyaḥ yataḥ<lb break="no"/>pratyāsannatayā ’nuprāsō gr̥hyēta.</s> <s>yadāha—pūrvānubhavētyādi.</s> <s>pūrvasya pūrvaprayuktasya varṇasya anubhavaḥ <lb/>śrōtrēṇa grahaṇaṁ pūrvō vā pūrvaprayuktavarṇaviṣayatvāt tasya sambandhī tadanvitattvāt.</s> <s><lb/>pūrvānubhavēnāhitaḥ saṁskāraḥ pūrvānubhavasaṁskāra iti vā madhyapadalōpī samāsa ēva.</s> <s>varṇaḥ <lb/>tajjātīya iti vā ēkākārasmārttavikalpajananaśaktilakṣaṇaḥ.</s> <s>tasya bōdhanī<lb break="no"/>prabōdhikā svānurūpavikalpōtpādanābhimukhyakāriṇī adūratā pratyāsannatā<lb break="no"/>punastadvarṇānubhavasvabhāvā yadi bhavati tadā varṇāvr̥ttiranuprāsaḥ pādēṣu padēṣu ca sampatsyatē.</s> <s><lb/>anyathā tathāvidhānubhavasaṁskāraprabōdhābhāvāttādr̥śavikalpānudayāt anuprāsō na<pb n="38" xml:id="pb38" facs="pdf66"/> <lb/>syāt.</s> <s>tasmāt sa ēvāyaṁ varṇa āvr̥tta iti yāvatānuprāsapratītiḥ kramatē tāvadantaraṁ <lb/>karttavyam.</s> <s>ativyavadhānē tvanuprāsō na labhyatē.</s> <s>yadvakṣyati—<quote type="prose" source="w:KāĀ">na tu rāmāmukhāmbhōja</quote> <supplied resp="#ed"><ref cRef="KāĀ:1.54"><lb/>1.58</ref></supplied> ityādi.</s> <s>atra cānubhava ēva pramāṇam, yathōktaṁ prāk.</s></p>
+<p><s><lb/>anuṣṭubādau br̥hati ca vr̥ttē gadyē ca sarvatra sannikarṣatō draṣṭavyaḥ yataḥ<lb break="no"/>pratyāsannatayā ’nuprāsō gr̥hyēta.</s> <s>yadāha—pūrvānubhavētyādi.</s> <s>pūrvasya pūrvaprayuktasya varṇasya anubhavaḥ <lb/>śrōtrēṇa grahaṇaṁ pūrvō vā pūrvaprayuktavarṇaviṣayatvāt tasya sambandhī tadanvitattvāt.</s> <s><lb/>pūrvānubhavēnāhitaḥ saṁskāraḥ pūrvānubhavasaṁskāra iti vā madhyapadalōpī samāsa ēva.</s> <s>varṇaḥ <lb/>tajjātīya iti vā ēkākārasmārttavikalpajananaśaktilakṣaṇaḥ.</s> <s>tasya bōdhanī<lb break="no"/>prabōdhikā svānurūpavikalpōtpādanābhimukhyakāriṇī adūratā pratyāsannatā<lb break="no"/>punastadvarṇānubhavasvabhāvā yadi bhavati tadā varṇāvr̥ttiranuprāsaḥ pādēṣu padēṣu ca sampatsyatē.</s> <s><lb/>anyathā tathāvidhānubhavasaṁskāraprabōdhābhāvāttādr̥śavikalpānudayāt anuprāsō na<pb n="38" xml:id="pb38" facs="pdf66"/> <lb/>syāt.</s> <s>tasmāt sa ēvāyaṁ varṇa āvr̥tta iti yāvatānuprāsapratītiḥ kramatē tāvadantaraṁ <lb/>karttavyam.</s> <s>ativyavadhānē tvanuprāsō na labhyatē.</s> <s>yadvakṣyati—<quote type="prose" source="w:KāĀ">na tu rāmāmukhāmbhōja</quote> <supplied resp="#ed"><ref cRef="KāĀ:1.58"><lb/>1.58</ref></supplied> ityādi.</s> <s>atra cānubhava ēva pramāṇam, yathōktaṁ prāk.</s></p>
 </div>
 
 <div type="sūtra" n="56">
@@ -1454,7 +1454,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
     <seg type="pāda"><lb/>tathāvidhānyēva yadaprayatnā-</seg>
     <seg type="pāda"><lb break="no"/>jjanmāntarē svapna ivācaranti</seg>
   </l>
-</lg></quote> iti <supplied resp="#ed"><ref cRef="Jātaka:"><lb/>jātakamālāyām pr̥ḥ 95</ref></supplied></s></p><pb n="60" xml:id="pb60" facs="pdf88"/>
+</lg></quote> iti <supplied resp="#ed"><ref cRef="Jātaka:pr̥ 95"><lb/>jātakamālāyām <choice><orig>pr̥ḥ</orig><corr resp="#Claude">pr̥</corr></choice> 95</ref></supplied></s></p><pb n="60" xml:id="pb60" facs="pdf88"/>
 <p><s><lb/>pūrvā cāsau pūrvajanmabhāvitatvāt, vāsanā cēti vigrahaḥ.</s> <s>saiva guṇō viśēṣaḥ, <lb/>sadbhiḥ stutatvāt.</s> <s><milestone n="37a" unit="folio"/> tasyā vā guṇaḥ yathāpratyayaṁ prabōdhaḥ<lb break="no"/>svānurūpakāryajananābhimukhalakṣaṇō viśēṣastaṁ hētubhāvēna anubadhnāti, apēkṣata iti<lb break="no"/>pūrvavāsanāguṇānubandhi.</s> <s>pratibhānaṁ prajñā tacca prakaraṇāt kāvyaviṣayakam.</s> <s>adbhutamāścaryaṁ lōkasya<lb break="no"/>kathamīdr̥śaṁ pratibhānaṁ yathēti vismayajanakatvād durlabhaṁ vādbhutam.</s> <s>naisargikī pratibhēti yāvat.</s> <s><lb/>yadyapina vidyatē yēṣāṁ tairapi kāvyābhyāsaḥ karaṇīyaḥ.</s> <s>ēvaṁ nāsau niṣphalā<lb break="no"/>bhaviṣyatītyāha—śrutēnētyādi.</s> <s>śrutēna kāvyāṅgavidyāviṣayēṇa śravaṇēna bahunā nirmalēna.</s> <s>yathōktaṁ <lb/>prāk.</s> <s>yatnēna cābhiyōgēna amandēna yathōktaṁ pūrvam.</s> <s>karaṇēna hētunā puruṣēṇōpāsitā <lb/>samārādhitā abhyastēti yāvat.</s> <s>vāk kāvyāṅgakriyākalpādividyālakṣaṇaviśiṣṭā <lb/>arthātprakaraṇādvā tadanyathānupapattyā kāvyasampadō ’rthaḥ sāmarthyam.</s> <s><lb break="no"/>kāvyavyutpattiprastāvaḥ prakaraṇam.</s> <s>yathōktam—
 <quote type="verse">
   <lg>
@@ -1479,7 +1479,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 </quote>
 <p><s><lb/>yata ēvaṁ na niṣphalaṁ vāgupāsanaṁ tattasmāt kāraṇāt astatandrairanalasō bhūtvā <lb/>aniśam anavaratam abhiyōgāvicchēdāt kramāt śrutacintābhāvanākramēṇa<lb break="no"/>sampradāyasādguṇyārthavartinā yathōktaṁ prāk.</s> <s>upāsyā samārādhyā.</s> <s>abhyasanīyā yāvatprasīdati.</s> <s><lb/>yathōkta<persName key="p:Mātr̥cēṭa">mācāryamātr̥cēṭēna</persName>—</s></p>
 <pb n="61" xml:id="pb61" facs="pdf89"/>
-<quote source="Mātṛceṭa" type="verse">
+<quote source="p:Mātr̥cēṭa" type="verse">
 <lg><l>
     <seg type="pāda"><lb/>adhītya tāvat khilamēva bhidyatē</seg>
     <seg type="pāda"><lb/>kr̥ṣistu tasya śramaṇādvibhāvyatē</seg>
@@ -1507,7 +1507,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
     <seg type="pāda"><lb/>saṁpūrṇā narapaśubhiśca nirdhanaiśca</seg>
   </l>
 </lg>
-</quote> <lb/><ref/><!-- (Mahāsubhāṣitasaṅgraha 5293 = Mokṣopāya 2.5.28) !-->
+</quote> <lb/><supplied resp="#ed"><ref/></supplied><!-- (Mahāsubhāṣitasaṅgraha 5293 = Mokṣopāya 2.5.28) !-->
 <p><s><lb/>atha kathañcit svayaṁ kāvyakriyālasaścētat tādr̥śaḥ tathāpi parakāvyakōvidaḥ svayaṁ ca <lb/>kiñcitkaraḥ tadvidāmādēyō bhaviṣyatīti sarvathāvaiphalyaparihāramāha—kr̥śa ityādi.</s> <s><lb/>kavitvē svayaṁ kāvyakaraṇē kr̥śē mandē ’pi sati sargabandhādyanirvahaṇāt.</s> <s>kr̥śē vā asati <lb/>kavitvē ’pi muktakādērapi akaraṇāt.</s> <s>tathāpi darśanāt.</s> <s>bhinnā hi śaktiḥ puṁsām.</s> <s><lb/>yathōktam—</s></p>
 <quote type="verse">
 <lg>
@@ -2150,7 +2150,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <lg>
   <l><lb/>sāmānyaguṇanirdēśāt trayamapyuditaṁ nanu</l>
   <l><lb/>mālōpamādi tatsarvaṁ na jyāyān vistarō vr̥thā</l>
-</lg></quote> <supplied resp="#ed"><ref cRef="Bhāmaha:2.36-38"><lb/>kāvyālaṅkāra 2. 37-38</ref></supplied> <pb n="78" xml:id="pb78" facs="pdf106"/> <lb/>iti matāntaraṁ nirastam.</s> <s>ēvaṁ hi— <quote type="verse" source="w:Bhāmaha"><lg>
+</lg></quote> <supplied resp="#ed"><ref cRef="Bhāmaha:2.37-38"><lb/>kāvyālaṅkāra 2. 37-38</ref></supplied> <pb n="78" xml:id="pb78" facs="pdf106"/> <lb/>iti matāntaraṁ nirastam.</s> <s>ēvaṁ hi— <quote type="verse" source="w:Bhāmaha"><lg>
   <l><lb/>samānavastunyāsēna prativastūmapēṣyatē</l>
   <l><lb/>yathēvānabhidhānē ’piṁ guṇasāmyapratītitaḥ</l>
 </lg></quote> <supplied resp="#ed"><ref cRef="Bhāmaha:2.34"><title key="w:Bhāmaha"><lb/>kāvyālaṅkārē</title> 2. 34</ref></supplied> <lb/>ityādinā prativastūpamādirapi kathaṁ na vr̥thā syāt, sāmānyaguṇanirdēśēnaiva gatārtha<lb break="no"/>tvāt ? arthaprapañcārthamētadiṣyatē <supplied resp="#ed">cēt,</supplied> tadihāpi samānamiti yatkiñcidētat.</s></p>
@@ -3921,7 +3921,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
   <l><lb/>hētōrniṣēdhanāt tasya yat phalasya vibhāvanam</l>
   <l><lb/>jñēyā vibhāvanēnaivāsāvēvaṁ kathyatē yathā</l>
 </lg></quote>
-<lb/><ref/>
+<lb/><supplied resp="#ed"><ref/></supplied>
 <lb/>ityuktā.</s> <s>na tu pūrvaṁ kāraṇa vinā vibhāvanaiva sā kathitēna vidhinā.</s> <s>nanu sarvathā <lb/>hētuniṣēdhē kathaṁ phalasyōdayaḥ ? svabhāvāditi cēt- kō ’yaṁ svabhāvaḥ, phalasya <lb/>tasyānyasya vā ? na tāvadasya svayamēva niṣēdhāt.</s> <s>svābhāvikaphalābhyudayāt.</s> <s>phala<lb break="no"/>syāpi svabhāvaḥ satō ’satō vā ? satastāvat svabhāvō na hētuḥ.</s> <s>svabhāvavat tadavyati<lb break="no"/>rēkāt phalasyāpi siddhatvāt.</s> <s>svabhāvāt phalaṁ jñāyata iti riktā vācōyuktiḥ.</s> <s><lb/>na ca bhāvasvabhāvayōrbhēdaḥ.</s> <s>tattvagrahaṇānniḥsvabhāvatvaprasaṅgāt.</s> <s>tasyēti sambandhā<lb break="no"/>yōgācca.</s> <s>vikalpanirmitastvaparīkṣākṣamō na niṣidhyatē.</s> <s>bhēdaḥ phalasya svabhāva iti.</s><s><note type="footnote" place="foot" n="1" xml:id="fn130-1"><gap reason="editorial"/></note> <lb/>asatō ’pi sutarāṁ na hētuḥ.</s> <s>tadavyatirēkēṇa tadvatsvabhāvasyāsyāpyasattvāt.</s> <s>kathaṁ sva<lb break="no"/>bhāvāt phalaṁ bhavati ? na hyasatō janakatvamatiprasaṅgāt.</s> <s>tatkathaṁ svābhāvikavibhāvanēyaṁ<pb n="131" xml:id="pb131" facs="pdf161"/>
 <lb/>na viruddhyatē.</s> <s>kāvyē ca tathāvidhaprastāvavyatirēkēṇa viruddhaṁ nādriyata iti <lb/>uktam.</s> <s>ucyatē.</s> <s>ihāpyadr̥ṣṭādikaṁ nimittaṁ tathāvidhamastyēva vastunaḥ.</s> <s>tathāpi <lb/>lōkastadupēkṣamāṇaḥ prasiddhaṁ ca kāraṇam tādr̥śamapaśyan svābhāvikaṁ phalamiti <lb/>vyavaharati.</s> <s>lōkavyavahārānna virōdhi <milestone n="65a" unit="folio"/> ca kāvyamiti.</s> <s>tadanusārēṇa svābhāvikaṁ <lb/>phalaṁ vibhāvyatē.</s> <s>śāstrīyō ’pi cāyaṁ svābhāvikaphalavādaḥ yadāhuḥ—</s></p>
 <quote type="verse"><lg>
@@ -4197,7 +4197,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
     <l><lb/>nōpamānaṁ tiṅantēnētityakramyāptabhāṣitam</l>
   </lg>
 </quote>
-<p><s><lb/>kēṣāñcid vādināmihōtprēkṣāyāmupamā iyamiti upamābhrānti<supplied resp="#ed">ḥ</supplied> viparyāsō <lb/>janyatē.</s> <s>ivaśrutyā ivaśabdēna.</s> <s>ivaśabdō ’yamupamāsūcaka iha ucyatē.</s> <s>tasmādiyamupamēti <lb/>bhrāmyanti kēcit.</s> <s>iyaṁ ca kalpanā tāvadāgamaviruddhētyāha,—nētyādi.</s> <s>tiṅantēna <lb/>ākhyātēna kriyāpradhānēna saha kasyacit upamānaṁ sādr̥śyapratītirnāstīti yadāptānāṁ <lb/>yathā<supplied resp="#ed">rtha</supplied>darśināṁbhāṣitaṁ<note type="footnote" place="foot" n="1" xml:id="fn141-1"><ref cRef="MahāBhā:3.1.7"><title key="w:MahāBhā"><lb/>mahābhāṣyē</title> 3.1.7</ref></note> vacanam āgamaḥ tallakṣaṇatvādāgamasya.</s> <s>āptō<supplied resp="#ed">pa</supplied>dēśaḥ <lb/>pramāṇamāgama iti.</s> <s>tadatikramyāpramāṇīkr̥tya ivaśabdadarśanāt tairāptavacanamati<lb break="no"/>krāntamupamēti ca bhrāntamiti.</s> <s>ivaśabdasya āptavacanātikramaṁ bhrāntijananaṁ <milestone n="69a" unit="folio"/>ca <lb/>prati kartr̥tvaṁ vivakṣitamiti.</s></p>
+<p><s><lb/>kēṣāñcid vādināmihōtprēkṣāyāmupamā iyamiti upamābhrānti<supplied resp="#ed">ḥ</supplied> viparyāsō <lb/>janyatē.</s> <s>ivaśrutyā ivaśabdēna.</s> <s>ivaśabdō ’yamupamāsūcaka iha ucyatē.</s> <s>tasmādiyamupamēti <lb/>bhrāmyanti kēcit.</s> <s>iyaṁ ca kalpanā tāvadāgamaviruddhētyāha,—nētyādi.</s> <s>tiṅantēna <lb/>ākhyātēna kriyāpradhānēna saha kasyacit upamānaṁ sādr̥śyapratītirnāstīti yadāptānāṁ <lb/>yathā<supplied resp="#ed">rtha</supplied>darśināṁbhāṣitaṁ<note type="footnote" place="foot" n="1" xml:id="fn141-1"><ref cRef="MaBhā:3.1.7"><title key="w:MaBhā"><lb/>mahābhāṣyē</title> 3.1.7</ref></note> vacanam āgamaḥ tallakṣaṇatvādāgamasya.</s> <s>āptō<supplied resp="#ed">pa</supplied>dēśaḥ <lb/>pramāṇamāgama iti.</s> <s>tadatikramyāpramāṇīkr̥tya ivaśabdadarśanāt tairāptavacanamati<lb break="no"/>krāntamupamēti ca bhrāntamiti.</s> <s>ivaśabdasya āptavacanātikramaṁ bhrāntijananaṁ <milestone n="69a" unit="folio"/>ca <lb/>prati kartr̥tvaṁ vivakṣitamiti.</s></p>
 </div><!-- sūtra !-->
 <div type="sūtra" n="226">
 <p><s><lb/>nanvāptavacanaṁ nyāyasaṁvādi pramāṇam.</s> <s>na punarāptabhāṣitamiti vibhīṣikāmātrēṇa.</s> <s><lb/>na cātra kācid yuktiḥ.</s> <s>kēvalaṁ śraddhāmātramiti.</s> <s>yuktisaṁvāditāmāptavādasya darśayannāha</s></p>
@@ -5481,7 +5481,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <div type="sūtra" n="338">
 <p><s><lb/>virōdhamupasaṁ<supplied resp="#ed">harati</supplied>—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.2.338ab" n="338ab">
+  <lg xml:id="KāĀ.2.338ab" n="338" part="I">
     <l><lb/>ityanēkaprakārō ’yamalaṅkāraḥ pratāyatē</l>
   </lg>
 </quote>
@@ -5499,7 +5499,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <div type="sūtra" n="338">
 <p><s><lb/>aprastutastōtramādarśayannāha—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.2.338cd" n="338cd">
+  <lg xml:id="KāĀ.2.338cd" n="338" part="F">
     <l><lb/>aprastutapraśaṁsā syādaprakrāntēpu yā stutiḥ</l>
   </lg>
 </quote>
@@ -5681,7 +5681,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <div type="sūtra" n="353">
 <p><s><lb/>sahōktimupa<supplied resp="#ed">saṁharati</supplied>—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.2.353ab" n="353ab">
+  <lg xml:id="KāĀ.2.353ab" n="353" part="I">
     <l><lb/>ityudāhr̥tayō dattāḥ sahōktēratra kāścana</l>
   </lg>
 </quote>
@@ -5694,7 +5694,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <div type="sūtra" n="353">
 <p><s><lb/>parivr̥ttiṁ nidarśayannāha—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.2.353cd" n="353cd">
+  <lg xml:id="KāĀ.2.353cd" n="353" part="F">
     <l><lb/>kriyatē parivr̥ttēśca kiñcidrūpanirūpaṇam</l>
   </lg>
 </quote>
@@ -5812,14 +5812,14 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <div type="sūtra" n="357">
 <p><s><lb/>sō ’pyutprēkṣāviśēṣatvāt utprēkṣāsaṁgr̥hīta iti darśayannāha—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.2.357ab" n="357ab">
+  <lg xml:id="KāĀ.2.357ab" n="357" part="I">
     <l><lb/>utprēkṣābhēda ēvāsāvutprēkṣāvayavō ’pi yaḥ</l>
   </lg>
 </quote>
 <p><s><lb/>yaḥ parairutprēkṣāvayavaḥ pr̥thaguktaḥ asau sō ’pi cāyamutprēkṣāyā bhēdō viśēṣaḥ <lb/>kaścit.</s> <s>tatastatsaṁgr̥hīta ēvēti nāsaṁgrahaḥ kaścit.</s></p>
 <p><s><lb/>saṁsr̥ṣṭiṁ vyācaṣṭē—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.2.357cd" n="357cd">
+  <lg xml:id="KāĀ.2.357cd" n="357" part="F">
     <l><lb/>nānālaṅkārasaṁsr̥ṣṭiḥ saṁsr̥ṣṭistu nigadyatē</l>
   </lg>
 </quote>
@@ -7167,7 +7167,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <div type="sūtra" n="96">
 <p><s><lb/>duṣkaramārgamupasaṁharati—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.3.96ab" n="96ab">
+  <lg xml:id="KāĀ.3.96ab" n="96" part="I">
     <l><lb/>iti duṣkaramārgō ’pi kiñcidādarśitakramaḥ</l>
   </lg>
 </quote>
@@ -7180,7 +7180,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <div type="sūtra" n="96">
 <p><s><lb/>prahēlikā anubadhnannāha—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.3.96cd" n="96cd">
+  <lg xml:id="KāĀ.3.96cd" n="96" part="F">
     <l><lb/>prahēlikāprakārāṇāṁ punaruddiśyatē gatiḥ</l>
   </lg>
 </quote>
@@ -7570,18 +7570,18 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <lb/>iti.</s> <s>tathā
   <quote type="prose">
     <l><lb/>hētubhistrāṇamupētaṁ naiva yō hataḥ</l>
-  </quote><lb/> <ref/>
+  </quote><lb/> <supplied resp="#ed"><ref/></supplied>
 <lb/>ityādiḥ.</s> <s>anyatra tadvistaraḥ.</s> <s>hētuḥ, tasyā ēvaṁrūpāyāḥ pratijñāyā sādhanabhūtō ’rthaḥ <lb/>trirūpō ’nyō vā.</s> <s>tasyāpi tallakṣaṇaśāstrē vistaraḥ.</s> <s>dr̥ṣṭāntaḥ sādhyasādhanayōḥ sambandha<lb break="no"/>pratipattiviṣayabhūtō ’rthaḥ kaścit.</s> <s>sa ca sādharmyadr̥ṣṭāntō vaidharmyadr̥ṣṭāntaścētyādinā <lb/>anyatra nirṇītaḥ.</s> <s>tēṣāṁ trayāṇāṁ hāniryathā<supplied resp="#ed">kramaṁ</supplied> pratijñāhētudr̥ṣṭāntahāniḥ.</s> <s><supplied resp="#ed">dvandvāt <lb/>paraṁ śrūyamāṇasya</supplied> pratyēkamabhisambandhāt pratijñāhāniḥ hētuhāniḥ dr̥ṣṭāntahāniścēti <lb/>trividhō bhavati.</s> <s>tatra pratijñāhāniḥ- tayaiva pratijñayā hētunā siddhāntēna sarvāgamaiḥ <lb/>prasiddhadharmatayā pratyakṣēṇa ca bādhētyanēkadhā.</s> <s>yathōktaṁ bhāmahēna—
   <quote type="verse" source="w:Bhāmaha">
     <lg>
       <l><lb/>tadarthahētusiddhāntasarvāgamavirōdhinī</l>
       <l><milestone n="113b" unit="folio"/> <lb/>prasiddhadharmā pratyakṣabādhinī cēti duṣyati</l>
     </lg>
-  </quote> <supplied resp="#ed"><ref cRef="Bhāmaha:5.93"><title key="w:Bhāmaha"><lb/>kāvyālaṅkārē</title> 5. 13</ref></supplied>
+  </quote> <supplied resp="#ed"><ref cRef="Bhāmaha:5.13"><title key="w:Bhāmaha"><lb/>kāvyālaṅkārē</title> 5. 13</ref></supplied>
 <lb/>iti.</s> <s>hētuhānirasiddhatvādilakṣaṇaḥ.</s> <s>yathōktam—
   <quote type="prose" source="w:Bhāmaha">
     <l><lb/>hētustrilakṣaṇō jñēyō hētvābhāsō viparyayāt</l>
-  </quote> <supplied resp="#ed"><ref cRef="Bhāmaha:5.29"><title key="w:Bhāmaha"><lb/>kāvyālaṅkārē</title> 5. 21</ref></supplied>
+  </quote> <supplied resp="#ed"><ref cRef="Bhāmaha:5.21"><title key="w:Bhāmaha"><lb/>kāvyālaṅkārē</title> 5. 21</ref></supplied>
 <lb/>iti.</s> <s>tasyānyatra vistaraḥ.</s> <s>dr̥ṣṭāntahāniḥ sādhyadharmavirahādirūpāt.</s> <s>taduktam—
   <quote type="verse" source="w:Bhāmaha">
     <lg>
@@ -7725,7 +7725,7 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
     <l><lb/>vismayē ca viṣādē ca kōpē dainyē ca vāraṇē</l>
     <l><lb/>prasādē caiva harṣē ca padamēkaṁ dvirucyatē</l>
   </lg>
-  </quote><lb/> <ref/>
+  </quote><lb/> <supplied resp="#ed"><ref/></supplied>
 <lb/>iti.</s></p>
 </div><!-- sūtra !-->
 
@@ -8072,13 +8072,13 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 <div type="sūtra" n="167-168">
 <p><s><lb/>kālavirōdhamudāharannāha—</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.3.167ab" n="167ab">
+  <lg xml:id="KāĀ.3.167ab" n="167" part="I">
     <l><lb/>padminī naktamunnidrā sphuṭatyahni kumudvatī</l>
   </lg>
 </quote>
 <p><s><milestone n="120b" unit="folio"/><lb/>naktaṁ rātrau unnidrā vikasitā padminī, rātrirūpakālaviruddhamētat.</s> <s><lb/>padminyā naktaṁ prabōdhāsambhavāt.</s> <s>kumudvatī kumudinī sphuṭati vikasati ahni dinē.</s> <s><lb/>ētad divasarūpasamayaviruddham, divā kumudvatīvikāsābhāvāt.</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.3.167cd" n="167cd">
+  <lg xml:id="KāĀ.3.167cd" n="167" part="F">
     <l><lb/>madhurutphullaniculō nidāghō mēghadurdinaḥ</l>
   </lg>
 </quote>
@@ -8138,13 +8138,13 @@ yathōktaṁ tatraiva.</s> <s><lb/>ityēvamanēna rūpēṇānēkaḥ prākr̥ta
 
 <div type="sūtra" n="173-174">
 <quote type="base-text">
-  <lg xml:id="KāĀ.3.173ab" n="173ab">
+  <lg xml:id="KāĀ.3.173ab" n="173" part="I">
     <l><lb/>iti laukika ēvāyaṁ virōdhaḥ sarvagarhitaḥ</l>
   </lg>
 </quote>
 <p><s><lb/>laukikō lōkavidita ēva ata ēva sarvaiḥ śiṣṭai<supplied resp="#ed">ranyai</supplied>śca garhitō ninditaḥ.</s> <s><lb/>naivēdr̥śaṁ kaścit svastha<supplied resp="#ed">ḥ</supplied> prayuṅktē.</s> <s>kēvalaṁ lōkaviruddhō bhavannēvaṁ bhavēditi itthaṁ <lb/>sambhavamātrēṇa darśitaḥ.</s></p>
 <quote type="base-text">
-  <lg xml:id="KāĀ.3.173cd" n="173cd">
+  <lg xml:id="KāĀ.3.173cd" n="173" part="F">
     <l><lb/>virōdhō hētuvidyāsu nyāyākhyāsu nidarśyatē</l>
   </lg>
 </quote>
