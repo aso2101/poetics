@@ -9,6 +9,9 @@
   </teiHeader>
   <text><body>
     <listPlace>
+      <place xml:id="Aṅga">
+        <placeName>Aṅga</placeName>
+      </place>
       <place xml:id="Ayōdhyā">
         <placeName>Ayōdhyā</placeName>
       </place>
@@ -31,12 +34,22 @@
         <placeName>Kiṣkindhā</placeName>
         <note>Kiṣkindhā (in verse)</note>
       </place>
+      <place xml:id="Kōśala">
+        <placeName>Kōśala</placeName>
+      </place>
+      <place xml:id="Kuntala">
+        <placeName>Kuntala</placeName>
+      </place>
       <place xml:id="Kuru">
         <placeName>Kuru</placeName>
         <note>Kuru country (example)</note>
       </place>
       <place xml:id="Laṅkā">
         <placeName>Laṅkā</placeName>
+      </place>
+      <place xml:id="Lāvāṇaka">
+        <placeName>Lāvāṇaka</placeName>
+        <note>Lākṣāgr̥ha (lāvāṇaka, lāvāṇika), Vēṇīsaṁhāra</note>
       </place>
       <place xml:id="Magadha">
         <placeName>Magadha</placeName>

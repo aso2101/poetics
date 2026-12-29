@@ -12,9 +12,17 @@
       <person xml:id="Abhimanyu">
         <persName>Abhimanyu</persName>
       </person>
+      <person xml:id="Aghōraghaṇṭa">
+        <persName>Aghōraghaṇṭa</persName>
+        <note>Mālatīmādhava (Aghōraghaṇṭa and Kapālakuṇḍalā)</note>
+      </person>
       <person xml:id="Ahalyā">
         <persName>Ahalyā</persName>
         <note>Śakra/Indra and Ahalyā</note>
+      </person>
+      <person xml:id="Aja">
+        <persName>Aja</persName>
+        <note>Raghuvaṁśa; husband of Indumatī</note>
       </person>
       <person xml:id="Arjuna">
         <persName>Arjuna</persName>
@@ -25,6 +33,10 @@
       </person>
       <person xml:id="Aṅgada">
         <persName>Aṅgada</persName>
+      </person>
+      <person xml:id="Balarāma">
+        <persName>Balarāma</persName>
+        <note>Kr̥ṣṇāgraja = Balarāma</note>
       </person>
       <person xml:id="Bhagadatta">
         <persName>Bhagadatta</persName>
@@ -105,7 +117,7 @@
       </person>
       <person xml:id="Draupadī">
         <persName>Draupadī</persName>
-        <note>Draupadī as Kr̥ṣṇā (verse); Mahābhārata</note>
+        <note>Draupadī as Kr̥ṣṇā (verse); Pāñcālī (Pāñcālyā); Mahābhārata</note>
       </person>
       <person xml:id="Drupada">
         <persName>Drupada</persName>
@@ -137,7 +149,7 @@
       </person>
       <person xml:id="Garuḍa">
         <persName>Garuḍa</persName>
-        <note>Vainatēya; Garuḍa (Nāgānanda)</note>
+        <note>Vainatēya; Tārkṣya = Garuḍa; Garuḍa (Nāgānanda)</note>
       </person>
       <person xml:id="Gaurī">
         <persName>Gaurī</persName>
@@ -171,9 +183,14 @@
       </person>
       <person xml:id="Indrajit">
         <persName>Indrajit</persName>
+        <note>Śakrajit = Indrajit</note>
       </person>
       <person xml:id="Indulēkhā">
         <persName>Indulēkhā</persName>
+      </person>
+      <person xml:id="Indumatī">
+        <persName>Indumatī</persName>
+        <note>Raghuvaṁśa; wife of Aja</note>
       </person>
       <person xml:id="Janaka">
         <persName>Janaka</persName>
@@ -199,6 +216,10 @@
       <person xml:id="Kalahaṁsa">
         <persName>Kalahaṁsa</persName>
         <note>Kalahaṁsa (Nalavilāsa)</note>
+      </person>
+      <person xml:id="Kapālakuṇḍalā">
+        <persName>Kapālakuṇḍalā</persName>
+        <note>Mālatīmādhava</note>
       </person>
       <person xml:id="Kapiñjala">
         <persName>Kapiñjala</persName>
@@ -327,9 +348,13 @@
       <person xml:id="Padmāvatī">
         <persName>Padmāvatī</persName>
       </person>
+      <person xml:id="Pāñcālaka">
+        <persName>Pāñcālaka</persName>
+        <note>Vēṇīsaṁhāra</note>
+      </person>
       <person xml:id="Paraśurāma">
         <persName>Paraśurāma</persName>
-        <note>Paraśurāma (Mahāvīracarita)</note>
+        <note>Paraśurāma (Mahāvīracarita); Jāmadagnya = Paraśurāma</note>
       </person>
       <person xml:id="Pradyumna">
         <persName>Pradyumna</persName>
@@ -405,6 +430,10 @@
       <person xml:id="Samudravijaya">
         <persName>Samudravijaya</persName>
       </person>
+      <person xml:id="Śēkharaka">
+        <persName>Śēkharaka</persName>
+        <note>Nāgānanda (viṭa)</note>
+      </person>
       <person xml:id="Sindhurāja">
         <persName>Sindhurāja</persName>
         <note>Jayadratha</note>
@@ -433,7 +462,7 @@
       </person>
       <person xml:id="Sītā">
         <persName>Sītā</persName>
-        <note>Vaidēhī = Sītā; Kr̥tyārāvaṇa</note>
+        <note>Vaidēhī = Sītā; Janaka's daughter (janakātmajā, janakatanayā) = Sītā; Kr̥tyārāvaṇa</note>
       </person>
       <person xml:id="Sūryahāsa">
         <persName>Sūryahāsa</persName>
