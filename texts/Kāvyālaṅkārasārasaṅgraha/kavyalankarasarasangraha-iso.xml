@@ -25,14 +25,14 @@
   <body>
    <pb n="1" xml:id="pb1" facs="pdf44"/>
    <head type="title">
-    <lb n="0"/>. śrīḥ .</head>
+    <lb n="0"/>śrīḥ</head>
    <head type="title">
     <lb n="0"/>kāvyālaṁkārasārasaṁgrahaḥ</head>
    <head type="title">
-    <lb n="0"/>laghuvr̥ttisamētaḥ .</head>
+    <lb n="0"/>laghuvr̥ttisamētaḥ</head>
    <div type="varga" n="1">
     <head>
-     <lb n="0"/>prathamō vargaḥ .</head>
+     <lb n="0"/>prathamō vargaḥ</head>
     <div type="block">
      <lg type="kārikā" n="1" ana="#chapter-local">
       <l>
@@ -100,7 +100,7 @@
      <p>
       <lb n="15" ana="#margin15"/>nanu chēkānuprāsalakṣaṇādanantaraṁ punaruktavadābhāsōdāharaṇaṁ paṭhyatē .<lb n="16"/>tatkathaṁ punaruktavadābhāsalakṣaṇavyākhyānasamaya ēva tasyōpanyāsaḥ kr̥taḥ .<lb n="17"/>ucyatē . udāharaṇapradarśanamantarēṇa lakṣaṇārthasya duradhigamatvādihaiva<lb n="18"/>tadupanyastamityadōṣaḥ . ēvamuttaratrāpi pramēyaśayyānusārēṇa granthapāṭhakramavi<lb break="no" n="19"/>paryāsēna vyākhyāyāṁ nāsūyitavyaṁ pāṭhakramādārthasya kramasya balīyastvāt .</p>
      <head type="sub-heading">
-      <lb n="20" ana="#margin20"/>chēkānuprāsaḥ .</head>
+      <lb n="20" ana="#margin20"/>chēkānuprāsaḥ</head>
      <lg type="kārikā" part="F" xml:id="kc72" prev="#kp72" n="3" ana="#chapter-local">
       <l>
        <lb n="21"/>chēkānuprāsastu dvayōrdvayōḥ susadr̥śōktikr̥tau</l>
@@ -157,7 +157,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="16"/>upanāgarikā .</head>
+      <lb n="16"/>upanāgarikā</head>
      <lg type="kārikā" n="5" ana="#chapter-local">
       <l>
        <lb n="17"/>sarūpasaṁyōgayutāṁ mūrdhni vargāntyayōgibhiḥ</l>
@@ -186,7 +186,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="9"/>grāmyā .</head>
+      <lb n="9"/>grāmyā</head>
      <lg type="kārikā" n="6" ana="#chapter-local">
       <l>
        <lb n="10" ana="#margin10"/>śēṣairvarṇairyathāyōgaṁ kathitāṁ kōmalākhyayā</l>
@@ -221,7 +221,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="1"/>lāṭānuprāsaḥ .</head>
+      <lb n="1"/>lāṭānuprāsaḥ</head>
      <lg type="kārikā" n="8" ana="#chapter-local">
       <l>
        <lb n="2"/>svarūpārthāviśēṣēpi punaruktiḥ phalāntarāt</l>
@@ -335,7 +335,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="7"/>rūpakam .</head>
+      <lb n="7"/>rūpakam</head>
      <lg type="kārikā" n="11" ana="#chapter-local">
       <l>
        <lb n="8"/>śrutyā saṁbandhavirahādyatpadēna padāntaram</l>
@@ -511,7 +511,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="3"/>dīpakam .</head>
+      <lb n="3"/>dīpakam</head>
      <lg type="kārikā" n="14" ana="#chapter-local">
       <l>
        <lb n="4"/>ādimadhyāntaviṣayāḥ prādhānyētarayōginaḥ</l>
@@ -569,7 +569,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="1"/>upamā .</head>
+      <lb n="1"/>upamā</head>
      <lg type="kārikā" n="15" ana="#chapter-local">
       <l>
        <lb n="2"/>yaccētōhāri sādharmyamupamānōpamēyayōḥ</l>
@@ -944,7 +944,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="13"/>prativastūpamā .</head>
+      <lb n="13"/>prativastūpamā</head>
      <lg type="kārikā" n="22" ana="#chapter-local">
       <l>
        <lb n="14"/>upamānasaṁnidhānē ca sāmyavācyucyatē budhairyatra</l>
@@ -998,7 +998,7 @@
    </div>
    <div type="varga" n="2">
     <head>
-     <lb n="0"/>dvitīyō vargaḥ .</head>
+     <lb n="0"/>dvitīyō vargaḥ</head>
     <div type="block">
      <lg type="kārikā" n="1" xml:id="kar24" ana="#chapter-local">
       <l>
@@ -1011,7 +1011,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="5" ana="#margin5"/>ākṣēpaḥ .</head>
+      <lb n="5" ana="#margin5"/>ākṣēpaḥ</head>
      <lg type="kārikā" n="2" xml:id="kar25" ana="#chapter-local">
       <l>
        <lb n="6"/>pratiṣēdha ivēṣṭasya yōviśēṣābhidhitsayā</l>
@@ -1090,7 +1090,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="14"/>arthāntaranyāsaḥ .</head>
+      <lb n="14"/>arthāntaranyāsaḥ</head>
      <lg type="kārikā" n="4" xml:id="kar27" ana="#chapter-local">
       <l>
        <lb n="15" ana="#margin15"/>samarthakasya pūrvaṁ yadvacōnyasya ca pr̥ṣṭhataḥ</l>
@@ -1190,7 +1190,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="23"/>vyatirēkaḥ .</head>
+      <lb n="23"/>vyatirēkaḥ</head>
      <lg type="kārikā" n="6" xml:id="kar29" ana="#chapter-local">
       <l>
        <lb n="24"/>viśēṣāpādanaṁ yatsyādupamānōpamēyayōḥ</l>
@@ -1293,7 +1293,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="23"/>vibhāvanā .</head>
+      <lb n="23"/>vibhāvanā</head>
      <lg type="kārikā" n="9" xml:id="kar32" ana="#chapter-local">
       <l>
        <lb n="24" ana="#margin25"/>kriyāyāḥ pratiṣēdhē yā tatphalasya vibhāvanā</l>
@@ -1316,7 +1316,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="22"/>samāsōktiḥ .</head>
+      <lb n="22"/>samāsōktiḥ</head>
      <lg type="kārikā" n="10" xml:id="kar33" ana="#chapter-local">
       <l>
        <lb n="23"/>prakr̥tārthēna vākyēna tatsamānairviśēṣaṇaiḥ</l>
@@ -1339,7 +1339,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="11"/>atiśayōktiḥ .</head>
+      <lb n="11"/>atiśayōktiḥ</head>
      <lg type="kārikā" n="11" xml:id="kar34" ana="#chapter-local">
       <l>
        <lb n="12"/>nimittatō yattu vacō lōkātikrāntagōcaram</l>
@@ -1416,7 +1416,7 @@
    </div>
    <div type="varga" n="3">
     <head>
-     <lb n="0"/>tr̥tīyō vargaḥ .</head>
+     <lb n="0"/>tr̥tīyō vargaḥ</head>
     <div type="block">
      <lg type="kārikā" n="1" xml:id="kar37" ana="#chapter-local">
       <l>
@@ -1427,7 +1427,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="3"/>yathāsaṁkhyam .</head>
+      <lb n="3"/>yathāsaṁkhyam</head>
      <lg type="kārikā" n="2" xml:id="kar38" ana="#chapter-local">
       <l>
        <lb n="4"/>bhūyasāmupadiṣṭānāmarthānāmasadharmaṇām</l>
@@ -1483,7 +1483,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="20" ana="#margin20"/>utprēkṣā .</head>
+      <lb n="20" ana="#margin20"/>utprēkṣā</head>
      <lg type="kārikā" n="3" xml:id="kar39" ana="#chapter-local">
       <l>
        <lb n="21"/>sāmyarūpāvivakṣāyāṁ vācyēvādyātmabhiḥ padaiḥ</l>
@@ -1551,7 +1551,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="12"/>svabhāvōktiḥ .</head>
+      <lb n="12"/>svabhāvōktiḥ</head>
      <lg type="kārikā" n="5" xml:id="kar41" ana="#chapter-local">
       <l>
        <lb n="13"/>kriyāyāṁ saṁpravr̥ttasya hēvākānāṁ nibandhanam</l>
@@ -1580,7 +1580,7 @@
    </div>
    <div type="varga" n="4">
     <head>
-     <lb n="0"/>caturthō vargaḥ .</head>
+     <lb n="0"/>caturthō vargaḥ</head>
     <div type="block">
      <lg type="kārikā" n="1" xml:id="kar42" ana="#chapter-local">
       <l>
@@ -1598,7 +1598,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="10" ana="#margin10"/>prēyasvattāvat .</head>
+      <lb n="10" ana="#margin10"/>prēyasvattāvat</head>
      <lg type="kārikā" n="2" xml:id="kar43" ana="#chapter-local">
       <l>
        <lb n="11"/>ratyādikānāṁ bhāvānāmanubhāvādisūcanaiḥ</l>
@@ -1668,7 +1668,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="14"/>rasavat .</head>
+      <lb n="14"/>rasavat</head>
      <lg type="kārikā" n="3" xml:id="kar44" ana="#chapter-local">
       <l>
        <lb n="15" ana="#margin15"/>rasavaddarśitaspaṣṭaśr̥ṅgārādirasādayam</l>
@@ -1735,7 +1735,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="12"/>ūrjasvi .</head>
+      <lb n="12"/>ūrjasvi</head>
      <lg type="kārikā" n="5" xml:id="kar46" ana="#chapter-local">
       <l>
        <lb n="13"/>anaucityapravr̥ttānāṁ kāmakrōdhādikāraṇāt</l>
@@ -1775,7 +1775,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="10" ana="#margin10"/>paryāyōktam .</head>
+      <lb n="10" ana="#margin10"/>paryāyōktam</head>
      <lg type="kārikā" n="6" xml:id="kar47" ana="#chapter-local">
       <l>
        <lb n="11"/>paryāyōktaṁ yadanyēna prakārēṇābhidhīyatē</l>
@@ -1807,7 +1807,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="3"/>samāhitam .</head>
+      <lb n="3"/>samāhitam</head>
      <lg type="kārikā" n="7" xml:id="kar48" ana="#chapter-local">
       <l>
        <lb n="4"/>rasabhāvatadābhāsavr̥ttēḥ praśamabandhanam</l>
@@ -1841,7 +1841,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="1"/>udāttam .</head>
+      <lb n="1"/>udāttam</head>
      <lg type="kārikā" n="8" xml:id="kar49" ana="#chapter-local">
       <l>
        <lb n="2"/>udāttamr̥ddhimadvastu caritaṁ ca mahātmanām</l>
@@ -1903,7 +1903,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="13"/>śliṣṭam .</head>
+      <lb n="13"/>śliṣṭam</head>
      <lg type="kārikā" n="9" xml:id="kar50" ana="#chapter-local">
       <l>
        <lb n="14"/>ēkaprayatnōccāryāṇāṁ tacchāyāṁ caiva bibhratām</l>
@@ -1995,7 +1995,7 @@
    </div>
    <div type="varga" n="5">
     <head>
-     <lb n="0"/>pañcamō vargaḥ .</head>
+     <lb n="0"/>pañcamō vargaḥ</head>
     <div type="block">
      <lg type="kārikā" n="1" xml:id="kar52" ana="#chapter-local">
       <l>
@@ -2014,7 +2014,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="5" ana="#margin5"/>apahnutiḥ .</head>
+      <lb n="5" ana="#margin5"/>apahnutiḥ</head>
      <lg type="kārikā" n="3" xml:id="kar54" ana="#chapter-local">
       <l>
        <lb n="6"/>apahnutirabhīṣṭā ca kiṁcidantargatōpamā</l>
@@ -2036,7 +2036,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="20" ana="#margin20"/>viśēṣōktiḥ .</head>
+      <lb n="20" ana="#margin20"/>viśēṣōktiḥ</head>
      <lg type="kārikā" n="4" xml:id="kar55" ana="#chapter-local">
       <l>
        <lb n="21"/>yatsāmagryēpi śaktīnāṁ phalānutpattibandhanam</l>
@@ -2084,7 +2084,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="24"/>virōdhaḥ .</head>
+      <lb n="24"/>virōdhaḥ</head>
      <lg type="kārikā" n="6" xml:id="kar57" ana="#chapter-local">
       <l>
        <lb n="25" ana="#margin25"/>guṇasya vā kriyāyā vā viruddhānyakriyāvacaḥ</l>
@@ -2116,7 +2116,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="19"/>tulyayōgitā .</head>
+      <lb n="19"/>tulyayōgitā</head>
      <lg type="kārikā" n="7" xml:id="kar58" ana="#chapter-local">
       <l>
        <lb n="20" ana="#margin20"/>upamānōpamēyōktiśūnyairaprastutairvacaḥ</l>
@@ -2149,7 +2149,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="12"/>aprastutapraśaṁsā .</head>
+      <lb n="12"/>aprastutapraśaṁsā</head>
      <lg type="kārikā" n="8" xml:id="kar59" ana="#chapter-local">
       <l>
        <lb n="13"/>adhikārādapētasya vastunōnyasya yā stutiḥ</l>
@@ -2173,7 +2173,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="1"/>vyājastutiḥ .</head>
+      <lb n="1"/>vyājastutiḥ</head>
      <lg type="kārikā" n="9" xml:id="kar60" ana="#chapter-local">
       <l>
        <lb n="2"/>śabdaśaktisvabhāvēna yatra nindēva gamyatē</l>
@@ -2195,7 +2195,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="19"/>vidarśanā .</head>
+      <lb n="19"/>vidarśanā</head>
      <lg type="kārikā" n="10" xml:id="kar61" ana="#chapter-local">
       <l>
        <lb n="20" ana="#margin20"/>abhavanvastusaṁbandhō bhavanvā yatra kalpayēt</l>
@@ -2235,7 +2235,7 @@
        <corr resp="#ed" type="errata">prayōjakabhāvalakṣaṇēna padārthasamanvayēna</corr>
       </choice> svātmōpapādanāyōpamānōpamēyabhāvasyākṣēpāddvitīyō<lb n="23"/>vidarśanāyā bhēdaḥ .</p>
      <head type="sub-heading">
-      <lb n="24"/>saṁkaraḥ .</head>
+      <lb n="24"/>saṁkaraḥ</head>
      <p>
       <lb n="25" ana="#margin25"/>sa ca caturvidhaḥ saṁdēhaśabdārthavartyalaṁkāraikaśabdābhidhānānugrāhyānu<lb break="no" n="26"/>grāhakabhēdēna .<pb n="68" xml:id="pb68" facs="pdf111"/>
      </p>
@@ -2281,7 +2281,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="21"/>śabdārthavartyalaṁkārastu .</head>
+      <lb n="21"/>śabdārthavartyalaṁkārastu</head>
      <lg type="kārikā" xml:id="kp1852" part="I" next="#kc1852">
       <l>
        <lb n="22"/>śabdārthavartyalaṁkārā vākya ēkatra bhāsinaḥ</l>
@@ -2306,7 +2306,7 @@
       </choice>
       <lb break="no" n="7"/>tayā saṁbhāvya tatsamarthanāyōktam—rūpēṇa tē yuvā sarvaḥ pādabaddhō hi kiṅkaraḥ—<lb n="8"/>iti . yō guṇōtkarṣaśālī sa nārthayatē apitvarthyatē yathā ratnādi . tvaṁ ca<lb n="9"/>rūpavatvādguṇōtkarṣaśālinī . tasmādupāditsitērthē tavārthitvamayuktamiti .<lb n="10" ana="#margin10"/>tēnāyaṁ śabdārthavartyalaṁkārasaṁkaraḥ .</p>
      <head type="sub-heading">
-      <lb n="11"/>ēkaśabdābhidhānasaṁkarastu .</head>
+      <lb n="11"/>ēkaśabdābhidhānasaṁkarastu</head>
      <lg type="kārikā" part="F" xml:id="kc1852" prev="#kp1852" n="12" corresp="#kar63" ana="#chapter-local">
       <l>
        <lb n="12"/>ēkavākyāṁśapravēśādvābhidhīyatē</l>
@@ -2327,7 +2327,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="1"/>anugrāhyānugrāhakasaṁkarastu .</head>
+      <lb n="1"/>anugrāhyānugrāhakasaṁkarastu</head>
      <lg type="kārikā" n="13" xml:id="kar64" ana="#chapter-local">
       <l>
        <lb n="2"/>parasparōpakārēṇa yatrālaṁkr̥tayaḥ sthitāḥ</l>
@@ -2351,7 +2351,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="24"/>upamēyōpamā .</head>
+      <lb n="24"/>upamēyōpamā</head>
      <lg type="kārikā" n="14" xml:id="kar65" ana="#chapter-local">
       <l>
        <lb n="25" ana="#margin25"/>anyōnyamēva yatra syādupamānōpamēyatā</l>
@@ -2373,7 +2373,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="20" ana="#margin20"/>sahōktiḥ .</head>
+      <lb n="20" ana="#margin20"/>sahōktiḥ</head>
      <lg type="kārikā" n="15" xml:id="kar66" ana="#chapter-local">
       <l>
        <lb n="21"/>tulyakālē kriyē yatra vastudvayasamāśritē</l>
@@ -2402,7 +2402,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="24"/>parivr̥ttiḥ .</head>
+      <lb n="24"/>parivr̥ttiḥ</head>
      <lg type="kārikā" n="16" xml:id="kar67" ana="#chapter-local">
       <l>
        <lb n="25" ana="#margin25"/>samanyūnaviśiṣṭaistu kasyacitparivartanam</l>
@@ -2450,7 +2450,7 @@
    </div>
    <div type="varga" n="6">
     <head>
-     <lb n="0"/>ṣaṣṭhō vargaḥ .</head>
+     <lb n="0"/>ṣaṣṭhō vargaḥ</head>
     <div type="block">
      <lg type="kārikā" n="1" xml:id="kar68" ana="#chapter-local">
       <l>
@@ -2463,7 +2463,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="10" ana="#margin10"/>sasaṁdēhaḥ .</head>
+      <lb n="10" ana="#margin10"/>sasaṁdēhaḥ</head>
      <lg type="kārikā" n="2" xml:id="kar69" ana="#chapter-local">
       <l>
        <lb n="11"/>upamānēna tatvaṁ ca bhēdaṁ ca vadataḥ punaḥ</l>
@@ -2527,7 +2527,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="1"/>ananvayaḥ .</head>
+      <lb n="1"/>ananvayaḥ</head>
      <lg type="kārikā" n="4" xml:id="kar71" ana="#chapter-local">
       <l>
        <lb n="2"/>yatra tēnaiva tasya syādupamānōpamēyatā</l>
@@ -2549,7 +2549,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="17"/>saṁsr̥ṣṭiḥ .</head>
+      <lb n="17"/>saṁsr̥ṣṭiḥ</head>
      <lg type="kārikā" n="5" xml:id="kar72" ana="#chapter-local">
       <l>
        <lb n="18"/>alaṁkr̥tīnāṁ bahvīnāṁ dvayōrvāpi samāśrayaḥ</l>
@@ -2578,7 +2578,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="12"/>bhāvikam .</head>
+      <lb n="12"/>bhāvikam</head>
      <lg type="kārikā" n="6" xml:id="kar73" ana="#chapter-local">
       <l>
        <lb n="13"/>pratyakṣā iva yatrārthā dr̥śyantē bhūtabhāvinaḥ</l>
@@ -2625,7 +2625,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="1"/>kāvyahētuḥ .</head>
+      <lb n="1"/>kāvyahētuḥ</head>
      <lg type="kārikā" n="7" xml:id="kar74" ana="#chapter-local">
       <l>
        <lb n="2"/>śrutamēkaṁ yadanyatra smr̥tēranubhavasya vā</l>
@@ -2722,7 +2722,7 @@
     </div>
     <div type="block">
      <head type="sub-heading">
-      <lb n="23"/>kāvyadr̥ṣṭāntaḥ .</head>
+      <lb n="23"/>kāvyadr̥ṣṭāntaḥ</head>
      <lg type="kārikā" n="8" xml:id="kar75" ana="#chapter-local">
       <l>
        <lb n="24"/>
