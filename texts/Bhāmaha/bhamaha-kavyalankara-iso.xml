@@ -47,7 +47,7 @@
           <l><lb n="16"/>ajñasyēva pragalbhatvamakavēḥ śāstravēdanam</l>
         </lg>
         <lg type="śloka" n="4" xml:id="bh1.4">
-          <l><lb n="17"/><note type="footnote" place="foot" xml:id="fn209-2" n="2"><foreign xml:lang="en">Found, quoted without the author’s name, in</foreign> citramīmāṁsā <foreign xml:lang="en">p. 83.</foreign></note>vinayēna vinā kā śrīḥ kā niśā śaśinā vinā </l>
+          <l><lb n="17"/><note type="footnote" place="foot" xml:id="fn209-2" n="2"><foreign xml:lang="en">Found, quoted without the author’s name, in</foreign> <title key="w:Citramīmāṁsā">citramīmāṁsā</title> <foreign xml:lang="en">p. 83.</foreign></note>vinayēna vinā kā śrīḥ kā niśā śaśinā vinā </l>
           <l><lb n="18"/>rahitā satkavitvēna kīdr̥śī vāgvidagdhatā</l>
         </lg>
         <lg type="śloka" n="5" xml:id="bh1.5">
@@ -98,10 +98,10 @@
         </lg>
         <lg type="śloka" n="16" xml:id="bh1.16">
           <l><lb n="15"/>śabdārthau sahitau kāvyaṁ gadyaṁ padyaṁ ca tad dvidhā </l>
-          <l><lb n="16"/><note type="footnote" place="foot" xml:id="fn210-4" n="4"><foreign xml:lang="en">cf.</foreign> prākr̥taṁ saṁskr̥taṁ caitadapabhraṁśa iti tridhā . <foreign xml:lang="en">quoted without name by</foreign> namisādhu<lb/><foreign xml:lang="en">on</foreign> kāvyālaṁkāra <foreign xml:lang="en">of</foreign> <persName key="p:Udbhaṭa">udbhaṭa</persName> 2-11.</note>kayutaṁ? (saṁskr̥taṁ?) prākr̥taṁ cānyadapabhraṁśa iti tridhā</l>
+          <l><lb n="16"/><note type="footnote" place="foot" xml:id="fn210-4" n="4"><foreign xml:lang="en">cf.</foreign> prākr̥taṁ saṁskr̥taṁ caitadapabhraṁśa iti tridhā . <foreign xml:lang="en">quoted without name by</foreign> <persName key="p:Namisādhu">namisādhu</persName><lb/><foreign xml:lang="en">on</foreign> kāvyālaṁkāra <foreign xml:lang="en">of</foreign> <persName key="p:Udbhaṭa">udbhaṭa</persName> 2-11.</note>kayutaṁ? (saṁskr̥taṁ?) prākr̥taṁ cānyadapabhraṁśa iti tridhā</l>
         </lg>
         <lg type="śloka" n="17" xml:id="bh1.17">
-          <l><lb n="17"/><note type="footnote" place="foot" xml:id="fn210-5" n="5"><foreign xml:lang="en">Quoted with the name of <persName key="p:Bhāmaha">Bhâmaha</persName> in the commentary on</foreign> udbhaṭālaṁ<lb break="no"/>kārasārasaṁgraha <foreign xml:lang="en">by</foreign> pratīhārēndurāja.</note>vr̥ttadēvādicaritaśaṁsi cōtpādyavastu ca </l>
+          <l><lb n="17"/><note type="footnote" place="foot" xml:id="fn210-5" n="5"><foreign xml:lang="en">Quoted with the name of <persName key="p:Bhāmaha">Bhâmaha</persName> in the commentary on</foreign> udbhaṭālaṁ<lb break="no"/>kārasārasaṁgraha <foreign xml:lang="en">by</foreign> <persName key="p:Indurāja">pratīhārēndurāja</persName>.</note>vr̥ttadēvādicaritaśaṁsi cōtpādyavastu ca </l>
           <l><lb n="18"/>kalāśāstrāśrayaṁ cēti caturdhā bhidyatē punaḥ</l>
         </lg>
         <lg type="śloka" n="18" xml:id="bh1.18">
@@ -295,7 +295,7 @@
         <pb n="214" xml:id="pb214" facs="pdf6"/>
         <fw type="header" place="top"><foreign xml:lang="en">Appendix VIII.</foreign> bhāmahālaṁkārē</fw>
         <lg type="śloka" n="3" xml:id="bh2.3">
-          <l><lb n="1"/><note type="footnote" place="foot" xml:id="fn214-1" n="1"><foreign xml:lang="en">Found in the Sarvapathîna, Mallinâtha’s commentary on <title key="w:Bhaṭṭi">Bhaṭṭi</title></foreign><lb break="no"/><foreign xml:lang="en">kâvya C. XI. I. The reading there is</foreign> śrāvyaṁ <foreign xml:lang="en">for</foreign> śravyaṁ. <foreign xml:lang="en">It is also found</foreign><lb/><foreign xml:lang="en">in Jayamaṅgalâ on the same verse. The readings there are</foreign> śrāvyaṁ <foreign xml:lang="en">and</foreign><lb/>kāvyē. <foreign xml:lang="en">Found quoted with <persName key="p:Bhāmaha">Bhâmaha</persName>’s name in his Ṭîkâ on the Kâvyânu</foreign><lb break="no"/><foreign xml:lang="en">s’âsana p. 201</foreign> ‘ tēna “ śravyaṁ nātisamastārthaśabdaṁ madhuramiṣyatē ’ iti mādhuryalakṣaṇatvēna<lb/>śravyatvaṁ yadbhāmahēnōktaṁ tanna yuktamityarthaḥ .’.</note>śravyaṁ nātisamastārthaṁ kāvyaṁ madhuramiṣyatē </l>
+          <l><lb n="1"/><note type="footnote" place="foot" xml:id="fn214-1" n="1"><foreign xml:lang="en">Found in the <title key="w:Sarvapathīna">Sarvapathîna</title>, <persName key="p:Mallinātha">Mallinâtha</persName>’s commentary on <title key="w:Bhaṭṭi">Bhaṭṭi</title></foreign><lb break="no"/><foreign xml:lang="en">kâvya C. XI. I. The reading there is</foreign> śrāvyaṁ <foreign xml:lang="en">for</foreign> śravyaṁ. <foreign xml:lang="en">It is also found</foreign><lb/><foreign xml:lang="en">in <title key="w:Jayamaṅgalā">Jayamaṅgalâ</title> on the same verse. The readings there are</foreign> śrāvyaṁ <foreign xml:lang="en">and</foreign><lb/>kāvyē. <foreign xml:lang="en">Found quoted with <persName key="p:Bhāmaha">Bhâmaha</persName>’s name in his Ṭîkâ on the Kâvyânu</foreign><lb break="no"/><foreign xml:lang="en">s’âsana p. 201</foreign> ‘ tēna “ śravyaṁ nātisamastārthaśabdaṁ madhuramiṣyatē ’ iti mādhuryalakṣaṇatvēna<lb/>śravyatvaṁ yadbhāmahēnōktaṁ tanna yuktamityarthaḥ .’.</note>śravyaṁ nātisamastārthaṁ kāvyaṁ madhuramiṣyatē </l>
           <l><lb n="2"/>āvidvadaṅganābālapratītārthaṁ prasādavat</l>
         </lg>
         <lg type="śloka" n="4" xml:id="bh2.4">
@@ -303,7 +303,7 @@
           <l><lb n="4"/>iti vācāmalaṁkārāḥ pañcaivānyairudāhr̥tāḥ</l>
         </lg>
         <lg type="śloka" n="5" xml:id="bh2.5">
-          <l><lb n="5"/><note type="footnote" place="foot" xml:id="fn214-2" n="2"><foreign xml:lang="en">The first half of the verse is found quoted in the Jayamaṅgalâ</foreign><lb/><foreign xml:lang="en">on <title key="w:Bhaṭṭi">Bhaṭṭi</title> X. I.</foreign></note>sarūpavarṇavinyāsamanuprāsaṁ pracakṣatē </l>
+          <l><lb n="5"/><note type="footnote" place="foot" xml:id="fn214-2" n="2"><foreign xml:lang="en">The first half of the verse is found quoted in the <title key="w:Jayamaṅgalā">Jayamaṅgalâ</title></foreign><lb/><foreign xml:lang="en">on <title key="w:Bhaṭṭi">Bhaṭṭi</title> X. I.</foreign></note>sarūpavarṇavinyāsamanuprāsaṁ pracakṣatē </l>
           <l><lb n="6"/>kiṁ tayā cintayā kāntē nitāntēti yathōditam</l>
         </lg>
         <lg type="śloka" n="6" xml:id="bh2.6">
@@ -359,7 +359,7 @@
           <l><lb n="6"/>kr̥tsnaṁ ca sarvapādēṣu duṣkr̥taṁ sādhu tādr̥śam</l>
         </lg>
         <lg type="śloka" n="17" xml:id="bh2.17">
-          <l><lb n="7"/><note type="footnote" place="foot" xml:id="fn215-1" n="1"><foreign xml:lang="en">Found, quoted in the Jayamaṅgalâ on the <title key="w:Bhaṭṭi">Bhaṭṭi-kâvya</title> X. 1</foreign><lb/><foreign xml:lang="en">without the author’s name. The reading there is</foreign> yamakaṁ tannirūpyatē.</note>tulyaśrutīnāṁ bhinnānāmabhidhēyaiḥ parasparam </l>
+          <l><lb n="7"/><note type="footnote" place="foot" xml:id="fn215-1" n="1"><foreign xml:lang="en">Found, quoted in the <title key="w:Jayamaṅgalā">Jayamaṅgalâ</title> on the <title key="w:Bhaṭṭi">Bhaṭṭi-kâvya</title> X. 1</foreign><lb/><foreign xml:lang="en">without the author’s name. The reading there is</foreign> yamakaṁ tannirūpyatē.</note>tulyaśrutīnāṁ bhinnānāmabhidhēyaiḥ parasparam </l>
           <l><lb n="8"/>varṇānāṁ yaḥ punarvādō yamakaṁ tannigadyatē</l>
         </lg>
         <lg type="śloka" n="18" xml:id="bh2.18">
@@ -375,7 +375,7 @@
           <l><lb n="14"/>utsavaḥ sudhiyāmēva hanta <unclear><choice><orig>durmēghasō</orig><corr resp="#Claude">durmēdhasō</corr></choice></unclear> hatāḥ</l>
         </lg>
         <lg type="śloka" n="21" xml:id="bh2.21">
-          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn215-3" n="3"><foreign xml:lang="en">Found in the Jayamaṅgalâ on the <title key="w:Bhaṭṭi">Bhaṭṭi-kâvya</title> X. 25 and also</foreign><lb/><foreign xml:lang="en">in the <title key="w:AgniPu">Agnipurâṇa</title> without the author’s name. The reading there is</foreign><lb/>tulyatvaṁ <foreign xml:lang="en">for</foreign> yattattvaṁ.</note>upamānēna yattattvamupamēyasya rūpyatē </l>
+          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn215-3" n="3"><foreign xml:lang="en">Found in the <title key="w:Jayamaṅgalā">Jayamaṅgalâ</title> on the <title key="w:Bhaṭṭi">Bhaṭṭi-kâvya</title> X. 25 and also</foreign><lb/><foreign xml:lang="en">in the <title key="w:AgniPu">Agnipurâṇa</title> without the author’s name. The reading there is</foreign><lb/>tulyatvaṁ <foreign xml:lang="en">for</foreign> yattattvaṁ.</note>upamānēna yattattvamupamēyasya rūpyatē </l>
           <l><lb n="16"/>guṇānāṁ samatāṁ dr̥ṣṭvā rūpakaṁ nāma tadviduḥ</l>
         </lg>
         <lg type="śloka" n="22" xml:id="bh2.22">
@@ -401,7 +401,7 @@
         <pb n="216" xml:id="pb216" facs="pdf8"/>
         <fw type="header" place="top"><foreign xml:lang="en">Appendix VIII.</foreign> bhāmahālaṁkārē</fw>
         <lg type="śloka" n="27" xml:id="bh2.27">
-          <l><lb n="1"/><note type="footnote" place="foot" xml:id="fn216-1" n="1"><foreign xml:lang="en">Found in the Lochana p. 40, quoted without the author’s name.</foreign><lb/><foreign xml:lang="en">Found in the Jayamaṅgalâ with the name of the author, <persName key="p:Bhaṭṭi">Bhaṭṭi</persName>,</foreign><lb/><foreign xml:lang="en">C. X. 21. The readings there are</foreign> prītimānandaṁ <foreign xml:lang="en">&amp;</foreign> yatpriyāsaṅgamōtkaṇṭhāmasahyāṁ.<lb/><foreign xml:lang="en"><persName key="p:Vāmana">Vâmana</persName> also quotes a portion of it, though wrongly as</foreign> mātaṅgaṁ mānabhaṅguram.<lb/><foreign xml:lang="en">Vide the</foreign> vr̥tti <foreign xml:lang="en">on</foreign> 5.2.38.</note>madō janayati prītiṁ <note type="footnote" place="foot" xml:id="fn216-2" n="2">sānalāṁ M.</note>sānaṅgaṁ mānabhaṅguram </l>
+          <l><lb n="1"/><note type="footnote" place="foot" xml:id="fn216-1" n="1"><foreign xml:lang="en">Found in the Lochana p. 40, quoted without the author’s name.</foreign><lb/><foreign xml:lang="en">Found in the <title key="w:Jayamaṅgalā">Jayamaṅgalâ</title> with the name of the author, <persName key="p:Bhaṭṭi">Bhaṭṭi</persName>,</foreign><lb/><foreign xml:lang="en">C. X. 21. The readings there are</foreign> prītimānandaṁ <foreign xml:lang="en">&amp;</foreign> yatpriyāsaṅgamōtkaṇṭhāmasahyāṁ.<lb/><foreign xml:lang="en"><persName key="p:Vāmana">Vâmana</persName> also quotes a portion of it, though wrongly as</foreign> mātaṅgaṁ mānabhaṅguram.<lb/><foreign xml:lang="en">Vide the</foreign> vr̥tti <foreign xml:lang="en">on</foreign> 5.2.38.</note>madō janayati prītiṁ <note type="footnote" place="foot" xml:id="fn216-2" n="2">sānalāṁ M.</note>sānaṅgaṁ mānabhaṅguram </l>
           <l><lb n="2"/>sa priyāsaṁgamōtkaṇṭhāṁ sāsahyāṁ manasaḥ śucam</l>
         </lg>
         <lg type="śloka" n="28" xml:id="bh2.28">
@@ -413,7 +413,7 @@
           <l><lb n="6"/>pravāsināṁ ca cētāṁsi śucirantaṁ ninīṣati</l>
         </lg>
         <lg type="śloka" n="30" xml:id="bh2.30">
-          <l><lb n="7"/><note type="footnote" place="foot" xml:id="fn216-4" n="4"><foreign xml:lang="en">Found quoted with the author’s name in the Jayamaṅgalâ on</foreign><lb/><foreign xml:lang="en"><title key="w:Bhaṭṭi">Bhaṭṭi</title> X. 30. (V. l.</foreign> guṇamātrēṇa).</note>viruddhēnōpamānēna dēśakālakriyādibhiḥ </l>
+          <l><lb n="7"/><note type="footnote" place="foot" xml:id="fn216-4" n="4"><foreign xml:lang="en">Found quoted with the author’s name in the <title key="w:Jayamaṅgalā">Jayamaṅgalâ</title> on</foreign><lb/><foreign xml:lang="en"><title key="w:Bhaṭṭi">Bhaṭṭi</title> X. 30. (V. l.</foreign> guṇamātrēṇa).</note>viruddhēnōpamānēna dēśakālakriyādibhiḥ </l>
           <l><lb n="8"/>upamēyasya yat sāmyaṁ guṇalēśēna sōpamā</l>
         </lg>
         <lg type="śloka" n="31" xml:id="bh2.31">
@@ -455,11 +455,11 @@
         <pb n="217" xml:id="pb217" facs="pdf9"/>
         <fw type="header" place="top"><foreign xml:lang="en">Appendix VIII.</foreign> dvitīyaḥ paricchēdaḥ </fw>
         <lg type="śloka" n="40" xml:id="bh2.40">
-          <l><lb n="1"/>ta ēta upamādōṣāḥ sapta <note type="footnote" place="foot" xml:id="fn217-1" n="1">mēdhāvin <foreign xml:lang="en">or</foreign> mēdhāvirudra <foreign xml:lang="en">is named and quoted by</foreign> namisādhu <foreign xml:lang="en">in his</foreign><lb/><foreign xml:lang="en">commentary on</foreign> <persName key="p:Rudraṭa">rudraṭa</persName><foreign xml:lang="en">’s</foreign> <title key="w:Rudraṭa">kāvyālaṁkāra</title> <foreign xml:lang="en">I. 1 and XI. 24. Medhâvin gives seven</foreign><lb/><foreign xml:lang="en">defects of Upamâ:—</foreign>‘ liṅgavacanabhēdau hīnatādhikyasaṁbhavō viparyayō ’sādr̥śyamiti<lb/>saptōpamādōṣāḥ ’ .</note>mēdhāvinōditāḥ </l>
+          <l><lb n="1"/>ta ēta upamādōṣāḥ sapta <note type="footnote" place="foot" xml:id="fn217-1" n="1"><persName key="p:Mēdhāvin">mēdhāvin</persName> <foreign xml:lang="en">or</foreign> <persName key="p:Mēdhāvin">mēdhāvirudra</persName> <foreign xml:lang="en">is named and quoted by</foreign> <persName key="p:Namisādhu">namisādhu</persName> <foreign xml:lang="en">in his</foreign><lb/><foreign xml:lang="en">commentary on</foreign> <persName key="p:Rudraṭa">rudraṭa</persName><foreign xml:lang="en">’s</foreign> <title key="w:Rudraṭa">kāvyālaṁkāra</title> <foreign xml:lang="en">I. 1 and XI. 24. <persName key="p:Mēdhāvin">Medhâvin</persName> gives seven</foreign><lb/><foreign xml:lang="en">defects of Upamâ:—</foreign>‘ liṅgavacanabhēdau hīnatādhikyasaṁbhavō viparyayō ’sādr̥śyamiti<lb/>saptōpamādōṣāḥ ’ .</note>mēdhāvinōditāḥ </l>
           <l><lb n="2"/>sōdāharaṇalakṣmāṇō varṇyantē ’tra ca tē pr̥thak</l>
         </lg>
         <lg type="śloka" n="41" xml:id="bh2.41">
-          <l><lb n="3"/><note type="footnote" place="foot" xml:id="fn217-2" n="2"><foreign xml:lang="en">Found, quoted by</foreign> namisādhu <foreign xml:lang="en">on</foreign> kāvyālaṁkāra <foreign xml:lang="en">XI. 24.</foreign> śaśibhāsi śaṅkham <foreign xml:lang="en">is</foreign><lb/><foreign xml:lang="en">the reading there and is correct as appears from</foreign> vāsaḥśaṅkhānupādānāddhīnamitya<lb break="no"/>bhidhīyatē . 42.</note>sa mārutākampitapītavāsā</l>
+          <l><lb n="3"/><note type="footnote" place="foot" xml:id="fn217-2" n="2"><foreign xml:lang="en">Found, quoted by</foreign> <persName key="p:Namisādhu">namisādhu</persName> <foreign xml:lang="en">on</foreign> kāvyālaṁkāra <foreign xml:lang="en">XI. 24.</foreign> śaśibhāsi śaṅkham <foreign xml:lang="en">is</foreign><lb/><foreign xml:lang="en">the reading there and is correct as appears from</foreign> vāsaḥśaṅkhānupādānāddhīnamitya<lb break="no"/>bhidhīyatē . 42.</note>sa mārutākampitapītavāsā</l>
           <l><lb n="4"/>bibhrat salīlaṁ śaśibhāsamabjam </l>
           <l><lb n="5"/>yadupravīraḥ pragr̥hītaśārṅga</l>
           <l><lb n="6" break="no"/>ssēndrāyudhō mēgha ivābabhāsē</l>
@@ -520,7 +520,7 @@
           <l><lb n="12"/>viṣamōpalabhinnōrmirāpagēvōttitīrṣataḥ</l>
         </lg>
         <lg type="śloka" n="54" xml:id="bh2.54">
-          <l><lb n="13"/><note type="footnote" place="foot" xml:id="fn218-1" n="1"><foreign xml:lang="en">Found quoted in</foreign> kēśavamiśra<foreign xml:lang="en">’s</foreign> alaṁkāraśēkhara (<foreign xml:lang="en">V. l.</foreign> kvacidāpadya) <foreign xml:lang="en">Vide p.</foreign><lb/><foreign xml:lang="en">18 of</foreign> alaṁkāraśēkhara.</note>kvacidagrē prasaratā kvacidāpatya nighnatā </l>
+          <l><lb n="13"/><note type="footnote" place="foot" xml:id="fn218-1" n="1"><foreign xml:lang="en">Found quoted in</foreign> <persName key="p:Kēśavamiśra">kēśavamiśra</persName><foreign xml:lang="en">’s</foreign> <title key="w:Alaṅkāraśēkhara">alaṁkāraśēkhara</title> (<foreign xml:lang="en">V. l.</foreign> kvacidāpadya) <foreign xml:lang="en">Vide p.</foreign><lb/><foreign xml:lang="en">18 of</foreign> <title key="w:Alaṅkāraśēkhara">alaṁkāraśēkhara</title>.</note>kvacidagrē prasaratā kvacidāpatya nighnatā </l>
           <l><lb n="14"/>śunēva sāraṅgakulaṁ tvayā bhinnaṁ dviṣāṁ balam</l>
         </lg>
         <lg type="śloka" n="55" xml:id="bh2.55">
@@ -561,7 +561,7 @@
           <l><lb n="2"/>uktārthasya prayōgō hi gurumarthaṁ na puṣyati</l>
         </lg>
         <lg type="śloka" n="63" xml:id="bh2.63">
-          <l><lb n="3"/><note type="footnote" place="foot" xml:id="fn219-1" n="1"><foreign xml:lang="en">Found, quoted by</foreign> namisādhu <foreign xml:lang="en">on</foreign> <persName key="p:Rudraṭa">rudraṭa</persName><foreign xml:lang="en">’s</foreign> <title key="w:Rudraṭa">kāvyālaṁkāra</title> <foreign xml:lang="en">XI. 24.</foreign> (<foreign xml:lang="en">V. l.</foreign> vani<lb break="no"/>tāvihāriṇaḥ, prabhinnadānārdrakaṭā). ‘ yatrōpamānōpamēyayōḥ sāmyaṁ nāsti tadasādr̥śyam—yathā<lb/>‘ vanē ’tha <foreign xml:lang="en">&amp;c.</foreign> . atra na kiṁciddantināṁ mayūrāṇāṁ <unclear>ca</unclear> grahaiḥ sārūpyamastīti .’.</note>vanē ’tha tasmin vanitānuyāyinaḥ</l>
+          <l><lb n="3"/><note type="footnote" place="foot" xml:id="fn219-1" n="1"><foreign xml:lang="en">Found, quoted by</foreign> <persName key="p:Namisādhu">namisādhu</persName> <foreign xml:lang="en">on</foreign> <persName key="p:Rudraṭa">rudraṭa</persName><foreign xml:lang="en">’s</foreign> <title key="w:Rudraṭa">kāvyālaṁkāra</title> <foreign xml:lang="en">XI. 24.</foreign> (<foreign xml:lang="en">V. l.</foreign> vani<lb break="no"/>tāvihāriṇaḥ, prabhinnadānārdrakaṭā). ‘ yatrōpamānōpamēyayōḥ sāmyaṁ nāsti tadasādr̥śyam—yathā<lb/>‘ vanē ’tha <foreign xml:lang="en">&amp;c.</foreign> . atra na kiṁciddantināṁ mayūrāṇāṁ <unclear>ca</unclear> grahaiḥ sārūpyamastīti .’.</note>vanē ’tha tasmin vanitānuyāyinaḥ</l>
           <l><lb n="4"/>pravr̥ttadānārdrakaṭā mataṅgajāḥ </l>
           <l><lb n="5"/>vicitrabarhābharaṇāśca barhiṇō</l>
           <l><lb n="6"/>babhurdivīvāmalavigrahā grahāḥ</l>
@@ -583,7 +583,7 @@
           <l><lb n="14"/>ēkarūpatayā śēṣā nirdēkṣyantē yathākramam</l>
         </lg>
         <lg type="śloka" n="68" xml:id="bh2.68">
-          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn219-2" n="2"><foreign xml:lang="en">Found, quoted, without the author’s name in</foreign> <title key="w:Lōcana">lōcana</title> <foreign xml:lang="en">p. 36</foreign> (pratiṣēdha<lb/>ivēṣṭasya yō viśēṣābhidhitsayā . vakṣyamāṇōktaviṣayaḥ sa ākṣēpō dvidhā mataḥ .). <foreign xml:lang="en">It is also</foreign><lb/><foreign xml:lang="en">found, quoted, with the name of the author in the Jayamaṅgalâ on <title key="w:Bhaṭṭi">Bhaṭṭi</title></foreign><lb/><foreign xml:lang="en">X. 37</foreign> (<foreign xml:lang="en">V. l.</foreign> dvividhaṁ yathā).</note>pratiṣēdha ivēṣṭasya yō viśēṣābhidhitsayā </l>
+          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn219-2" n="2"><foreign xml:lang="en">Found, quoted, without the author’s name in</foreign> <title key="w:Lōcana">lōcana</title> <foreign xml:lang="en">p. 36</foreign> (pratiṣēdha<lb/>ivēṣṭasya yō viśēṣābhidhitsayā . vakṣyamāṇōktaviṣayaḥ sa ākṣēpō dvidhā mataḥ .). <foreign xml:lang="en">It is also</foreign><lb/><foreign xml:lang="en">found, quoted, with the name of the author in the <title key="w:Jayamaṅgalā">Jayamaṅgalâ</title> on <title key="w:Bhaṭṭi">Bhaṭṭi</title></foreign><lb/><foreign xml:lang="en">X. 37</foreign> (<foreign xml:lang="en">V. l.</foreign> dvividhaṁ yathā).</note>pratiṣēdha ivēṣṭasya yō viśēṣābhidhitsayā </l>
           <l><lb n="16"/>ākṣēpa iti taṁ santaḥ śaṁsanti dvividhaṁ yathā</l>
         </lg>
         <lg type="śloka" n="69" xml:id="bh2.69">
@@ -595,7 +595,7 @@
           <l><lb n="20"/>kō vā sēturalaṁ sindhōrvikārakaraṇaṁ prati</l>
         </lg>
         <lg type="śloka" n="71" xml:id="bh2.71">
-          <l><lb n="21"/><note type="footnote" place="foot" xml:id="fn219-4" n="4"><foreign xml:lang="en">Found, quoted, with the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName> <foreign xml:lang="en">in</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 36</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> upanyasanamarthasya prakrāntādaparasya yat .). namisādhu <foreign xml:lang="en">on</foreign> <persName key="p:Rudraṭa">rudraṭa</persName><foreign xml:lang="en">’s</foreign> <title key="w:Rudraṭa">kāvyālaṁkāra</title> <foreign xml:lang="en">VIII.</foreign><lb/><foreign xml:lang="en">84. says</foreign> ‘bhāmahādimatēna tvarthāntaranyāsa ēva . ‘ arthadvayasya nyāsaḥ sō ’rthāntaranyāsaḥ ’ iti<lb/>tadīyalakṣaṇāt .</note>upanyasanamanyasya yadarthasyōditādr̥tē </l>
+          <l><lb n="21"/><note type="footnote" place="foot" xml:id="fn219-4" n="4"><foreign xml:lang="en">Found, quoted, with the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName> <foreign xml:lang="en">in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 36</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> upanyasanamarthasya prakrāntādaparasya yat .). <persName key="p:Namisādhu">namisādhu</persName> <foreign xml:lang="en">on</foreign> <persName key="p:Rudraṭa">rudraṭa</persName><foreign xml:lang="en">’s</foreign> <title key="w:Rudraṭa">kāvyālaṁkāra</title> <foreign xml:lang="en">VIII.</foreign><lb/><foreign xml:lang="en">84. says</foreign> ‘bhāmahādimatēna tvarthāntaranyāsa ēva . ‘ arthadvayasya nyāsaḥ sō ’rthāntaranyāsaḥ ’ iti<lb/>tadīyalakṣaṇāt .</note>upanyasanamanyasya yadarthasyōditādr̥tē </l>
           <l><lb n="22"/>jñēyaḥ sō ’rthāntaranyāsaḥ pūrvārthānugatō yathā</l>
         </lg>
         <pb n="220" xml:id="pb220" facs="pdf12"/>
@@ -613,7 +613,7 @@
           <l><lb n="6"/>garīyānēva hi gurūn bibhartti praṇayāgatān</l>
         </lg>
         <lg type="śloka" n="75" xml:id="bh2.75">
-          <l><lb n="7"/><note type="footnote" place="foot" xml:id="fn220-1" n="1"><foreign xml:lang="en">Found, quoted, with the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName> <foreign xml:lang="en">in</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 39</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> viśēṣōtpādanādyathā).</note>upamānavatō ’rthasya yadviśēṣanidarśanam </l>
+          <l><lb n="7"/><note type="footnote" place="foot" xml:id="fn220-1" n="1"><foreign xml:lang="en">Found, quoted, with the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName> <foreign xml:lang="en">in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 39</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> viśēṣōtpādanādyathā).</note>upamānavatō ’rthasya yadviśēṣanidarśanam </l>
           <l><lb n="8"/>vyatirēkaṁ tamicchanti viśēṣāpādanādyathā</l>
         </lg>
         <lg type="śloka" n="76" xml:id="bh2.76">
@@ -621,7 +621,7 @@
           <l><lb n="10"/>ēkāntaśubhraśyāmē tu puṇḍarīkāsitōtpalē</l>
         </lg>
         <lg type="śloka" n="77" xml:id="bh2.77">
-          <l><lb n="11"/><note type="footnote" place="foot" xml:id="fn220-2" n="2"><foreign xml:lang="en">Found, quoted, with the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName>, <foreign xml:lang="en">in</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 40</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> pratiṣēdhēna tatphalasya vibhāvanāt <foreign xml:lang="en">&amp;</foreign> sānvayaṁ kathyatē yathā <foreign xml:lang="en">for</foreign> samādhau sulabhē sati).<lb/><persName key="p:Udbhaṭa">udbhaṭa</persName><foreign xml:lang="en">’s definition of</foreign> vibhāvanā <foreign xml:lang="en">is exactly the same as</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s.</foreign></note>kriyāyāḥ pratiṣēdhē yā tatphalasya vibhāvanā </l>
+          <l><lb n="11"/><note type="footnote" place="foot" xml:id="fn220-2" n="2"><foreign xml:lang="en">Found, quoted, with the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName>, <foreign xml:lang="en">in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 40</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> pratiṣēdhēna tatphalasya vibhāvanāt <foreign xml:lang="en">&amp;</foreign> sānvayaṁ kathyatē yathā <foreign xml:lang="en">for</foreign> samādhau sulabhē sati).<lb/><persName key="p:Udbhaṭa">udbhaṭa</persName><foreign xml:lang="en">’s definition of</foreign> vibhāvanā <foreign xml:lang="en">is exactly the same as</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s.</foreign></note>kriyāyāḥ pratiṣēdhē yā tatphalasya vibhāvanā </l>
           <l><lb n="12"/>jñēyā vibhāvanaivāsau samādhau sulabhē sati</l>
         </lg>
         <lg type="śloka" n="78" xml:id="bh2.78">
@@ -629,7 +629,7 @@
           <l><lb n="14"/>nīpō ’viliptasurabhirabhraṣṭakaluṣaṁ jalam</l>
         </lg>
         <lg type="śloka" n="79" xml:id="bh2.79">
-          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn220-3" n="3"><foreign xml:lang="en">Found, quoted with the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName>, <foreign xml:lang="en">in</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 41</foreign><lb/>(<foreign xml:lang="en">V. l,</foreign> yatrōktērgamyatē <foreign xml:lang="en">and</foreign> °ruditā <foreign xml:lang="en">for</foreign> °ruddiṣṭā). <title key="w:AgniPu">agnipurāṇa</title> <foreign xml:lang="en">has the same definition</foreign><lb/><foreign xml:lang="en">as is given in</foreign> jayamaṅgalā <foreign xml:lang="en">but has</foreign> budhaiḥ <foreign xml:lang="en">for</foreign> yathā. <foreign xml:lang="en">Also quoted without the</foreign><lb/><foreign xml:lang="en">name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName> <foreign xml:lang="en">in</foreign> <title key="w:Lōcana">dhvanyālōkalōcana</title> <foreign xml:lang="en">p. 35</foreign> (tatsamānairviśēṣaṇaiḥ <foreign xml:lang="en">V. l.</foreign>).</note>yatrōktē gamyatē ’nyō ’rthastatsamānaviśēṣaṇaḥ </l>
+          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn220-3" n="3"><foreign xml:lang="en">Found, quoted with the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName>, <foreign xml:lang="en">in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 41</foreign><lb/>(<foreign xml:lang="en">V. l,</foreign> yatrōktērgamyatē <foreign xml:lang="en">and</foreign> °ruditā <foreign xml:lang="en">for</foreign> °ruddiṣṭā). <title key="w:AgniPu">agnipurāṇa</title> <foreign xml:lang="en">has the same definition</foreign><lb/><foreign xml:lang="en">as is given in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">but has</foreign> budhaiḥ <foreign xml:lang="en">for</foreign> yathā. <foreign xml:lang="en">Also quoted without the</foreign><lb/><foreign xml:lang="en">name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName> <foreign xml:lang="en">in</foreign> <title key="w:Lōcana">dhvanyālōkalōcana</title> <foreign xml:lang="en">p. 35</foreign> (tatsamānairviśēṣaṇaiḥ <foreign xml:lang="en">V. l.</foreign>).</note>yatrōktē gamyatē ’nyō ’rthastatsamānaviśēṣaṇaḥ </l>
           <l><lb n="16"/>sā samāsōktiruddiṣṭā <note type="footnote" place="foot" xml:id="fn220-4" n="4">saṁkṣiptārthā yathā tathā M.</note>saṁkṣiptārthatayā yathā</l>
         </lg>
         <lg type="śloka" n="80" xml:id="bh2.80">
@@ -637,7 +637,7 @@
           <l><lb n="18"/>jātastarurayaṁ cōccaiḥ pātitaśca nabhasvatā</l>
         </lg>
         <lg type="śloka" n="81" xml:id="bh2.81">
-          <l><lb n="19"/><note type="footnote" place="foot" xml:id="fn220-5" n="5"><foreign xml:lang="en">Found, quoted without the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName> <foreign xml:lang="en">in</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 42,</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> yatra vacō) <persName key="p:Udbhaṭa">udbhaṭa</persName> <foreign xml:lang="en">has</foreign> yattu vacō <foreign xml:lang="en">and</foreign> budhāḥ <foreign xml:lang="en">for</foreign> yathā.</note>nimittatō vacō yattu lōkātikrāntagōcaram </l>
+          <l><lb n="19"/><note type="footnote" place="foot" xml:id="fn220-5" n="5"><foreign xml:lang="en">Found, quoted without the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName> <foreign xml:lang="en">in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 42,</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> yatra vacō) <persName key="p:Udbhaṭa">udbhaṭa</persName> <foreign xml:lang="en">has</foreign> yattu vacō <foreign xml:lang="en">and</foreign> budhāḥ <foreign xml:lang="en">for</foreign> yathā.</note>nimittatō vacō yattu lōkātikrāntagōcaram </l>
           <l><lb n="20"/>manyantē ’tiśayōktiṁ tāmalaṁkāratayā yathā</l>
         </lg>
         <lg type="śloka" n="82" xml:id="bh2.82">
@@ -655,7 +655,7 @@
           <l><lb n="2"/>sarvaivātiśayōktistu tarkayēt tāṁ yathāgamam</l>
         </lg>
         <lg type="śloka" n="85" xml:id="bh2.85">
-          <l><lb n="3"/><note type="footnote" place="foot" xml:id="fn221-1" n="1"><foreign xml:lang="en">Found, quoted with the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName> <foreign xml:lang="en">in</foreign> <title key="w:Dhva">dhvanyālōka</title> <foreign xml:lang="en">pp. 207-8</foreign> (<foreign xml:lang="en">V. l.</foreign><lb/>sarvatra <foreign xml:lang="en">for</foreign> sarvaiva. sarvaiva <foreign xml:lang="en">however seems to be the reading of</foreign> <persName key="p:Abhinavagupta">abhinavagupta</persName>. <foreign xml:lang="en">Vide</foreign><lb/><title key="w:Lōcana">lōcana</title>). <foreign xml:lang="en">Found, quoted also in the</foreign> <title key="w:KāPra">kāvyaprakāśa</title> <foreign xml:lang="en">X.</foreign> (<foreign xml:lang="en">V. l.</foreign> sarvatra). <foreign xml:lang="en">Also quoted</foreign><lb/><foreign xml:lang="en">by</foreign> prēmacandratarkavāgīśa <foreign xml:lang="en">on</foreign> <title key="w:KāĀ">kāvyādarśa</title> <unclear>2</unclear>.220 (<foreign xml:lang="en">V. l.</foreign> saiva sarvatra). <foreign xml:lang="en">Also found,quoted</foreign><lb/><foreign xml:lang="en">by <persName key="p:Hēmacandra">Hemachandra</persName> in his Ṭikâ on the Kâvyânus’âsana, p. 267</foreign> (saiṣā sarvaiva).</note>saiṣā sarvaiva vakrōktiranayārthō vibhāvyatē </l>
+          <l><lb n="3"/><note type="footnote" place="foot" xml:id="fn221-1" n="1"><foreign xml:lang="en">Found, quoted with the name of</foreign> <persName key="p:Bhāmaha">bhāmaha</persName> <foreign xml:lang="en">in</foreign> <title key="w:Dhva">dhvanyālōka</title> <foreign xml:lang="en">pp. 207-8</foreign> (<foreign xml:lang="en">V. l.</foreign><lb/>sarvatra <foreign xml:lang="en">for</foreign> sarvaiva. sarvaiva <foreign xml:lang="en">however seems to be the reading of</foreign> <persName key="p:Abhinavagupta">abhinavagupta</persName>. <foreign xml:lang="en">Vide</foreign><lb/><title key="w:Lōcana">lōcana</title>). <foreign xml:lang="en">Found, quoted also in the</foreign> <title key="w:KāPra">kāvyaprakāśa</title> <foreign xml:lang="en">X.</foreign> (<foreign xml:lang="en">V. l.</foreign> sarvatra). <foreign xml:lang="en">Also quoted</foreign><lb/><foreign xml:lang="en">by</foreign> <persName key="p:Prēmacandra">prēmacandratarkavāgīśa</persName> <foreign xml:lang="en">on</foreign> <title key="w:KāĀ">kāvyādarśa</title> <unclear>2</unclear>.220 (<foreign xml:lang="en">V. l.</foreign> saiva sarvatra). <foreign xml:lang="en">Also found,quoted</foreign><lb/><foreign xml:lang="en">by <persName key="p:Hēmacandra">Hemachandra</persName> in his Ṭikâ on the Kâvyânus’âsana, p. 267</foreign> (saiṣā sarvaiva).</note>saiṣā sarvaiva vakrōktiranayārthō vibhāvyatē </l>
           <l><lb n="4"/>yatnō ’syāṁ kavinā kāryaḥ kō ’laṁkārō ’nayā vinā</l>
         </lg>
         <lg type="śloka" n="86" xml:id="bh2.86">
@@ -663,7 +663,7 @@
           <l><lb n="6"/>samudāyābhidhānasya vakrōktyanabhidhānataḥ</l>
         </lg>
         <lg type="śloka" n="87" xml:id="bh2.87">
-          <l><lb n="7"/><note type="footnote" place="foot" xml:id="fn221-3" n="3"><foreign xml:lang="en">Found, quoted, in</foreign> <persName key="p:Hēmacandra">hēmacandra</persName><foreign xml:lang="en">’s</foreign> <title key="w:KāAnu">kāvyānuśāsana</title> <foreign xml:lang="en">p. 17. Found also quoted</foreign><lb/><foreign xml:lang="en">without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 45</foreign> (<foreign xml:lang="en">V. l.</foreign> °mādikaṁ, °mētāṁ).<lb/><foreign xml:lang="en">Also see</foreign> <title key="w:KāĀ">kāvyādarśa</title> 2.244 <foreign xml:lang="en">where the first half is found. Also given by</foreign> <persName key="p:Mammaṭa">mammaṭa</persName><lb/><foreign xml:lang="en">in the</foreign> <title key="w:KāPra">kāvyaprakāśa</title> <foreign xml:lang="en">7 th</foreign> ullāsa <foreign xml:lang="en">to indicate varieties of the</foreign> vyaṅgya <foreign xml:lang="en">according to</foreign><lb/><foreign xml:lang="en">the nature of the</foreign> vaktr̥ <foreign xml:lang="en">and the</foreign> bōddhr̥.</note>gatō ’stamarkō bhātīnduryānti vāsāya pakṣiṇaḥ </l>
+          <l><lb n="7"/><note type="footnote" place="foot" xml:id="fn221-3" n="3"><foreign xml:lang="en">Found, quoted, in</foreign> <persName key="p:Hēmacandra">hēmacandra</persName><foreign xml:lang="en">’s</foreign> <title key="w:KāAnu">kāvyānuśāsana</title> <foreign xml:lang="en">p. 17. Found also quoted</foreign><lb/><foreign xml:lang="en">without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 45</foreign> (<foreign xml:lang="en">V. l.</foreign> °mādikaṁ, °mētāṁ).<lb/><foreign xml:lang="en">Also see</foreign> <title key="w:KāĀ">kāvyādarśa</title> 2.244 <foreign xml:lang="en">where the first half is found. Also given by</foreign> <persName key="p:Mammaṭa">mammaṭa</persName><lb/><foreign xml:lang="en">in the</foreign> <title key="w:KāPra">kāvyaprakāśa</title> <foreign xml:lang="en">7 th</foreign> ullāsa <foreign xml:lang="en">to indicate varieties of the</foreign> vyaṅgya <foreign xml:lang="en">according to</foreign><lb/><foreign xml:lang="en">the nature of the</foreign> vaktr̥ <foreign xml:lang="en">and the</foreign> bōddhr̥.</note>gatō ’stamarkō bhātīnduryānti vāsāya pakṣiṇaḥ </l>
           <l><lb n="8"/>ityēvamādi kiṁ kāvyaṁ vārttāmēnāṁ pracakṣatē</l>
         </lg>
         <lg type="śloka" n="88" xml:id="bh2.88">
@@ -671,7 +671,7 @@
           <l><lb n="10"/>saṁkhyānamiti mēdhāvinōtprēkṣābhihitā kvacit</l>
         </lg>
         <lg type="śloka" n="89" xml:id="bh2.89">
-          <l><lb n="11"/><note type="footnote" place="foot" xml:id="fn221-4" n="4"><foreign xml:lang="en">Quoted without the author’s</foreign> (<persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s</foreign>) <foreign xml:lang="en">name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title><lb/><foreign xml:lang="en">X. 43.</foreign> (<foreign xml:lang="en">V. l.</foreign> °mupadiṣṭānāṁ kriyāṇāmatha karmaṇām). <persName key="p:Udbhaṭa">udbhaṭa</persName> <foreign xml:lang="en">has the same definition</foreign><lb/><foreign xml:lang="en">as</foreign> <persName key="p:Bhāmaha">bhāmaha</persName>.</note>bhūya<unclear><choice><orig>sāsu</orig><corr resp="#Claude">sāmu</corr></choice></unclear>padiṣṭānāmarthānāmasadharmaṇām </l>
+          <l><lb n="11"/><note type="footnote" place="foot" xml:id="fn221-4" n="4"><foreign xml:lang="en">Quoted without the author’s</foreign> (<persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s</foreign>) <foreign xml:lang="en">name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title><lb/><foreign xml:lang="en">X. 43.</foreign> (<foreign xml:lang="en">V. l.</foreign> °mupadiṣṭānāṁ kriyāṇāmatha karmaṇām). <persName key="p:Udbhaṭa">udbhaṭa</persName> <foreign xml:lang="en">has the same definition</foreign><lb/><foreign xml:lang="en">as</foreign> <persName key="p:Bhāmaha">bhāmaha</persName>.</note>bhūya<unclear><choice><orig>sāsu</orig><corr resp="#Claude">sāmu</corr></choice></unclear>padiṣṭānāmarthānāmasadharmaṇām </l>
           <l><lb n="12"/>kramaśō yō ’nunirdēśō yathāsaṅkhyaṁ taducyatē</l>
         </lg>
         <lg type="śloka" n="90" xml:id="bh2.90">
@@ -679,17 +679,17 @@
           <l><lb n="14"/><unclear><choice><orig>vaktrakrāntī</orig><corr resp="#Claude">vaktrakāntī</corr></choice></unclear>kṣaṇagativāṇīvālaistvayā jitāḥ</l>
         </lg>
         <lg type="śloka" n="91" xml:id="bh2.91">
-          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn221-5" n="5"><foreign xml:lang="en">Quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 44.</foreign> (<foreign xml:lang="en">V. l.</foreign><lb/>°<unclear>sāmānyāt</unclear>, °kriyārōpādutprēkṣā),</note>avivakṣitasāmānyā <unclear>kiṁcci</unclear>ccōpamayā saha </l>
+          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn221-5" n="5"><foreign xml:lang="en">Quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 44.</foreign> (<foreign xml:lang="en">V. l.</foreign><lb/>°<unclear>sāmānyāt</unclear>, °kriyārōpādutprēkṣā),</note>avivakṣitasāmānyā <unclear>kiṁcci</unclear>ccōpamayā saha </l>
           <l><lb n="16"/>atadguṇakriyāyōgādutprēkṣātiśayānvitā</l>
         </lg>
         <pb n="222" xml:id="pb222" facs="pdf14"/>
         <fw type="header" place="top"><foreign xml:lang="en">Appendix VIII.</foreign> bhāmahālaṁkārē</fw>
         <lg type="śloka" n="92" xml:id="bh2.92">
-          <l><lb n="1"/><note type="footnote" place="foot" xml:id="fn222-1" n="1"><foreign xml:lang="en">Found, quoted with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name, by</foreign> vallabha <foreign xml:lang="en">in</foreign> subhāṣitāvalī (<foreign xml:lang="en">No. 1546</foreign><lb/>°maraṇyānyāṁ). <foreign xml:lang="en">Also found in <persName key="p:Bhōja">Bhoja</persName>’s <title key="w:SaKaĀ">Sarasvatîkaṇṭhâbharaṇa</title> in the Utprek</foreign><lb break="no"/><foreign xml:lang="en">shâprakaraṇa as an instance of Utprekshopamâ.</foreign></note>kiṁśukavyapadēśēna tarumāruhya sarvataḥ </l>
+          <l><lb n="1"/><note type="footnote" place="foot" xml:id="fn222-1" n="1"><foreign xml:lang="en">Found, quoted with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name, by</foreign> <persName key="p:Vallabha">vallabha</persName> <foreign xml:lang="en">in</foreign> subhāṣitāvalī (<foreign xml:lang="en">No. 1546</foreign><lb/>°maraṇyānyāṁ). <foreign xml:lang="en">Also found in <persName key="p:Bhōja">Bhoja</persName>’s <title key="w:SaKaĀ">Sarasvatîkaṇṭhâbharaṇa</title> in the Utprek</foreign><lb break="no"/><foreign xml:lang="en">shâprakaraṇa as an instance of Utprekshopamâ.</foreign></note>kiṁśukavyapadēśēna tarumāruhya sarvataḥ </l>
           <l><lb n="2"/>dagdhādagdhamaraṇyānyāḥ paśyatīva vibhāvasuḥ</l>
         </lg>
         <lg type="śloka" n="93" xml:id="bh2.93">
-          <l><lb n="3"/><note type="footnote" place="foot" xml:id="fn222-2" n="2"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 45</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> arthasya tādavasthyē ca).</note>svabhāvōktiralaṁkāra iti kēcit pracakṣatē </l>
+          <l><lb n="3"/><note type="footnote" place="foot" xml:id="fn222-2" n="2"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 45</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> arthasya tādavasthyē ca).</note>svabhāvōktiralaṁkāra iti kēcit pracakṣatē </l>
           <l><lb n="4"/>arthasya tadavasthatvaṁ svabhāvō ’bhihitō yathā</l>
         </lg>
         <lg type="śloka" n="94" xml:id="bh2.94">
@@ -728,11 +728,11 @@
         </lg>
         <lg type="śloka" n="5" xml:id="bh3.5">
           <l><lb n="23"/>prēyō gr̥hāgataṁ kr̥ṣṇamavādīdvidurō yathā </l>
-          <l><lb n="24"/><note type="footnote" place="foot" xml:id="fn222-3" n="3"><foreign xml:lang="en">Found in the <title key="w:KāĀ">Kâvyâdars’a</title> of <persName key="p:Daṇḍin">Daṇḍin</persName> 2—27<unclear>6</unclear>. Also quoted in the</foreign><lb/>citramīmāṁsā <foreign xml:lang="en">of</foreign> appayyadīkṣita <foreign xml:lang="en">without the author’s name p. 42.</foreign></note>adya yā mama gōvinda jātā tvayi gr̥hāgatē </l>
+          <l><lb n="24"/><note type="footnote" place="foot" xml:id="fn222-3" n="3"><foreign xml:lang="en">Found in the <title key="w:KāĀ">Kâvyâdars’a</title> of <persName key="p:Daṇḍin">Daṇḍin</persName> 2—27<unclear>6</unclear>. Also quoted in the</foreign><lb/><title key="w:Citramīmāṁsā">citramīmāṁsā</title> <foreign xml:lang="en">of</foreign> <persName key="p:Appayyadīkṣita">appayyadīkṣita</persName> <foreign xml:lang="en">without the author’s name p. 42.</foreign></note>adya yā mama gōvinda jātā tvayi gr̥hāgatē </l>
           <l><lb n="25"/>kālēnaiṣā bhavēt prītistavaivāgamanāt punaḥ</l>
         </lg>
         <lg type="śloka" n="6" xml:id="bh3.6">
-          <l><lb n="26"/><note type="footnote" place="foot" xml:id="fn222-4" n="4"><foreign xml:lang="en">Quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 47.</foreign> (<foreign xml:lang="en">V. l.</foreign><lb/>darśitaṁ). <foreign xml:lang="en"><unclear>Udbhâṭâlaṅkârasârasaṅgraha</unclear> has</foreign> rasavaddarśitaspaṣṭaśr̥ṅgārādirasōdayam .<lb/>svaśabdasthāyisaṁcārivibhāvābhinayāspadam .</note>rasavaddarśitaspaṣṭaśr̥ṅgārādirasaṁ yathā </l>
+          <l><lb n="26"/><note type="footnote" place="foot" xml:id="fn222-4" n="4"><foreign xml:lang="en">Quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 47.</foreign> (<foreign xml:lang="en">V. l.</foreign><lb/>darśitaṁ). <foreign xml:lang="en"><unclear>Udbhâṭâlaṅkârasârasaṅgraha</unclear> has</foreign> rasavaddarśitaspaṣṭaśr̥ṅgārādirasōdayam .<lb/>svaśabdasthāyisaṁcārivibhāvābhinayāspadam .</note>rasavaddarśitaspaṣṭaśr̥ṅgārādirasaṁ yathā </l>
           <l><lb n="27"/>dēvī samāgamaddharmamaskariṇyatirōhitā</l>
         </lg>
         <pb n="223" xml:id="pb223" facs="pdf15"/>
@@ -742,7 +742,7 @@
           <l><lb n="2"/>dviḥ saṁdadhāti kiṁ karṇaḥ śalyētyahirapākr̥taḥ</l>
         </lg>
         <lg type="śloka" n="8" xml:id="bh3.8">
-          <l><lb n="3"/><note type="footnote" place="foot" xml:id="fn223-1" n="1"><foreign xml:lang="en">Quoted in the Jayamaṅgalâ on <title key="w:Bhaṭṭi">Bhaṭṭi</title> X. 49 without</foreign><lb/><foreign xml:lang="en"><persName key="p:Bhāmaha">Bhâmaha</persName>’s name.</foreign></note>paryāyōktaṁ yadanyēna prakārēṇābhidhīyatē </l>
+          <l><lb n="3"/><note type="footnote" place="foot" xml:id="fn223-1" n="1"><foreign xml:lang="en">Quoted in the <title key="w:Jayamaṅgalā">Jayamaṅgalâ</title> on <title key="w:Bhaṭṭi">Bhaṭṭi</title> X. 49 without</foreign><lb/><foreign xml:lang="en"><persName key="p:Bhāmaha">Bhâmaha</persName>’s name.</foreign></note>paryāyōktaṁ yadanyēna prakārēṇābhidhīyatē </l>
           <l><lb n="4"/>uvāca ratnāharaṇē caidyaṁ śārṅgadhanuryathā</l>
         </lg>
         <lg type="śloka" n="9" xml:id="bh3.9">
@@ -758,7 +758,7 @@
           <l><lb n="10"/>vihāyōpatanaṁ rājyaṁ yathā vanamupāgamat</l>
         </lg>
         <lg type="śloka" n="12" xml:id="bh3.12">
-          <l><lb n="11"/><note type="footnote" place="foot" xml:id="fn223-3" n="3"><foreign xml:lang="en">Found, quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 52.</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> vākyārthēnānyathā, nānāratnārdhiyuktaṁ <foreign xml:lang="en">and</foreign> nānāratnāviyuktaṁ).</note>ētadēvāparē ’nyēna vyākhyānēnānyathā viduḥ </l>
+          <l><lb n="11"/><note type="footnote" place="foot" xml:id="fn223-3" n="3"><foreign xml:lang="en">Found, quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 52.</foreign><lb/>(<foreign xml:lang="en">V. l.</foreign> vākyārthēnānyathā, nānāratnārdhiyuktaṁ <foreign xml:lang="en">and</foreign> nānāratnāviyuktaṁ).</note>ētadēvāparē ’nyēna vyākhyānēnānyathā viduḥ </l>
           <l><lb n="12"/>nānāratnādiyuktaṁ yat tat kilōdāttamucyatē</l>
         </lg>
         <lg type="śloka" n="13" xml:id="bh3.13">
@@ -766,20 +766,20 @@
           <l><lb n="14"/>śaśikāntōpalacchannaṁ vivēda payasāṁ gaṇaiḥ</l>
         </lg>
         <lg type="śloka" n="14" xml:id="bh3.14">
-          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn223-4" n="4"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 54</foreign><lb/>(kriyāguṇābhyāṁ <foreign xml:lang="en">V. l.</foreign>)</note>upamānēna yat tattvamupamēyasya sādhyatē </l>
+          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn223-4" n="4"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 54</foreign><lb/>(kriyāguṇābhyāṁ <foreign xml:lang="en">V. l.</foreign>)</note>upamānēna yat tattvamupamēyasya sādhyatē </l>
           <l><lb n="16"/>guṇakriyābhyāṁ nāmnā ca śliṣṭaṁ tadabhidhīyatē</l>
         </lg>
         <lg type="śloka" n="15" xml:id="bh3.15">
-          <l><lb n="17"/><note type="footnote" place="foot" xml:id="fn223-5" n="5"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 54</foreign> (vidyatē <foreign xml:lang="en">for</foreign><lb/>lakṣyatē <foreign xml:lang="en">and</foreign> dr̥ṣṭaḥ <foreign xml:lang="en">for</foreign> iṣṭaḥ).</note>lakṣaṇaṁ rūpakē ’pīdaṁ lakṣyatē kāmamatra tu </l>
+          <l><lb n="17"/><note type="footnote" place="foot" xml:id="fn223-5" n="5"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 54</foreign> (vidyatē <foreign xml:lang="en">for</foreign><lb/>lakṣyatē <foreign xml:lang="en">and</foreign> dr̥ṣṭaḥ <foreign xml:lang="en">for</foreign> iṣṭaḥ).</note>lakṣaṇaṁ rūpakē ’pīdaṁ lakṣyatē kāmamatra tu </l>
           <l><lb n="18"/>iṣṭaḥ prayōgō yugapadupamānōpamēyayōḥ</l>
         </lg>
         <lg type="śloka" n="16" xml:id="bh3.16">
           <l><lb n="19"/>śīkarāmbhōmadasr̥jastuṅgā jaladadantinaḥ </l>
           <l><lb n="20"/>ityatra mēghakariṇāṁ nirdēśaḥ kriyatē samam </l>
-          <l><lb n="21"/><note type="footnote" place="foot" xml:id="fn223-6" n="6"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 54.</foreign> (<foreign xml:lang="en">V. l.</foreign> vacasō<lb break="no"/>ryasya kramaśō <foreign xml:lang="en">for</foreign> trividhaṁ.)</note>ślēṣādēvārthavacasōrasya ca kriyatē bhidā</l>
+          <l><lb n="21"/><note type="footnote" place="foot" xml:id="fn223-6" n="6"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 54.</foreign> (<foreign xml:lang="en">V. l.</foreign> vacasō<lb break="no"/>ryasya kramaśō <foreign xml:lang="en">for</foreign> trividhaṁ.)</note>ślēṣādēvārthavacasōrasya ca kriyatē bhidā</l>
         </lg>
         <lg type="śloka" n="17" xml:id="bh3.17">
-          <l><lb n="22"/><note type="footnote" place="foot" xml:id="fn223-7" n="7"><foreign xml:lang="en">Quoted with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the commentary on</foreign> udbhaṭālaṁkārasārasaṁgraha<lb/><foreign xml:lang="en">by</foreign> pratīhārēndurāja.</note>tat sahōktyupamāhētunirdēśāt kramaśō yathā </l>
+          <l><lb n="22"/><note type="footnote" place="foot" xml:id="fn223-7" n="7"><foreign xml:lang="en">Quoted with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the commentary on</foreign> udbhaṭālaṁkārasārasaṁgraha<lb/><foreign xml:lang="en">by</foreign> <persName key="p:Indurāja">pratīhārēndurāja</persName>.</note>tat sahōktyupamāhētunirdēśāt kramaśō yathā </l>
           <l><lb n="23"/>chāyāvantō gatavyālāḥ svārōhāḥ phaladāyinaḥ</l>
         </lg>
         <pb n="224" xml:id="pb224" facs="pdf16"/>
@@ -794,15 +794,15 @@
           <l><lb n="5"/>bahusattvāśrayatvācca sadr̥śatvamudanvatā</l>
         </lg>
         <lg type="śloka" n="20" xml:id="bh3.20">
-          <l><lb n="6"/><note type="footnote" place="foot" xml:id="fn224-1" n="1"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 57</foreign><lb/>(°ritiṣṭātra, °pahnavādēṣā, kriyatē ’syā bhidā yathā). <foreign xml:lang="en"><persName key="p:Udbhaṭa">Udbhaṭa</persName> has the same definition</foreign><lb/><foreign xml:lang="en">as <persName key="p:Bhāmaha">Bhâmaha</persName>, but has</foreign> nibandhaḥ kriyatē budhaiḥ <foreign xml:lang="en">for</foreign> kriyatē cābhidhā yathā. <foreign xml:lang="en">The first half</foreign><lb/><foreign xml:lang="en">is quoted in</foreign> <title key="w:Lōcana">dhvanyālōkalōcana</title> <foreign xml:lang="en">also, p. 38,</foreign> °rabhīṣṭasya <foreign xml:lang="en">&amp;</foreign> °darthagatōpamā).</note>apahnutirabhīṣṭā ca kiñcidantargatōpamā </l>
+          <l><lb n="6"/><note type="footnote" place="foot" xml:id="fn224-1" n="1"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 57</foreign><lb/>(°ritiṣṭātra, °pahnavādēṣā, kriyatē ’syā bhidā yathā). <foreign xml:lang="en"><persName key="p:Udbhaṭa">Udbhaṭa</persName> has the same definition</foreign><lb/><foreign xml:lang="en">as <persName key="p:Bhāmaha">Bhâmaha</persName>, but has</foreign> nibandhaḥ kriyatē budhaiḥ <foreign xml:lang="en">for</foreign> kriyatē cābhidhā yathā. <foreign xml:lang="en">The first half</foreign><lb/><foreign xml:lang="en">is quoted in</foreign> <title key="w:Lōcana">dhvanyālōkalōcana</title> <foreign xml:lang="en">also, p. 38,</foreign> °rabhīṣṭasya <foreign xml:lang="en">&amp;</foreign> °darthagatōpamā).</note>apahnutirabhīṣṭā ca kiñcidantargatōpamā </l>
           <l><lb n="7"/>bhūtārthāpahnavādasyāḥ kriyatē cābhidhā yathā</l>
         </lg>
         <lg type="śloka" n="21" xml:id="bh3.21">
-          <l><lb n="8"/><note type="footnote" place="foot" xml:id="fn224-2" n="2"><foreign xml:lang="en">Quoted in</foreign> <title key="w:Lōcana">dhvanyālōkalōcana</title> <foreign xml:lang="en">p. 38</foreign> (°rākr̥ṣyamāṇasya). <foreign xml:lang="en">Also found</foreign><lb/><foreign xml:lang="en">quoted with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name by</foreign> vallabha <foreign xml:lang="en">in</foreign> <title key="w:Subhāṣitāvalī">subhāṣitāvali</title> <foreign xml:lang="en">No. 1644</foreign> (madhurasvarā <foreign xml:lang="en">for</foreign><lb/>mukharā muhuḥ <foreign xml:lang="en">and</foreign> °mākr̥ṣyamāṇasya). <foreign xml:lang="en">Also found, quoted in</foreign> <persName key="p:Hēmacandra">hēmacandra</persName><foreign xml:lang="en">’s</foreign> <title key="w:KāAnu">kāvyānuśāsana</title><lb/><foreign xml:lang="en">p. 28</foreign> (ayamākr̥ṣyamāṇasya).</note>nēyaṁ virauti bhr̥ṅgālī madēna mukharā muhuḥ </l>
+          <l><lb n="8"/><note type="footnote" place="foot" xml:id="fn224-2" n="2"><foreign xml:lang="en">Quoted in</foreign> <title key="w:Lōcana">dhvanyālōkalōcana</title> <foreign xml:lang="en">p. 38</foreign> (°rākr̥ṣyamāṇasya). <foreign xml:lang="en">Also found</foreign><lb/><foreign xml:lang="en">quoted with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name by</foreign> <persName key="p:Vallabha">vallabha</persName> <foreign xml:lang="en">in</foreign> <title key="w:Subhāṣitāvalī">subhāṣitāvali</title> <foreign xml:lang="en">No. 1644</foreign> (madhurasvarā <foreign xml:lang="en">for</foreign><lb/>mukharā muhuḥ <foreign xml:lang="en">and</foreign> °mākr̥ṣyamāṇasya). <foreign xml:lang="en">Also found, quoted in</foreign> <persName key="p:Hēmacandra">hēmacandra</persName><foreign xml:lang="en">’s</foreign> <title key="w:KāAnu">kāvyānuśāsana</title><lb/><foreign xml:lang="en">p. 28</foreign> (ayamākr̥ṣyamāṇasya).</note>nēyaṁ virauti bhr̥ṅgālī madēna mukharā muhuḥ </l>
           <l><lb n="9"/>ayamākrandamāṇasya kandarpadhanuṣō dhvaniḥ</l>
         </lg>
         <lg type="śloka" n="22" xml:id="bh3.22">
-          <l><lb n="10"/><note type="footnote" place="foot" xml:id="fn224-3" n="3"><foreign xml:lang="en">Quoted in</foreign> <title key="w:Lōcana">lōcana</title> <foreign xml:lang="en">p. 38</foreign> (nigamē, °saṁstutiḥ, °ktiriti smr̥tā.) <foreign xml:lang="en">Also quoted</foreign><lb/><foreign xml:lang="en">without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 58.</foreign> (saṁstutiḥ). <foreign xml:lang="en">Also quoted by</foreign><lb/>pratihārēndurāja <foreign xml:lang="en">on</foreign> <persName key="p:Udbhaṭa">udbhaṭa</persName><foreign xml:lang="en">’s</foreign> <title key="w:KāSāSa">kāvyālaṁkārasārasaṁgraha</title> (°saṁstutiḥ) <foreign xml:lang="en">with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name.</foreign></note>ēkadēśasya vigamē yā guṇāntarasaṁsthitiḥ </l>
+          <l><lb n="10"/><note type="footnote" place="foot" xml:id="fn224-3" n="3"><foreign xml:lang="en">Quoted in</foreign> <title key="w:Lōcana">lōcana</title> <foreign xml:lang="en">p. 38</foreign> (nigamē, °saṁstutiḥ, °ktiriti smr̥tā.) <foreign xml:lang="en">Also quoted</foreign><lb/><foreign xml:lang="en">without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 58.</foreign> (saṁstutiḥ). <foreign xml:lang="en">Also quoted by</foreign><lb/><persName key="p:Indurāja">pratihārēndurāja</persName> <foreign xml:lang="en">on</foreign> <persName key="p:Udbhaṭa">udbhaṭa</persName><foreign xml:lang="en">’s</foreign> <title key="w:KāSāSa">kāvyālaṁkārasārasaṁgraha</title> (°saṁstutiḥ) <foreign xml:lang="en">with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name.</foreign></note>ēkadēśasya vigamē yā guṇāntarasaṁsthitiḥ </l>
           <l><lb n="11"/>viśēṣaprathanāyāsau viśēṣōktirmatā yathā</l>
         </lg>
         <lg type="śloka" n="23" xml:id="bh3.23">
@@ -810,7 +810,7 @@
           <l><lb n="13"/>haratāpi tanuṁ yasya śaṁbhunā na balaṁ hr̥tam</l>
         </lg>
         <lg type="śloka" n="24" xml:id="bh3.24">
-          <l><lb n="14"/><note type="footnote" place="foot" xml:id="fn224-5" n="5"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title><lb/><foreign xml:lang="en">X. 63</foreign> (guṇasya ca, °kriyābhidhā, viduryathā).</note>guṇasya vā kriyāyā vā viruddhānyakriyābhidā </l>
+          <l><lb n="14"/><note type="footnote" place="foot" xml:id="fn224-5" n="5"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title><lb/><foreign xml:lang="en">X. 63</foreign> (guṇasya ca, °kriyābhidhā, viduryathā).</note>guṇasya vā kriyāyā vā viruddhānyakriyābhidā </l>
           <l><lb n="15"/>yā viśēṣābhidhānāya virōdhaṁ taṁ vidurbudhāḥ</l>
         </lg>
         <lg type="śloka" n="25" xml:id="bh3.25">
@@ -818,7 +818,7 @@
           <l><lb n="17"/>vidūradēśānapi vaḥ saṁtāpayati vidviṣaḥ</l>
         </lg>
         <lg type="śloka" n="26" xml:id="bh3.26">
-          <l><lb n="18"/><note type="footnote" place="foot" xml:id="fn224-6" n="6"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign><lb/><title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 16.</foreign></note>nyūnasyāpi viśiṣṭēna guṇasāmyavivakṣayā </l>
+          <l><lb n="18"/><note type="footnote" place="foot" xml:id="fn224-6" n="6"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign><lb/><title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 16.</foreign></note>nyūnasyāpi viśiṣṭēna guṇasāmyavivakṣayā </l>
           <l><lb n="19"/>tulyakāryakriyāyōgādityuktā tulyayōgitā</l>
         </lg>
         <lg type="śloka" n="27" xml:id="bh3.27">
@@ -836,7 +836,7 @@
           <l><lb n="5"/>vinā puruṣakārēṇa phalaṁ paśyata śākhinām</l>
         </lg>
         <lg type="śloka" n="30" xml:id="bh3.30">
-          <l><lb n="6"/><note type="footnote" place="foot" xml:id="fn225-3" n="3"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title><lb/><foreign xml:lang="en">X. 59</foreign> (tulyatā, vidhitsayā).</note>dūrādhikaguṇastōtravyapadēśēna tulyatām </l>
+          <l><lb n="6"/><note type="footnote" place="foot" xml:id="fn225-3" n="3"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title><lb/><foreign xml:lang="en">X. 59</foreign> (tulyatā, vidhitsayā).</note>dūrādhikaguṇastōtravyapadēśēna tulyatām </l>
           <l><lb n="7"/>kiñcidvidhitsōryā nindā vyājastutirasau yathā</l>
         </lg>
         <lg type="śloka" n="31" xml:id="bh3.31">
@@ -844,15 +844,15 @@
           <l><lb n="9"/>śatāṁśēnāpi bhavatā kiṁ tayōḥ sadr̥śaṁ kr̥tam</l>
         </lg>
         <lg type="śloka" n="32" xml:id="bh3.32">
-          <l><lb n="10"/><note type="footnote" place="foot" xml:id="fn225-4" n="4"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name, in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title><lb/><foreign xml:lang="en">X. 62</foreign> (tadarthasya viśiṣṭasyō°, <foreign xml:lang="en">and</foreign> iṣṭā <foreign xml:lang="en">for</foreign> jñēyā).</note>kriyayaiva viśiṣṭasya tadarthasyōpadarśanāt </l>
+          <l><lb n="10"/><note type="footnote" place="foot" xml:id="fn225-4" n="4"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name, in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title><lb/><foreign xml:lang="en">X. 62</foreign> (tadarthasya viśiṣṭasyō°, <foreign xml:lang="en">and</foreign> iṣṭā <foreign xml:lang="en">for</foreign> jñēyā).</note>kriyayaiva viśiṣṭasya tadarthasyōpadarśanāt </l>
           <l><lb n="11"/>jñēyā nidarśanā nāma yathēvavatibhirvinā</l>
         </lg>
         <lg type="śloka" n="33" xml:id="bh3.33">
-          <l><lb n="12"/><note type="footnote" place="foot" xml:id="fn225-5" n="5"><foreign xml:lang="en">Found, quoted with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name by</foreign> pratīhārēndurāja <foreign xml:lang="en">in his commen</foreign><lb break="no"/><foreign xml:lang="en">tary on</foreign> <choice><orig>udbhaṭālakāra</orig><corr resp="#Claude">udbhaṭālaṁkāra</corr></choice>sārasaṁgraha. <foreign xml:lang="en">Also found quoted in</foreign> <title key="w:Lōcana">dhvanyālōkalōcana</title> <foreign xml:lang="en">p. 209.</foreign></note>ayaṁ mandadyutirbhāsvānastaṁ pratiyiyāsati </l>
+          <l><lb n="12"/><note type="footnote" place="foot" xml:id="fn225-5" n="5"><foreign xml:lang="en">Found, quoted with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name by</foreign> <persName key="p:Indurāja">pratīhārēndurāja</persName> <foreign xml:lang="en">in his commen</foreign><lb break="no"/><foreign xml:lang="en">tary on</foreign> <choice><orig>udbhaṭālakāra</orig><corr resp="#Claude">udbhaṭālaṁkāra</corr></choice>sārasaṁgraha. <foreign xml:lang="en">Also found quoted in</foreign> <title key="w:Lōcana">dhvanyālōkalōcana</title> <foreign xml:lang="en">p. 209.</foreign></note>ayaṁ mandadyutirbhāsvānastaṁ pratiyiyāsati </l>
           <l><lb n="13"/>udayaḥ patanāyēti śrīmatō bōdhayan narān</l>
         </lg>
         <lg type="śloka" n="34" xml:id="bh3.34">
-          <l><lb n="14"/><note type="footnote" place="foot" xml:id="fn225-6" n="6"><foreign xml:lang="en">Found, quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name, in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X.</foreign><lb/><foreign xml:lang="en">60</foreign> (upamānasya, rūpayan <foreign xml:lang="en">for</foreign> sādhayat, yō <foreign xml:lang="en">for</foreign> yāṁ).</note>upamānēna tadbhāvamupamēyasya sādhayat </l>
+          <l><lb n="14"/><note type="footnote" place="foot" xml:id="fn225-6" n="6"><foreign xml:lang="en">Found, quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name, in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X.</foreign><lb/><foreign xml:lang="en">60</foreign> (upamānasya, rūpayan <foreign xml:lang="en">for</foreign> sādhayat, yō <foreign xml:lang="en">for</foreign> yāṁ).</note>upamānēna tadbhāvamupamēyasya sādhayat </l>
           <l><lb n="15"/>yāṁ vadatyupamāmētadupamārūpakaṁ yathā</l>
         </lg>
         <lg type="śloka" n="35" xml:id="bh3.35">
@@ -860,7 +860,7 @@
           <l><lb n="17"/>pādō jayati siddhastrīmukhēndunavadarpaṇaḥ</l>
         </lg>
         <lg type="śloka" n="36" xml:id="bh3.36">
-          <l><lb n="18"/><note type="footnote" place="foot" xml:id="fn225-7" n="7"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name, in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title><lb/><foreign xml:lang="en">X. 64</foreign> (dhīrā <foreign xml:lang="en">for</foreign> nāma).</note>upamānōpamēyatvaṁ yatra paryāyatō bhavēt </l>
+          <l><lb n="18"/><note type="footnote" place="foot" xml:id="fn225-7" n="7"><foreign xml:lang="en">Found, quoted, without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name, in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title><lb/><foreign xml:lang="en">X. 64</foreign> (dhīrā <foreign xml:lang="en">for</foreign> nāma).</note>upamānōpamēyatvaṁ yatra paryāyatō bhavēt </l>
           <l><lb n="19"/>upamēyōpamāṁ nāma bruvatē tāṁ yathōditām</l>
         </lg>
         <lg type="śloka" n="37" xml:id="bh3.37">
@@ -870,7 +870,7 @@
         <pb n="226" xml:id="pb226" facs="pdf18"/>
         <fw type="header" place="top"><foreign xml:lang="en">Appendix VIII.</foreign> bhāmahālaṁkārē</fw>
         <lg type="śloka" n="38" xml:id="bh3.38">
-          <l><lb n="1"/><note type="footnote" place="foot" xml:id="fn226-1" n="1"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 65</foreign><lb/>(tulyakālakriyē, °samāśritē, vākyēnaikēna <foreign xml:lang="en">for</foreign> padēnaikēna).</note>tulyakālē kriyē yatra vastudvayasamāśrayē </l>
+          <l><lb n="1"/><note type="footnote" place="foot" xml:id="fn226-1" n="1"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 65</foreign><lb/>(tulyakālakriyē, °samāśritē, vākyēnaikēna <foreign xml:lang="en">for</foreign> padēnaikēna).</note>tulyakālē kriyē yatra vastudvayasamāśrayē </l>
           <l><lb n="2"/>padēnaikēna kathyētē sahōktiḥ sā matā yathā</l>
         </lg>
         <lg type="śloka" n="39" xml:id="bh3.39">
@@ -878,7 +878,7 @@
           <l><lb n="4"/>vr̥ddhimāyānti yāminyaḥ kāmināṁ prītibhiḥ saha</l>
         </lg>
         <lg type="śloka" n="40" xml:id="bh3.40">
-          <l><lb n="5"/><note type="footnote" place="foot" xml:id="fn226-2" n="2"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 66.</foreign></note>viśiṣṭasya yadādānamanyāpōhēna vastunaḥ </l>
+          <l><lb n="5"/><note type="footnote" place="foot" xml:id="fn226-2" n="2"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 66.</foreign></note>viśiṣṭasya yadādānamanyāpōhēna vastunaḥ </l>
           <l><lb n="6"/>arthāntaranyāsavatī parivr̥ttirasau yathā</l>
         </lg>
         <lg type="śloka" n="41" xml:id="bh3.41">
@@ -886,7 +886,7 @@
           <l><lb n="8"/>satāṁ viśvajanīnānāmidamaskhalitaṁ vratam</l>
         </lg>
         <lg type="śloka" n="42" xml:id="bh3.42">
-          <l><lb n="9"/><note type="footnote" place="foot" xml:id="fn226-3" n="3"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 67.</foreign> (upa<lb break="no"/>mānōpamēyasya tattvaṁ ca vadataḥ punaḥ ., sasandēhavacaḥ stutyai). <foreign xml:lang="en">Also quoted in</foreign> <title key="w:Lōcana">dhvanyālō<lb break="no"/>kalōcana</title> <foreign xml:lang="en">p. 107.</foreign></note>upamānēna tattvaṁ ca bhēdaṁ ca vadataḥ punaḥ </l>
+          <l><lb n="9"/><note type="footnote" place="foot" xml:id="fn226-3" n="3"><foreign xml:lang="en">Quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 67.</foreign> (upa<lb break="no"/>mānōpamēyasya tattvaṁ ca vadataḥ punaḥ ., sasandēhavacaḥ stutyai). <foreign xml:lang="en">Also quoted in</foreign> <title key="w:Lōcana">dhvanyālō<lb break="no"/>kalōcana</title> <foreign xml:lang="en">p. 107.</foreign></note>upamānēna tattvaṁ ca bhēdaṁ ca vadataḥ punaḥ </l>
           <l><lb n="10"/>sasandēhaṁ vacaḥ stutyai sasandēhaṁ viduryathā</l>
         </lg>
         <lg type="śloka" n="43" xml:id="bh3.43">
@@ -896,7 +896,7 @@
           <l><lb n="14" break="no"/>stvayi vīkṣatē na labhatē ’rthaniścayam</l>
         </lg>
         <lg type="śloka" n="44" xml:id="bh3.44">
-          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn226-4" n="4"><foreign xml:lang="en">Quoted without</foreign> <choice><orig>bhābhaha</orig><corr resp="#Claude"><persName key="p:Bhāmaha">bhāmaha</persName></corr></choice><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 68</foreign> (sādr̥<lb break="no"/>śyasyāvivakṣāta°).<lb/><foreign xml:lang="en">Also quoted with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name <choice><orig>fn the</orig><corr resp="#Claude">in the</corr></choice></foreign> citramīmāṁsā <foreign xml:lang="en">p. 14</foreign> (°vivakṣātō<lb/>vadanti). <foreign xml:lang="en">and without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> alaṁkārakaustubha <foreign xml:lang="en">p. 23 of</foreign> viśvēśvarapaṇḍita<lb/>(°vivakṣātō vadanti).</note>yatra tēnaiva tasya syādupamānōpamēyatā </l>
+          <l><lb n="15"/><note type="footnote" place="foot" xml:id="fn226-4" n="4"><foreign xml:lang="en">Quoted without</foreign> <choice><orig>bhābhaha</orig><corr resp="#Claude"><persName key="p:Bhāmaha">bhāmaha</persName></corr></choice><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 68</foreign> (sādr̥<lb break="no"/>śyasyāvivakṣāta°).<lb/><foreign xml:lang="en">Also quoted with</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name <choice><orig>fn the</orig><corr resp="#Claude">in the</corr></choice></foreign> <title key="w:Citramīmāṁsā">citramīmāṁsā</title> <foreign xml:lang="en">p. 14</foreign> (°vivakṣātō<lb/>vadanti). <foreign xml:lang="en">and without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Alaṅkārakaustubha">alaṁkārakaustubha</title> <foreign xml:lang="en">p. 23 of</foreign> <persName key="p:Viśvēśvarapaṇḍita">viśvēśvarapaṇḍita</persName><lb/>(°vivakṣātō vadanti).</note>yatra tēnaiva tasya syādupamānōpamēyatā </l>
           <l><lb n="16"/>asādr̥śyavivakṣātastamityāhurananvayam</l>
         </lg>
         <lg type="śloka" n="45" xml:id="bh3.45">
@@ -904,7 +904,7 @@
           <l><lb n="18"/>indīvarābhanayanaṁ tavēva vadanaṁ tava</l>
         </lg>
         <lg type="śloka" n="46" xml:id="bh3.46">
-          <l><lb n="19"/><note type="footnote" place="foot" xml:id="fn226-5" n="5"><foreign xml:lang="en">Found, quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in</foreign> jayamaṅgalā <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 69</foreign><lb/>(kiṁciccōtprēkṣayā°).</note>śliṣṭasyārthēna saṁyuktaḥ kiṁcidutprēkṣayānvitaḥ </l>
+          <l><lb n="19"/><note type="footnote" place="foot" xml:id="fn226-5" n="5"><foreign xml:lang="en">Found, quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 69</foreign><lb/>(kiṁciccōtprēkṣayā°).</note>śliṣṭasyārthēna saṁyuktaḥ kiṁcidutprēkṣayānvitaḥ </l>
           <l><lb n="20"/>rūpakārthēna ca punarutprēkṣāvayavō yathā</l>
         </lg>
         <lg type="śloka" n="47" xml:id="bh3.47">
@@ -914,7 +914,7 @@
         <pb n="227" xml:id="pb227" facs="pdf19"/>
         <fw type="header" place="top"><foreign xml:lang="en">Appendix VIII.</foreign> tr̥tīyaḥ paricchēdaḥ </fw>
         <lg type="śloka" n="48" xml:id="bh3.48">
-          <l><lb n="1"/><note type="footnote" place="foot" xml:id="fn227-1" n="1"><foreign xml:lang="en">Found, quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X.</foreign><lb/><foreign xml:lang="en">70</foreign> (<choice><orig>parāmibhūtā</orig><corr resp="#Claude">parābhibhūtā</corr></choice>, kathyatē <foreign xml:lang="en">for</foreign> uditā).</note>varā vibhūṣā saṁsr̥ṣṭirbahvalaṁkārayōgataḥ </l>
+          <l><lb n="1"/><note type="footnote" place="foot" xml:id="fn227-1" n="1"><foreign xml:lang="en">Found, quoted without</foreign> <persName key="p:Bhāmaha">bhāmaha</persName><foreign xml:lang="en">’s name in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X.</foreign><lb/><foreign xml:lang="en">70</foreign> (<choice><orig>parāmibhūtā</orig><corr resp="#Claude">parābhibhūtā</corr></choice>, kathyatē <foreign xml:lang="en">for</foreign> uditā).</note>varā vibhūṣā saṁsr̥ṣṭirbahvalaṁkārayōgataḥ </l>
           <l><lb n="2"/>racitā ratnamālēva sā caivamuditā yathā</l>
         </lg>
         <lg type="śloka" n="49" xml:id="bh3.49">
@@ -930,15 +930,15 @@
           <l><lb n="8"/><unclear>kiyaduddhaṭṭitajñēbhyaḥ</unclear> śakyaṁ kathayituṁ mayā</l>
         </lg>
         <lg type="śloka" n="52" xml:id="bh3.52">
-          <l><lb n="9"/><note type="footnote" place="foot" xml:id="fn227-2" n="2"><foreign xml:lang="en">Found, quoted without the author’s name, in the Jayamaṅgalâ</foreign><lb/><foreign xml:lang="en">on the <title key="w:Bhaṭṭi">Bhaṭṭi-kâvya</title> <choice><orig>X1I</orig><corr resp="#Claude">XII</corr></choice>. 1.</foreign><lb/><foreign xml:lang="en">Also, quoted without the name of the author, in the Sarvapathîna</foreign><lb/><foreign xml:lang="en">by Mallinâtha on the Bhatti XII. 1.</foreign></note>bhāvikatvamiti prāhuḥ prabandhaviṣayaṁ guṇam </l>
+          <l><lb n="9"/><note type="footnote" place="foot" xml:id="fn227-2" n="2"><foreign xml:lang="en">Found, quoted without the author’s name, in the <title key="w:Jayamaṅgalā">Jayamaṅgalâ</title></foreign><lb/><foreign xml:lang="en">on the <title key="w:Bhaṭṭi">Bhaṭṭi-kâvya</title> <choice><orig>X1I</orig><corr resp="#Claude">XII</corr></choice>. 1.</foreign><lb/><foreign xml:lang="en">Also, quoted without the name of the author, in the <title key="w:Sarvapathīna">Sarvapathîna</title></foreign><lb/><foreign xml:lang="en">by <persName key="p:Mallinātha">Mallinâtha</persName> on the <title key="w:Bhaṭṭi">Bhatti</title> XII. 1.</foreign></note>bhāvikatvamiti prāhuḥ prabandhaviṣayaṁ guṇam </l>
           <l><lb n="10"/>pratyakṣā iva dr̥śyantē yatrārthā bhūtabhāvinaḥ</l>
         </lg>
         <lg type="śloka" n="53" xml:id="bh3.53">
-          <l><lb n="11"/><note type="footnote" place="foot" xml:id="fn227-3" n="3"><foreign xml:lang="en">Found quoted in the Jayamaṅgalâ on the <title key="w:Bhaṭṭi">Bhaṭṭi</title> XII. 1.</foreign><lb/><foreign xml:lang="en">Quoted also in the Sarvapathîna by Mallinâtha, <title key="w:Bhaṭṭi">Bhaṭṭi</title> XII. 1</foreign><lb/>(<foreign xml:lang="en">The reading of the first half there is</foreign> udāttārthādbhutārthatvē kathāyāstvabhinītatā).<lb/><foreign xml:lang="en">It is also quoted by Pratîhârendurâja in his commentary on <persName key="p:Udbhaṭa">Udbhaṭa</persName>’s</foreign><lb/><foreign xml:lang="en"><title key="w:KāSāSa">Kâvyâlaṅkârasârasaṅgraha</title>—</foreign>‘taduktaṁ bhāvikamupakramya bhāmahēna “ citrōdāttādbhutārthatvaṁ<lb/><unclear>kathāyāṁ</unclear> svabhinītatā . śabdānukūlatā cēti tasya hētūn pracakṣatē ” iti . svabhinītatētyabhinayā<lb break="no"/>didvārēṇa śr̥ṅgārādirasaṁvalitatvaṁ caturvargōpāyasyōktam .’.<lb/><foreign xml:lang="en">The second half of the verse is found quoted by Ruyyaka in his</foreign><lb/><foreign xml:lang="en">Alaṅkârasarvasva—</foreign>‘ śabdānukūlatā cēti tasya hētūn pracakṣatē ’ iti bhāmahīyē <foreign xml:lang="en">Vide</foreign><lb/><foreign xml:lang="en">p. 183.</foreign></note>citrōdāttādbhutārthatvaṁ kathāyāḥ svabhinītatā </l>
+          <l><lb n="11"/><note type="footnote" place="foot" xml:id="fn227-3" n="3"><foreign xml:lang="en">Found quoted in the <title key="w:Jayamaṅgalā">Jayamaṅgalâ</title> on the <title key="w:Bhaṭṭi">Bhaṭṭi</title> XII. 1.</foreign><lb/><foreign xml:lang="en">Quoted also in the <title key="w:Sarvapathīna">Sarvapathîna</title> by <persName key="p:Mallinātha">Mallinâtha</persName>, <title key="w:Bhaṭṭi">Bhaṭṭi</title> XII. 1</foreign><lb/>(<foreign xml:lang="en">The reading of the first half there is</foreign> udāttārthādbhutārthatvē kathāyāstvabhinītatā).<lb/><foreign xml:lang="en">It is also quoted by Pratîhârendurâja in his commentary on <persName key="p:Udbhaṭa">Udbhaṭa</persName>’s</foreign><lb/><foreign xml:lang="en"><title key="w:KāSāSa">Kâvyâlaṅkârasârasaṅgraha</title>—</foreign>‘taduktaṁ bhāvikamupakramya bhāmahēna “ citrōdāttādbhutārthatvaṁ<lb/><unclear>kathāyāṁ</unclear> svabhinītatā . śabdānukūlatā cēti tasya hētūn pracakṣatē ” iti . svabhinītatētyabhinayā<lb break="no"/>didvārēṇa śr̥ṅgārādirasaṁvalitatvaṁ caturvargōpāyasyōktam .’.<lb/><foreign xml:lang="en">The second half of the verse is found quoted by Ruyyaka in his</foreign><lb/><foreign xml:lang="en">Alaṅkârasarvasva—</foreign>‘ śabdānukūlatā cēti tasya hētūn pracakṣatē ’ iti bhāmahīyē <foreign xml:lang="en">Vide</foreign><lb/><foreign xml:lang="en">p. 183.</foreign></note>citrōdāttādbhutārthatvaṁ kathāyāḥ svabhinītatā </l>
           <l><lb n="12"/>śabdānākulatā cēti tasya hētuṁ pracakṣatē</l>
         </lg>
         <lg type="śloka" n="54" xml:id="bh3.54">
-          <l><lb n="13"/><note type="footnote" place="foot" xml:id="fn227-4" n="4"><foreign xml:lang="en">Quoted in the</foreign> jayamaṅgalā <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 71</foreign> āśīriti ca, sauhr̥dasyā°).</note>āśīrapi ca kēṣāṁcidalaṁkāratayā matā </l>
+          <l><lb n="13"/><note type="footnote" place="foot" xml:id="fn227-4" n="4"><foreign xml:lang="en">Quoted in the</foreign> <title key="w:Jayamaṅgalā">jayamaṅgalā</title> <foreign xml:lang="en">on the</foreign> <title key="w:Bhaṭṭi">bhaṭṭi</title> <foreign xml:lang="en">X. 71</foreign> āśīriti ca, sauhr̥dasyā°).</note>āśīrapi ca kēṣāṁcidalaṁkāratayā matā </l>
           <l><lb n="14"/>sauhr̥dayyāvirōdhōktau prayōgō ’syāśca tadyathā</l>
         </lg>
         <lg type="śloka" n="55" xml:id="bh3.55">
@@ -971,7 +971,7 @@
         </lg>
         <lg type="śloka" n="2" xml:id="bh4.2">
           <l><lb n="11"/>dēśakālakalālōkanyāyāgamavirōdhi ca </l>
-          <l><lb n="12"/><note type="footnote" place="foot" xml:id="fn228-2" n="2"><foreign xml:lang="en">The line</foreign> pratijñā° <foreign xml:lang="en">is quoted by Premachandratarkavâgîs’a in his</foreign><lb/><foreign xml:lang="en">commentary on the <title key="w:KāĀ">Kâvyâdars’a</title> 3-127.</foreign></note>pratijñāhētudr̥ṣṭāntahīnaṁ duṣṭaṁ ca nēṣyatē</l>
+          <l><lb n="12"/><note type="footnote" place="foot" xml:id="fn228-2" n="2"><foreign xml:lang="en">The line</foreign> pratijñā° <foreign xml:lang="en">is quoted by <persName key="p:Prēmacandra">Premachandratarkavâgîs’a</persName> in his</foreign><lb/><foreign xml:lang="en">commentary on the <title key="w:KāĀ">Kâvyâdars’a</title> 3-127.</foreign></note>pratijñāhētudr̥ṣṭāntahīnaṁ duṣṭaṁ ca nēṣyatē</l>
         </lg>
         <lg type="śloka" n="3" xml:id="bh4.3">
           <l><lb n="13"/>apārthamityapētārthaṁ sa cārthaḥ padavākyayōḥ </l>
