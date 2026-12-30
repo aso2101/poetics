@@ -1,0 +1,1368 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" version="5.0" n="">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt>
+	<title>Alaṅkāradappaṇa</title>
+	<respStmt>
+	  <persName>Andrew Ollett</persName>
+	  <resp>Editor and translator</resp>
+	</respStmt>
+      </titleStmt>
+      <publicationStmt>
+	<authority>Andrew Ollett</authority>
+      </publicationStmt>
+      <sourceDesc>
+	<listBibl>
+	  <bibl xml:id="Bh">
+	    <title>Alaṁkāradappaṇa</title>
+	    <editor>
+	      <name>
+		<surname>Bhayani</surname>
+		<forename>Harivallabh C.</forename>
+	      </name>
+	    </editor>
+	    <publisher>L. D. Institute of Indology</publisher>
+	    <pubPlace>Ahmedabad</pubPlace>
+	    <date when="1999">1999</date>
+	  </bibl>
+	  <bibl xml:id="N">
+	    <title level="a" xml:lang="hi-Latn">Prākr̥tabhāṣā kā ēka mātra alaṁkāra-śāstra: Alaṁkāra-dappaṇa</title>
+	    <author>
+	      <name>
+		<surname>Nāhaṭā</surname>
+		<forename>Agaracandra</forename>
+	      </name>
+	    </author>
+	    <author>
+	      <name>
+		<surname>Nāhaṭā</surname>
+		<forename>Bhaṁvaralāla</forename>
+	      </name>
+	    </author>
+	    <title level="m">Marudhara Kēsarī Muniśrī Miśrīmalajī Mahārāja Abhinandanagrantha</title>
+	    <biblScope unit="pp" from="430" to="458">430–458</biblScope>
+	    <date when="1968">1968</date>
+	    <publisher>Marudhara Kēsarī Abhinandanagrantah Prakāśana Samiti</publisher>
+	    <pubPlace>Jodhpur</pubPlace>
+	    <!-- note: nahta writes parasavarṇa where the ms writes ṁ !-->
+	  </bibl>
+	</listBibl>
+	<listWit>
+	  <witness xml:id="J">
+	    <listWit>
+	      <witness xml:id="Jac">J ante correctionem</witness>
+	      <witness xml:id="Jpc">J post correctionem</witness>
+	    </listWit>
+	  </witness>
+	  
+	</listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <p>This file is the ISO 15919 transliteration of dappana.xml (Devanagari), made by script (work/dappana/dev2iso.py): e and o are written short before a conjunct consonant in Prakrit text and long (ē, ō) elsewhere and throughout the Sanskrit (chāyā, invocation); anusvāra is ṁ, the avagraha is ’ (preceded by a space after a letter), danḍas are | and ||, numerals are Arabic; hiatus a+i, a+u is written aï, aü. The source uses the same sign for short and long e/o, so the quantity is inferred from the following consonants.</p><p>The manuscript is written in <hi>scriptio continua</hi>, so all spaces, and all hyphenations separating the elements of compounds, have been introduced by me.</p>
+      <p>The manuscript does not distinguish b and v; I have distinguished them in my transcription.</p>
+      <p>Similarly the manuscript does not use <hi>avagraha</hi>; I have used it in this edition, but I have encoded it with the <tag>supplied resp="#ed"</tag> tag to make it clear that it is my own addition.</p>
+      <!-- additional notes 
+	   the manuscript hardly distinguishes between u and o
+	   it also writes b as v
+	   !-->
+      <charDecl>
+	<glyph xml:id="final">
+	  <localProp name="name" value="FINAL FLEURON"/>
+	</glyph>
+	<glyph xml:id="filler">
+	  <localProp name="name" value="FILLER"/>
+	</glyph>
+      </charDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <listChange>
+	<change when="2020-08-18" who="AO">Made the edition TEI-conformant.</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="pra-Latn">
+    <body>
+      <div type="section" n="maṅgala">
+	<pb n="1b"/>
+	<lb n="1"/>
+	<head xml:id="h0"><app type="substantive"><lem wit="#J">|| ōṁ namaḥ sarasvatyai ||</lem><rdg source="#N #Bh"/></app></head>
+	<head xml:id="invocation" type="toc"><supplied resp="#ed">maṁgalāaraṇaṁ</supplied><label type="roman">maṅgalāaraṇaṁ</label></head>
+	<div type="block" xml:id="b1">
+	  <lg xml:id="ADa.1" n="1" met="gāthā">
+	    <l><app type="orthographic"><lem wit="#J" source="#Bh">suṁdara</lem><rdg source="#N">sundara</rdg></app>-paa-viṇṇāsaṁ <app><lem wit="#J" source="#N2 #Bh">vimalālaṁkāra</lem><rdg source="#N1">vimalalaṁkāra</rdg><rdg source="#N3">vimalālaṁkāra vvaṁ</rdg></app>-rēhia-sa<g type="filler" subtype="marginal"/><space type="binding-hole"/>rīraṁ |</l>
+	    <l>sui-dēviaṁ ca kavvaṁ ca <app type="substantive"><lem resp="#ed" type="conj">paṇamimō</lem><rdg wit="#J" source="#N1">paṇaviaṁ</rdg><rdg source="#N2 #Bh #N3">paṇavia</rdg><note xml:lang="eng">The reading of earlier editors, while grammatically admissible, is metrically impossible.</note></app> pavara-<app><lem wit="#J" source="#N #Bh">vaṇṇaḍḍhaṁ</lem><rdg source="#BhD">vaṇṇaḍhḍhaṇaṁ</rdg></app> || 1 ||<note type="chaya"><lg><l>sundara-pada-vinyāsāṁ (°vinyāsaṁ) vimalālaṁkāra-śōbhita-śarīrām (°śarīram) |</l><l>śruti-dēvikāṁ ca kāvyaṁ ca praṇamāmaḥ pravara-varṇāḍhyām (°varṇāḍhyam) ||</l></lg></note></l>
+	  </lg>
+	</div>
+      </div>
+
+      <div type="section" n="prastāvanā">
+	<head xml:id="preface" type="toc"><supplied resp="#ed">patthāvaṇā</supplied><label type="roman">patthāvaṇā</label></head>
+	<div type="block" xml:id="b2">
+	  <lg xml:id="ADa.2" n="2" met="gāthā">
+	    <l>savvāiṁ kavvāiṁ savvāiṁ jēṇa hōṁti <app><lem wit="#J" source="#N1 #N2 Bh">bhavvāiṁ</lem><rdg source="#BhD #N3">bhaviāiṁ</rdg></app> |</l>
+	    <l>tamalaṁ<lb n="2"/>kāraṁ bhaṇimō<supplied resp="#ed"> ’</supplied>laṁkāraṁ kukavi-kavvāṇaṁ || 2 <supplied resp="#ed">||</supplied><note type="chaya"><lg><l>śravyāni kāvyāni sarvāṇi yēna bhavanti bhavyāni |</l><l>tamalaṁkāraṁ bhaṇāmaḥ alaṁkāraṁ kukavi-kāvyānām ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b3">
+	  <lg n="3" met="gāthā" xml:id="ADa.3">
+	    <l><app type="orthographic"><lem resp="#ed" source="#N #Bh">accaṁta</lem><rdg wit="#J">accanta</rdg></app>-<app><rdgGrp type="orthographic"><lem wit="#J" source="#Bh">suṁdaraṁ</lem><rdg source="#N2 #N3">sundaraṁ</rdg></rdgGrp><rdg source="#N1">sundara</rdg></app> pi hu <app><rdgGrp type="orthographic"><lem source="#Bh">ṇiralaṁkāraṁ</lem><rdg wit="#J" source="#N2 #N3">ni<g type="filler" subtype="marginal"/><space type="binding-hole"/>ralaṁkāraṁ</rdg></rdgGrp><rdg source="#N1">niralaṁkāra</rdg></app> <app type="orthographic"><lem wit="#J" source="#N #Bh">jaṇammi</lem><rdg source="#BhD">jaṇaṁmi</rdg></app> <app type="orthographic"><lem source="#N #Bh">kīraṁtaṁ</lem><rdg wit="#J">kīrantaṁ</rdg></app> |</l>
+	    <l>kāmiṇi-muhaṁ va kavvaṁ hōi pasaṇṇaṁ pi vicchāaṁ || 3 <supplied resp="#ed">||</supplied><note type="chaya"><lg><l>atyanta-sundaramapi khalu niralaṁkāraṁ janē kriyamānam |</l><l>kāminī-mukhamiva kāvyaṁ bhavati prasannamapi vicchāyam ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b4">
+	  <lg n="4" met="gāthā" xml:id="ADa.4">
+	    <l>tā jāṇiūṇa ṇiuṇaṁ <app type="substantive"><lem resp="#ed" type="conj">lakkhejjaha</lem><rdg source="#N2 #N3 #Bh" type="conj">lakkhijjaï</rdg><rdg source="#N1" wit="#J">lakkhi<lb n="3"/>jjaha</rdg></app> <app type="orthographic"><lem source="#N #Bh">bahu</lem><rdg wit="#J">vahu</rdg></app>vihē <add place="below">a</add>laṁkārē |</l>
+	    <l><app type="orthographic"><lem resp="#ed">jēhi</lem><rdg wit="#J" source="#N #Bh">jēhiṁ</rdg></app> <app><lem wit="#J" source="#N1 #N2 #Bh">alaṁkariāiṁ</lem><rdg source="#BhD #N3">alaṁkāriāiṁ</rdg></app> <app type="orthographic"><lem source="#N #Bh">bahu</lem><rdg wit="#J">vahu</rdg></app>-maṇṇijjaṁti ka<space type="binding-hole"/>vvāiṁ || 4 <supplied resp="#ed">||</supplied><note type="chaya"><lg><l>tasmājjñātvā nipuṇaṁ lakṣayēta bahuvidhānalaṁkārān |</l><l>yairalaṁkr̥tāni bahu-manyantē kāvyāni ||</l></lg></note></l>
+	  </lg>
+	</div>
+      </div>
+
+      <div type="section" n="uddeśa">
+	<head type="toc" xml:id="contents"><supplied resp="#ed">uddēsō</supplied><label type="roman">uddēsō</label></head>
+	<div type="block" xml:id="b5-10">
+	  <lg n="5" met="gāthā" xml:id="ADa.5">
+	    <l>uvamā-<app><lem wit="#J" source="#N2 #N3 #Bh">rūvaa</lem><rdg source="#N1">rūvaü</rdg></app>-dīvaa-rōhāṇuppāsa-aïsaa-<app><lem source="#Bh #N3">visēsā</lem><rdg wit="#J" source="#N1 #N2">visēsaṁ</rdg></app> |</l>
+	    <l>akkhēva-jāi-<app><lem wit="#J" source="#N #Bh">vaïrēa</lem><rdg source="#BhD">vairēa</rdg></app>-rasia-pajjāa-<app><lem resp="#ed" type="conj">bhaṇiīō</lem><rdgGrp type="orthographic"><rdg source="#Bh #N3">bhaṇiāu</rdg><rdg wit="#J" source="#N1 #N2">bhaṇi<lb n="4"/>āō</rdg></rdgGrp><rdg source="#BhD">bhaṇiā</rdg></app> || 5<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>upamā-rūpaka-dīpaka-rōdhānuprāsātiśaya-viśēṣāḥ |</l><l>ākṣēpa-jāti-vyatirēka-rasika-paryāya-bhaṇityaḥ ||</l></lg></note></l>
+	  </lg>
+
+	  <lg n="6" met="gāthā" xml:id="ADa.6">
+	    <l><app><lem wit="#J">jāhāsaṁkha</lem><rdg source="#N2 #N3 #Bh">jahāsaṁkha</rdg><rdg source="#N2" type="conj">jahāsaṁkhaṁ</rdg></app>-samāhia-virōha-saṁsaa-vibhāvaṇā-<app><lem source="#N #Bh">bhāvā</lem><rdg wit="#J">bhāva</rdg></app> |</l>
+	    <l><app type="orthographic"><lem source="#Bh">atthaṁtara</lem><rdg wit="#J" source="#N">a<space type="binding-hole"/>tthantara</rdg></app>ṇāsō aṇṇa-pariarō taha <app><lem wit="#J" source="#N2">sahottī</lem><rdg source="#Bh #N3">sahotti</rdg></app> a || 6<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>yāthāsaṁkhya-samāhita-virōdha-saṁśaya-vibhāvanā-bhāvāḥ |</l><l>arthāntaranyāsō ’nyaparikarastathā sahōktiśca ||</l></lg></note></l>
+	  </lg>
+
+	  <lg n="7" met="gāthā" xml:id="ADa.7">
+	    <l>ujjā-<app type="substantive"><lem resp="#ed" type="conj">avaṇhavā iu</lem><rdg wit="#J">avaṇhavaïu</rdg><rdg source="#N #Bh">avaṇhavaïō</rdg><rdg source="#BhD">avanhava iō</rdg></app> <app><lem source="#N #Bh">pemmāi</lem><rdg wit="#J">pemmāiṁ</rdg></app>saō <app><lem wit="#J" source="#N">udatta</lem><rdg source="#Bh">udātta</rdg></app>-pariattā |</l>
+	    <l>davvuttara<pb n="2a"/><lb n="1"/>-kiriuttara-guṇuttarā <app type="orthographic"><lem source="#N #Bh">bahu</lem><rdg wit="#J">vahu</rdg></app>-silēsā a || 7<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>ūrjōpahnavā itaḥ prēmātiśaya udātta-parivr̥ttā |</l><l>dravyōttara-kriyōttara-guṇōttarā bahu-ślēṣāśca ||</l></lg></note></l>
+	  </lg>
+
+	  <lg n="8" met="gāthā" xml:id="ADa.8">
+	    <l>vavaēsa-<app><lem wit="#J" source="#Bh">thuī</lem><rdg source="#N" type="conj">thui</rdg></app>-samajōi<space type="binding-hole"/>ā <app type="substantive"><lem resp="#ed" type="conj">iu</lem><rdg wit="#J" source="#N #Bh">ia</rdg></app> apatthua-<app><lem source="#Bh #N3" type="conj">ppasaṁsā</lem><rdg wit="#J" source="#N2">pasaṁsā</rdg></app> a |</l>
+	    <l>aṇu<app><lem wit="#J" source="#N2">māṇaṁ āarisō</lem><rdg source="#Bh #N3">māṇamāarisō</rdg></app> <app><lem source="#Bh #N3" type="conj">uppekkhā</lem><rdg wit="#J" source="#N2">upekkhā</rdg></app> taha a <app><lem wit="#J" source="#Bh #N3">saṁsiṭṭhī</lem><rdg source="#N2">saṁsiddhī</rdg></app> || 8<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>vyapadēśastuti-samayōgitā ita aprastutapraśaṁsā |</l><l>anumānamādarśa utprēkṣā tathā ca saṁsr̥ṣṭiḥ ||</l></lg></note></l>
+	  </lg>
+
+	  <lg n="9" met="gāthā" xml:id="ADa.9">
+	    <l>āsīsā uvamā-<app><lem wit="#J" source="#N">rūvaaṁ</lem><rdg source="#Bh">rūvaā</rdg><rdg source="#BhD">rū</rdg></app> ca <app type="substantive"><lem source="#Bh" type="conj">jā<lb n="2"/>ṇaha</lem><rdg wit="#J" source="#N">jā<lb n="2"/>ṇaï</rdg></app> <app><lem source="#Bh">ṇiarisaṇaṁ</lem><rdg wit="#J" source="#N">ṇiarisiṇaṁ</rdg></app> taha a |</l>
+	    <l><app><lem resp="#ed" type="conj">uppekkhāvaaobbhēa</lem><rdg source="#Bh #N3">uppekkhāvaavō bhēa</rdg><rdg wit="#J">uvekkhāvaabhēa</rdg><rdg source="#N2">uvekkhā ca a (ō) bhēa</rdg></app>-valia-<app><lem wit="#J" source="#Bh #N">jamaēhi</lem><rdg source="#BhD">jamaēi</rdg></app> saṁ<g type="filler" subtype="marginal"/><space type="binding-hole"/>juttā || 9<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>āśīrumārūpakaṁ ca jānīhi nidarśanāṁ tathā ca |</l><l>utprēkṣāvayavōdbhēda-valita-yamakaiḥ saṁyuktāḥ ||</l></lg></note></l>
+	  </lg>
+
+	  <lg n="10" met="gāthā" xml:id="ADa.10">
+	    <!-- note the e sign: small hook above !-->
+	    <l><app><lem wit="#J" source="#Bh #N3">ettia</lem><rdg source="#N2">ētia</rdg><rdg source="#BhD">ettiya</rdg></app><app><lem wit="#J" type="pc" source="#N #Bh">mittā</lem><rdg wit="#J" type="ac">mattā</rdg></app> ēē <app><rdgGrp type="orthographic"><lem resp="#ed">kavvē supaḍiṭṭhiā</lem><rdg wit="#J">kavvēsupaḍiṭṭhiā</rdg></rdgGrp><rdg source="#N #Bh">kavvēsu paḍiṭṭhiā</rdg></app> alaṁkārā |</l>
+	    <l>ahiā <app><lem source="#N #Bh">uvakkamēṇaṁ</lem><rdg wit="#J">ucakkamēṇaṁ</rdg></app> <app type="orthographic"><lem source="#N #Bh">vīsāō</lem><rdg wit="#J">vīsāu</rdg></app> doṇṇi <app type="substantive"><rdgGrp type="orthographic"><lem source="#N2">saṁkhāō</lem><rdg wit="#J" source="#Bh #N3">saṁkhāu</rdg></rdgGrp><rdg resp="#ed" type="conj">biuṇāō</rdg></app> || 10<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>ētāvanmātrā ētē kāvyēṣu pratiṣṭhitā alaṁkārāḥ |</l><l>adhikā upakramēṇa viṁśatērdvāvapi saṁkhyātaḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+      </div>
+
+      <div type="section" n="upamā">
+	<head type="toc" xml:id="comparison"><supplied resp="#ed">uvamā</supplied><label type="roman">uvamā</label></head>
+	<div type="block" xml:id="b11">
+	  <lg n="11" met="gāthā" xml:id="ADa.11">
+	    <l><lb n="3"/>uvamāṇēṇaṁ jā <app type="orthographic"><lem source="#N #Bh">dēsa</lem><rdg wit="#J">dēśa</rdg></app>-kāla-kiriā-<app type="substantive"><lem type="conj" resp="#ed">virōha</lem><rdg wit="#J" source="#N #Bh">varōha</rdg></app>-<app><lem wit="#J">paḍiēṇa</lem><rdg source="#N #Bh">paḍiēṇaṁ</rdg></app> |</l>
+	    <l>uvamēassa<space type="binding-hole"/> <app type="substantive"><lem wit="#J" source="#N2">sarisaaṁ</lem><rdg source="#Bh #N3">sarisaṁ</rdg></app> lahaï guṇēṇaṁ khu sā uvamā || 11<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>upamānēna yā dēśa-kāla-kriyā-virōdha-patitēna |</l><l>upamēyasya sadr̥śatāṁ labhatē guṇēṇa khalu sā upamā ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b12-13">
+	  <lg n="12" met="gāthā" xml:id="ADa.12">
+	    <l>paḍivatthū guṇa-kaliā asamā <app><lem source="#N #Bh">mālā</lem><rdg wit="#J">sālā</rdg></app> a <app><rdgGrp type="orthographic"><lem resp="ed">biuṇa</lem><rdg wit="#J" source="#N">viuṇa</rdg></rdgGrp><rdg source="#Bh">viguṇa</rdg></app>-rūvā a |</l>
+	    <l>saṁpuṇṇā<g type="filler" subtype="marginal"/><lb n="4"/> gūḍhā saṁkhalā <app type="substantive"><lem wit="#J" source="#Bh">a lēsā</lem><rdg source="#N">silēsā</rdg></app> a dara-<app type="substantive"><lem source="#N #Bh">vialā</lem><rdg wit="#J">viulā</rdg></app> || 12<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>prativastū guṇakalitā samā mālā ca dviguṇarūpā ca  |</l><l>saṁpūrṇā gūḍhā sr̥ṅkhalā ca lēśā cēṣadvikalā ||</l></lg></note></l>
+	  </lg>
+
+	  <lg n="13" met="gāthā" xml:id="ADa.13">
+	    <l><app><lem resp="#ed" type="conj">ekkekkamā</lem><rdg source="#N #Bh">ekkakkamā</rdg><rdg wit="#J">ekkakamā</rdg></app> <app type="orthographic"><lem source="#N #Bh">pasaṁsā</lem><rdg wit="#J">pasansā</rdg></app> ta<g type="filler" subtype="marginal"/><space type="binding-hole"/>llicchā ṇiṁdiā aïsaā a |</l>
+	    <l>sui-miliā taha a viappiā a sattaraha <app type="orthographic"><lem source="#N #Bh">uvamāō</lem><rdg wit="#J">uvamāu</rdg></app> || 13<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>anyōnyā praśaṁsā tatparā ninditātiśayā ca |</l><l>śrutimilitā tathā ca vikalpitā ca saptadaśōpamāḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+        
+	<div type="block" xml:id="b14">
+	  <lg n="14" met="gāthā" xml:id="ADa.14">
+	    <l><app type="substantive"><lem resp="#ed" type="conj">paḍivatthū sā</lem><rdg wit="#J" source="#N #Bh">paḍivatthū ēsā</rdg><rdg source="#BhD">paḍivatthuē sā</rdg></app> <app><lem source="#Bh">u<pb n="2b"/>vamā</lem><rdg wit="#J" source="#N">u<pb n="2b"/><lb n="1"/>amā</rdg></app> <app><lem wit="#J" type="pc" source="#N #Bh">jā</lem><rdg wit="#J" type="ac">jō</rdg></app> hōi samāṇa-<app><lem source="#N #Bh">vatthu</lem><rdg wit="#J">vatthū</rdg></app>-<app type="orthographic"><lem resp="#ed">rūvā</lem><rdg wit="#J" source="#N #Bh">rūā</rdg></app> a |</l><!-- अ at the end is a problem !-->
+	    <l>iva-miva-<app><lem source="#N #Bh">pivāi</lem><rdg wit="#J">picāi</rdg><rdg source="#BhD">pivaï</rdg></app>-rahiā <app type="substantive"><lem resp="#ed" type="conj">vi sarisa</lem><rdg wit="#J" source="#N #Bh">vi<space type="binding-hole"/>sarisa</rdg></app>-guṇa-<app type="substantive"><rdgGrp type="orthographic"><lem resp="#ed">paccaāhiṁtō</lem><rdg wit="#J" type="pc" source="#N2">paccaāhintō</rdg></rdgGrp><rdg wit="#J" type="ac">paccuāhintō</rdg><rdg source="#Bh">paaēāhiṁtō</rdg><rdg source="#BhD #N3">paaaēāhintō</rdg></app> || 14<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>prativastū sōpamā yā bhavati samāna-vastu-rūpā ca |</l><l>iva-miva-pivādi-rahitāpi sadr̥śa-guṇa-pratyayēbhyaḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b14-1-15">
+	  <p xml:id="ADa.14-1" n="14.1">
+	    <s><hi rend="bold">paḍivatthūvamā</hi> jahā <add place="below">||</add><note type="chaya"><p><s>prativastūpamā yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="15" met="gāthā" xml:id="ADa.15">
+	    <l>saṁpatta-tivagga-suhā thōvā puhavīa <app type="orthographic"><lem source="#Bh">hōṁti</lem><rdg wit="#J">honti</rdg></app> <app><lem wit="#J" source="#N">ṇaraṇāhā</lem><rdg source="#Bh">ṇāraṇahā</rdg></app><supplied resp="#ed"> |</supplied></l>
+	    <l><lb n="2"/><app><lem resp="#ed" type="conj">mahura-pphalā sakusumā</lem><rdg wit="#J">mahuraphalā sakusumā</rdg><rdg source="#N" type="conj">mahuraphalā ya sakusumā</rdg><rdg source="#Bh">mahuraphala (?) [°kusumā]</rdg></app> siṇiddha-pattā <app><lem wit="#J" source="#N #Bh">tarū</lem><rdg source="#BhD">taru</rdg></app> viralā || 15 ||<note type="chaya"><lg><l>saṁprāpta-trivarga-sukhāḥ stōkāḥ pr̥thivyāṁ bhavanti nara-nāthāḥ |</l><l>madhura-phalā sa-kusumā snigdha-patrā (°pātrā) taravō viralā ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b16">
+	  <lg n="16" met="gāthā" xml:id="ADa.16">
+	    <l>guṇa-ka<space type="binding-hole"/>liā sā bhaṇṇaï <app type="orthographic"><lem resp="#ed">guṇēhi</lem><rdg source="#Bh">guṇēhim̐</rdg><rdg wit="#J" source="#N">guṇēhiṁ</rdg><rdg source="#BhD">guṇēhī</rdg></app> dōhiṁ pi sarisaā jattha |</l>
+	    <l>uvamēō kira jīē uvamāṇaṁ hōi sā <app type="substantive"><lem wit="#J" source="#N">asamā</lem><rdg source="#Bh">samā</rdg></app> || 16<g type="filler" subtype="marginal"/><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>guṇa-kalitā sā bhaṇyatē guṇābhyāṁ dvābhyāmapi sadr̥śatā yatra |</l><l>upamēyaḥ kila yasyāṁ upamāṇaṁ bhavati sāsamā ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b16-1-17">
+	  <p n="16.1" xml:id="ADa.16-1">
+	    <s><lb n="3"/><hi rend="bold">guṇa-kaliā</hi> jahā ||<note type="chaya"><p><s>guṇa-kalitā yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="17" met="gāthā" xml:id="ADa.17">
+	    <l><app><lem wit="#J" source="#N #Bh">caṁpaa</lem><rdg source="#BhD">jaṁpaaa</rdg></app>-<app><lem wit="#J" source="#N">laï</lem><rdg source="#Bh">laa</rdg><rdg source="#BhD">laaa</rdg></app> vva ṇava-kusuma-<app type="orthographic"><lem wit="#J" source="#Bh">suṁdarā</lem><rdg source="#N">sundarā</rdg></app> sahaï viṁ<space type="binding-hole"/>jha-<app><lem source="#Bh" type="conj">kaḍaē</lem><rdg wit="#J" source="#N">kaḍaï</rdg></app> <app><lem wit="#J" source="#N">vva</lem><rdg source="#Bh">va</rdg></app> |</l>
+	    <l>vaccha-ttha<add place="below">la</add>mmi <app><lem wit="#J" source="#N #Bh">lacchī</lem><rdg source="#BhD">lacchi</rdg></app> tamāla-<app type="orthographic"><lem wit="#J" source="#N #Bh">ṇīlē</lem><rdg source="#BhD">nīlē</rdg></app> mahu-mahassa || 17<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>campaka-latēva nava-kusuma-sundarī śōbhatē vindhya-kaṭaka iva |</l><l>vakṣaḥ-sthalē lakṣmī tamāla-nīlē madhumathasya ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b17-1-18">
+	  <p n="17.1" xml:id="ADa.17-1">
+	    <s><hi rend="bold">asamā</hi> jahā ||<note type="chaya"><p><s>asamā yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="18" met="gāthā" xml:id="ADa.18">
+	    <l>joṇhā-ṇimmala-lāaṇṇa-<g type="filler" subtype="marginal"/><lb n="4"/><app type="substantive"><lem source="#Bh #N3" type="conj">pasara-ciṁcaïa</lem><rdg wit="#J" cert="low">pasariviṁjhuia</rdg><rdg source="#N2">pasariciṁcaïa</rdg></app>-<app type="orthographic"><lem wit="#J" source="#Bh">saala</lem><rdg source="#N">sayala</rdg></app>-<app type="orthographic"><lem wit="#J" source="#Bh" type="pc">bhuaṇāi</lem><rdg wit="#J" type="ac" source="#N">bhuaṇāiṁ</rdg></app> |</l><!-- anusvāra on final -i is crossed out !-->
+	    <l>tuha tujjha vva kisōari samā<g type="filler" subtype="marginal"/><space type="binding-hole"/>ṇa-<app type="orthographic"><lem resp="#ed">rūvā</lem><rdg wit="#J" source="#N #Bh">rūā</rdg></app> jaē ṇatthi || 18<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>jyōtsnā-nirmala-lāvaṇya-prasara-maṇḍita-sakala-bhuvanāyāḥ |</l><l>tava tavēva kr̥ṣōdari samāna-rūpā jagati nāsti ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b19">
+	  <lg n="19" met="gāthā" xml:id="ADa.19">
+	    <l>sā mālā uvamāṇāṇa jattha vivihāṇa hōi <app type="orthographic"><lem source="#N #Bh">riṁchōlī</lem><rdg wit="#J">riṁcchōlī</rdg></app> |</l>
+	    <l><app type="orthographic"><lem source="#Bh">biuṇa</lem><rdg wit="#J" source="#N">viuṇa</rdg></app>-<app type="substantive"><lem resp="#ed" type="conj">sarisōvamāṇā</lem><rdg wit="#J">sarisōvamāṇa</rdg><rdg source="#N2">sarisōvamāē</rdg><rdg source="#Bh #N3">sarisōvamā jā</rdg></app> viṇi<g type="filler" subtype="marginal"/><pb n="3a"/><lb n="1"/>mmiā <app type="orthographic"><lem source="#Bh">biuṇa</lem><rdg wit="#J" source="#N">viuṇa</rdg></app>-<app type="orthographic"><lem resp="#ed">rūva</lem><rdg wit="#J" source="#N #Bh">rūa</rdg></app> <app><lem wit="#J" source="#N #Bh">tti</lem><rdg source="#Bh">ti</rdg></app> || 19<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>sā mālōpamānānāṁ yatra vividhānāṁ bhavati paṅktiḥ |</l><l>dviguṇa-sadr̥śōpamāna vinirmitā dviguṇa-rupēti ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b19-1-20">
+	  <p n="19.1" xml:id="ADa.19-1">
+	    <s><hi rend="bold">mālōvamā</hi> jahā ||<note type="chaya"><p><s>mālōpamā yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="20" met="gāthā" xml:id="ADa.20">
+	    <l>hari-vacchaṁ va su-kamalaṁ ga<space type="binding-hole"/>aṇaṁ va <app type="orthographic"><lem source="#Bh">bhamaṁta</lem><rdg wit="#J" source="#N">bhamanta</rdg></app>-sūra-sacchāaṁ |</l>
+	    <l><app><lem wit="#J" source="#N #Bh">sāara</lem><rdg source="#BhD">sāāra</rdg></app>-jalaṁ va kari-maara-sōhiaṁ tuha ghara-ddāraṁ || 20 ||<note type="chaya"><lg><l>hari-vakṣa iva su-kamalaṁ gaganamiva bhramatsūrya-sacchāyaṁ (°śūra°) |</l><l>sāgara-jalamiva kari-makara-śōbhitaṁ tvadgr̥ha-dvārama ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b20-1-21">
+	  <p n="20.1" xml:id="ADa.20-1">
+	    <s><hi rend="bold"><app type="orthographic"><lem resp="#ed">biuṇa</lem><rdg wit="#J" source="#N #Bh">viuṇa</rdg></app>-rūvōvamā</hi> jahā ||<note type="chaya"><p><s>dviguṇa-rūpōpamā yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="21" met="gāthā" xml:id="ADa.21">
+	    <l><lb n="2"/><app><lem wit="#J" source="#N">ṇivvāvārī</lem><rdg source="#Bh">nivvāvāri</rdg></app>kaa-bhuaṇa-maṁḍalō sūra-ṇāsia-<app type="substantive"><lem resp="#ed" type="conj">paāvō</lem><rdgGrp type="orthographic"><rdg source="#N2">paāō</rdg><rdg wit="#J">paāu</rdg></rdgGrp><rdg source="#Bh #N3">pahāō</rdg></app> </l>
+	    <l>ṇāha <app><lem type="conj" resp="#ed">paōsō vva</lem><rdg source="#N #Bh">paōsa vva</rdg><rdg wit="#J">paüsa vva</rdg></app> tumaṁ <space type="binding-hole"/>pāusa-sarisattaṇaṁ <app type="orthographic"><lem wit="#J" source="#Bh #N3">vahasi</lem><rdg source="#N2">bahasi</rdg></app> || 21<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>nirvyāpārīkr̥ta-bhuvana-maṇḍalaḥ sūrya-nāśita-pratāpaḥ (niṣpāpārīkr̥ta°, °śūra°) |</l><l>nātha pradōṣa iva tvaṁ prāvr̥ṭsadr̥śatvaṁ vahasi ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b22">
+	  <lg n="22" met="gāthā" xml:id="ADa.22">
+	    <l>ṇa hu ūṇā ṇa hu ahiā jā jāaï sā hu hōi saṁpuṇṇā |</l>
+	    <l>jā uṇa samāsa-līṇā<g type="filler" subtype="marginal"/><lb n="3"/> sā gūḍhā bhaṇṇaē uvamā || 22<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>na khalūnā na khalvadhikā yā jāyatē sā khalu bhavati saṁpūrṇā |</l><l>yā punaḥ samāsa-līnā sā gūḍhā bhaṇyata upamā ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b22-1-23">
+	  <p n="22.1" xml:id="ADa.22-1">
+	    <s><hi rend="bold">saṁpuṇṇā</hi> jahā ||<note type="chaya"><p><s>saṁpūrṇā yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="23" met="gāthā" xml:id="ADa.23">
+	    <l><app type="orthographic"><lem source="#N #Bh">sōhasi</lem><rdg wit="#J">sōhasi<del rend="strikeover">a</del></rdg></app> vaaṇēṇa tumaṁ kē<space type="binding-hole"/>aï-kaṇṇulliā-saṇāhēṇa  |</l>
+	    <l>kamalēṇa <app><lem wit="#J" source="#Bh">va</lem><rdg source="#N">vi</rdg></app> pāsa-<app type="substantive"><lem resp="#ed" type="conj">ṭṭhia</lem><rdg wit="#J" source="#N #Bh">ṭṭhiēṇa</rdg></app>-<app><lem wit="#J" source="#Bh">muddhaḍa</lem><rdg source="#N">muddhaa(ḍa)</rdg></app>-haṁsēṇa <app><lem wit="#J" source="#Bh">pasaacchi</lem><rdg source="#N">pasaatthi</rdg></app> || 23 ||<note type="chaya"><lg><l>śōbhasē vadanēna tvaṁ kētakī-karṇikā-sanāthēna |</l><l>kamalēnēva pārśva-sthita-mugdha-haṁsī prasr̥tākṣi ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b23-1-24">
+	  <p n="23.1" xml:id="ADa.23-1">
+	    <s><hi rend="bold">gūḍhōvamā</hi> jahā ||<note type="chaya"><p><s>gūḍhōpamā yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="24" met="gāthā" xml:id="ADa.24">
+	    <l>kaha <app type="substantive"><lem source="#Bh #N3" type="conj">pāvihisi</lem><rdg wit="#J" source="#N2">pāḍi<lb n="4"/>hi<add place="below">si</add></rdg></app> kisōari daïaṁ <app type="substantive"><lem resp="#ed" type="conj">thaṇa-aḍa</lem><rdg wit="#J" source="#N #Bh">thaṇaala</rdg><note>In terms of the meaning we might expect <foreign xml:lang="pra-Latn">thaṇahara</foreign>.</note></app>-sakhēa-<app><rdgGrp type="orthographic"><lem source="#N #Bh">ṇīsasiri</lem><rdg source="#BhD">nīsasiri</rdg></rdgGrp><rdg wit="#J">ṇīsasiriṁ</rdg></app> |</l>
+	    <l>raṁbhā-<app><lem wit="#J" source="#N2">gabbhōru</lem><rdg source="#Bh #N3">gabbhōara</rdg></app> <app type="orthographic"><lem source="#N">ṇiaṁba</lem><rdg wit="#J" source="#Bh">ṇi<g type="filler" subtype="marginal"/><space type="binding-hole"/>amba</rdg></app>-bhāra-masiṇēṇa gamaṇēṇa || 24<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>kathaṁ prāpsyasi kr̥śōdari dayitaṁ stana-taṭa-sakhēda-niḥśvasana-śīlē |</l><l>rambhā-garbhōru-nitamba-bhāra-masr̥ṇēna gamanēna ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b25">
+	  <lg n="25" met="gāthā" xml:id="ADa.25">
+	    <l>uvamā-<app type="substantive"><lem resp="#ed" type="conj">vivajjaēhiṁ</lem><rdgGrp type="orthographic"><rdg wit="#J" source="#N">vaēhiṁ</rdg><rdg source="#Bh">vaēhim̐</rdg><rdg source="#BhD">vaēhī</rdg></rdgGrp></app> <app type="substantive"><lem resp="#ed" type="conj">puṇa-viḍaviḍiēhi</lem><rdgGrp type="orthographic"><rdg wit="#J">uttiviḍiraïēhiṁ</rdg><rdg source="#Bh">uttiviḍiraïēhi</rdg></rdgGrp><rdg source="#N">uttiṁ viḍi(ṭṭi)raïēhiṁ</rdg><note xml:lang="eng">My emendation is based on the suspicion that <foreign xml:lang="pra-Latn">raïēhiṁ</foreign> is an intrusive gloss.</note></app> saṁkhalā hōi |</l>
+	    <l>uvamijjaï <app type="orthographic"><lem source="#N #Bh">uvamēō</lem><rdg wit="#J">uvamēu</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">jī<pb n="3b"/>ē lēsēṇa</lem><rdg wit="#J" source="#N #Bh">jē<pb n="3b"/><lb n="1"/>siṁ lēsāṇa</rdg></app> sā lēsā || 25<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>upamā-viparyayaiḥ punā racitaiḥ śr̥ṅkhalā bhavati |</l><l>upamīyata upamēyō yasyāṁ lēśēna sā lēśā ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b25-1-26">
+	  <p n="25.1" xml:id="ADa.25-1">
+	    <s><hi rend="bold">saṁkhalōvamā</hi> jahā ||<note type="chaya"><p><s>śr̥ṅkhalōpamā yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="26" met="gāthā" xml:id="ADa.26">
+	    <l>saggassa va kaṇaa-<app><lem wit="#J" source="#N #Bh">gi<space type="binding-hole"/>rī</lem><rdg source="#BhD">giri</rdg></app> kaṁcaṇa-<app><lem resp="#ed">giriṇō vva</lem><rdg source="#Bh">giriṇō [va]</rdg><rdg wit="#J" source="#N">giriṇu vva</rdg><note xml:lang="eng">Bhayani reports the reading <foreign xml:lang="pra-Latn">giriṇā mahialā</foreign> in his apparatus, from where I do not know.</note></app> <app type="substantive"><rdgGrp type="orthographic"><lem resp="#ed">mahi-alāhōō</lem><rdg wit="#J">mahialāhōu</rdg></rdgGrp><rdg source="#N2 #Bh">mahialaṁ hōu</rdg><rdg source="#N3">mahialahōu</rdg></app> |</l>
+	    <l>mahi-vīḍhassa vi bhara-dharaṇa-paccalō taha tumaṁ cēa || 26<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>svargasyēva kanaka-giriḥ kañcana-girēriva mahītalābhōgaḥ |</l><l>mahī-pīṭhasyāpi bhara-dharaṇa-samarthastathā tvamēva ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b26-1-27">
+	  <p n="26.1" xml:id="ADa.26-1">
+	    <s><hi rend="bold">lēsōvamā<lb n="2"/></hi> jahā ||<note type="chaya"><p><s>lēśōpamā yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="27" met="gāthā" xml:id="ADa.27">
+	    <l>sō <app type="substantive"><lem source="#Bh" type="conj">saṁjhā-rā</lem><rdg wit="#J">saṁjhārō</rdg><rdg source="#N">saṁsārō</rdg></app>a-samō <app><lem wit="#J" source="#N #Bh">cala</lem><rdg source="#BhD">jala</rdg></app>-pemmō jō jaṇō <app type="substantive"><lem resp="#ed" type="conj">suhaa sāaṁ |</lem><rdg wit="#J">suhaa | sō kiṁ</rdg><rdg source="#N">suhaō sō kiṁ</rdg><rdg source="#Bh">suhaō | sō kiṁ</rdg></app></l>
+	    <l>bhā<space type="binding-hole"/>saï <app type="substantive"><lem wit="#J" source="#Bh">saṁjhā-rāē</lem><rdg source="#N">saṁsārāē</rdg><rdg source="#BhD">saṁjhā-rā</rdg></app><app type="substantive"><lem resp="#ed" type="conj">ṇa savva-jōikkha</lem><rdg wit="#J" source="#Bh">ṇavajōṇa</rdg><rdg source="#N" type="conj">ṇava jō (vvaṇavaï) ṇa</rdg></app>-<app type="orthographic"><lem source="#N">riṁchōlī</lem><rdg wit="#J">riṁcchōlī</rdg><rdg source="#Bh">riṁchōli</rdg></app> || 27<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>sa sandhyā-rāga-samaścala-prēmā yō janaḥ subhaga sāyam |</l><l>bhāsatē saṁdhyā-rāgēna sarva-jyōtiṣka-paṅktiḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b28">
+	  <lg n="28" met="gāthā" xml:id="ADa.28">
+	    <l><app type="substantive"><lem type="conj" resp="#ed">susarisaā jaṁ thēvaṁ</lem><rdg wit="#J" source="#N #Bh">susarisamāpakhēvaṁ</rdg></app> vialaï sa <app><lem resp="#ed" type="conj">ccēa</lem><rdg wit="#J" source="#N #Bh">ccēva</rdg></app> hōi dara-vialā |</l>
+	    <l><app><lem resp="#ed" type="conj">ekkekkamōvamāṇēhi</lem><rdg wit="#J" source="#N">ekka<g type="filler" subtype="marginal"/><lb n="3"/>kkamōvamāṇēhiṁ</rdg><rdgGrp type="orthographic"><rdg source="#Bh">ekkakkamōvamāṇēhim̐</rdg><rdg source="#BhD">ekkakkamōvamāṇēhī</rdg></rdgGrp></app> hōi <app><lem resp="#ed" type="conj">ekkekkamā</lem><rdg wit="#J" source="#N #Bh">ekkakkamā</rdg></app> ṇāma || 28<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>susadr̥śatā yatstōkaṁ vigalati saiva bhavatīṣadvikalā |</l><l>anyōnyōpamānairbhavatyanyōnyā nāma ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b28-1-29">
+          <p n="28.1" xml:id="ADa.28-1">
+	    <s><hi rend="bold">dara-vialā</hi> jahā ||<note type="chaya"><p><s>īṣadvikalā yathā ||</s></p></note></s>
+	  </p>
+          <lg n="29" met="gāthā" xml:id="ADa.29">
+	    <l>pī<space type="binding-hole"/>ṇa-tthaṇī sa<app><lem resp="#ed">rūvā</lem><rdg wit="#J" source="#N #Bh">rūā</rdg></app> paha-pēsia-lōaṇā <app><lem source="#N2 #Bh #N3" type="conj">saükkaṁṭhā</lem><rdg wit="#J">saṭakaṁṭhā</rdg><rdg source="#N2">sahakaṁṭhā</rdg></app> |</l>
+	    <l><app><lem resp="#ed">lihia</lem><rdg wit="#J" source="#N #Bh">lihiya</rdg></app> vva dāra-laggā ṇa calaï tuha daṁsaṇāsāē || 29 ||<note type="chaya"><lg><l>pīna-stanī sa-rūpā patha-prēṣita-lōcanā sōtkaṇṭhā |</l><l>likhitēva dvāra-lagnā na calati tava darśanāśayā ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b29-1-30">
+          <p n="29.1" xml:id="ADa.29-1">
+	    <s><lb n="4"/><hi rend="bold"><app><lem resp="#ed" type="conj">ekkekkamā</lem><rdg wit="#J" source="#N #Bh">ekkakkamā</rdg><rdg source="#BhD">ēkakkamā</rdg></app></hi> jahā ||<note type="chaya"><p><s>anyōnyā yathā ||</s></p></note></s>
+	  </p>
+          <lg n="30" met="gāthā" xml:id="ADa.30">
+	    <l><app type="substantive"><lem wit="#J">paaī<add place="below">ē</add></lem><rdg source="#N #Bh">paaï</rdg></app> <app><rdgGrp type="orthographic"><lem source="#N">vimalāō</lem><rdg wit="#J" type="pc" source="#Bh">vimalāu</rdg></rdgGrp><rdg wit="#J" type="ac">vimalaü</rdg></app> doṇṇi vi <app type="orthographic"><lem source="#N #Bh">vibuha</lem><rdg wit="#J">vivuha</rdg></app><app type="substantive"><lem resp="#ed" type="conj">aṇa</lem><rdg wit="#J" source="#Bh">jaṇē</rdg><rdg source="#N" type="conj">jaṇēhiṁ</rdg></app>-<app><lem resp="#ed" type="conj">ṇivvui</lem><rdg wit="#J" source="#Bh #N">ṇivvuī</rdg></app><app><lem resp="#ed" type="conj">karāō</lem><rdg wit="#J" source="#Bh #N">ka<space type="binding-hole"/>rāō a</rdg></app> |</l>
+	    <l><app><lem wit="#J" type="pc" source="#Bh">ekkekkama</lem><rdg source="#N">ekkakkamā</rdg><rdg wit="#J" type="ac">ekkekkamā</rdg></app>-<app type="orthographic"><lem source="#N #Bh">sarisāō</lem><rdg wit="#J">sarisāu</rdg></app> tuha kittī tiasa-<app><lem wit="#J" type="pc" source="#N #Bh">sariā</lem><rdg wit="#J" type="ac">siriā</rdg></app> a || 30<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>prakr̥tyā vimalē dvē api vibudha-jana-nirvr̥tikarē |</l><l>anyōnya-sadr̥śē tvatkīrtistridaśa-saricca ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b31">
+          <lg n="31" met="gāthā" xml:id="ADa.31">
+	    <l>ṇiṁdāē salahijjaï uvamēō jattha sā <pb n="4a"/><lb n="1"/>pasaṁsa tti |</l>
+	    <l>aṇuharaï aïsaēṇaṁ jā sa <app><lem wit="#J" type="pc" source="#N #Bh">ccia</lem><rdg wit="#J" type="ac">cciā</rdg></app> hōi <app><lem wit="#J" type="pc" source="#N #Bh">tallicchā</lem><rdg wit="#J" type="ac">tillicchā</rdg></app> || 31 <g type="filler" subtype="marginal"/><space type="binding-hole"/><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>nindayā ślāghyatē upamēyō yatra sā praśaṁsēti |</l><l>anuharatyatiśayēna yā saiva bhavati tatparā ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b31-1-32">
+          <p n="31.1" xml:id="ADa.31-1">
+	    <s><hi rend="bold">ṇiṁdāpasaṁsā</hi> jahā ||<note type="chaya"><p><s>nindāpraśaṁsā yathā ||</s></p></note></s>
+	  </p>
+          <lg n="32" met="gāthā" xml:id="ADa.32">
+	    <l>tuha saṁḍhassa va <app type="substantive"><lem wit="#J" source="#N">ṇaravara</lem><rdg source="#Bh">naravaï</rdg><rdg source="#BhD">naravaaï</rdg></app> bhujjaï <app type="orthographic"><lem resp="#ed">bhiccēhi</lem><rdg source="#Bh">bhiccēhim̐</rdg><rdg wit="#J" source="#N">bhiccēhiṁ</rdg><rdg source="#BhD">bhiccēhī</rdg></app> pāaḍā lacchī |</l>
+	    <l><app type="substantive"><lem source="#Bh" type="conj">hiaaṁ pi</lem><rdg wit="#J" source="#N">hiaāiṁ</rdg><rdg source="#BhD">hiaāī</rdg></app> <app type="substantive"><lem wit="#J" type="pc" source="#N #Bh">kāarassa va</lem><rdg wit="#J" type="ac">kāarassa vi</rdg></app> vaa<lb n="2"/>ṇijja-bha<add place="below">ē</add>ṇa ōsaraï || 32<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>tava ṣaṇḍhasyēva naravara bhujyatē bhr̥tyaiḥ prakaṭā lakṣmī |</l><l>hr̥dayamapi kātarasyēva vacanīya-bhayēnāpasarati ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b32-1-33">
+          <p n="32.1" xml:id="ADa.32-1">
+	    <s><hi rend="bold">tallicchōvamā</hi> jahā ||<note type="chaya"><p><s>tatparōpamā yathā ||</s></p></note></s>
+	  </p>
+          <lg n="33" met="gāthā" xml:id="ADa.33">
+	    <l>pāusa-<app type="orthographic"><lem wit="#J" source="#N">ṇisāsu</lem><rdg source="#Bh">nisāsu</rdg></app> sōha<space type="binding-hole"/>ï <app type="substantive"><lem resp="#ed" type="conj">jala-ppavāhēhi</lem><rdg source="#Bh">jalappavahēhi</rdg><rdg wit="#J" source="#N">jalappahāṇēhi</rdg></app> pūriā puhaī |</l>
+	    <l>cala-vijju-<app><lem resp="#ed">valaa</lem><rdg wit="#J" source="#N #Bh">valaya</rdg></app>-vāḍaṇa-ṇivaḍia-<app type="substantive"><lem source="#N #Bh" type="conj">ṇakkhatta</lem><rdg wit="#J">khaṇatta</rdg></app>-<app type="orthographic"><lem wit="#J" source="#N #Bh">sarisēhiṁ</lem><rdg source="#BhD">sarisēhīṁ</rdg></app> || 33<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>prāvr̥ṇniśāsu śōbhatē jala-pravāhaiḥ pūritā pr̥thvī |</l><l>cala-vidyudvalaya-pātana-nipatita-nakṣatra-sadr̥śaiḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b34">
+          <lg n="34" met="gāthā" xml:id="ADa.34">
+	    <l><app><lem source="#Bh #N">uvamēō</lem><rdg wit="#J">upamēō</rdg></app> <app type="substantive"><lem source="#N #Bh" type="conj">ṇiṁdijjaï</lem><rdg wit="#J">ṇaṁdijjaï</rdg></app><lb n="3"/> thui-vavaēsēṇa jattha sā ṇiṁdā |</l>
+	    <l><app><lem wit="#J" source="#N #Bh">aïsaa</lem><rdg source="#BhD">atisaa</rdg></app>-bhaṇiā sa <app><lem resp="#ed">ccēa</lem><rdg wit="#J" type="pc" source="#N #Bh">ccia</rdg><rdg wit="#J" type="ac">ccaa</rdg></app> <app><lem wit="#J">aïsaā</lem><rdg source="#N #Bh" type="conj">aïsaïā</rdg><rdg source="#BhD">atisaïā</rdg></app> bhaṇṇa<space type="binding-hole"/>ē u<add place="below">va</add>mā<supplied resp="#ed"> ||</supplied> 34<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>upamēyō nindyatē stuti-vyapadēśēna yatra sā nindā |</l><l>atiśaya-bhaṇitā saivātiśayā bhaṇyata upamā ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b34-1-35">
+          <p n="34.1" xml:id="ADa.34-1">
+	    <s><hi rend="bold"><app type="substantive"><lem source="#Bh" type="conj">thui</lem><rdg wit="#J" source="#N">sua</rdg></app>-ṇiṁdōvamā</hi> jahā ||<note type="chaya"><p><s>stutinindōpamā yathā ||</s></p></note></s>
+	  </p>
+          <lg n="35" met="gāthā" xml:id="ADa.35">
+	    <l><app type="orthographic"><lem source="#N #Bh">taṁbōla</lem><rdg wit="#J">taṁvōla</rdg></app>-<app><lem wit="#J" source="#N #Bh">rāa</lem><rdg source="#BhD">rāaa</rdg></app>-miliaṁjaṇēṇa aharēṇa sōhasi paōsē<app type="orthographic"><lem source="#N #Bh"> |</lem><rdg wit="#J"><space quantity="1" unit="character"/></rdg></app></l>
+	    <l>dara-<app type="substantive"><lem source="#N #Bh" type="conj">pariṇaa</lem><rdg wit="#J">pariṇia</rdg></app>-<app type="orthographic"><lem source="#N #Bh">jaṁ<lb n="4"/>bū</lem><rdg wit="#J">ja<lb n="4"/>mvū</rdg></app>-hala-<app><lem source="#Bh" type="conj">kaṁtī</lem><rdg wit="#J" source="#N">kanti</rdg></app>-<app><lem source="#N #Bh">sarisēṇa</lem><rdg wit="#J">sarīsēṇa</rdg></app> <app><lem wit="#J" type="pc" source="#Bh">pihu-acchi</lem><rdg wit="#J" type="ac">pihuaccha</rdg><rdg source="#N">pihuatthi</rdg></app> || 35 ||<note type="chaya"><lg><l>tāmbūla-rāga-militāñjanēnādharēṇa śōbhasē pradōṣē |</l><l>īṣatpariṇīta-jambū-phala-kānti-sadr̥śēna pr̥thvakṣi ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b35-1-36">
+          <p n="35.1" xml:id="ADa.35-1">
+	    <s><hi rend="bold"><app><rdgGrp type="orthographic"><lem resp="#ed">aïsaōvamā</lem><rdg wit="#J">aïsaüvamā</rdg></rdgGrp><rdg source="#N #Bh">aïsaïyaüvamā</rdg></app></hi> jahā ||<note type="chaya"><p><s>atiśayōpamā yathā ||</s></p></note></s>
+	  </p>
+          <lg n="36" met="gāthā" xml:id="ADa.36">
+	    <l>joṇhā<space type="binding-hole"/>-<app><lem wit="#J" source="#N #Bh">bhaa</lem><rdg source="#BhD">bhaaa</rdg></app>-saraṇāgaa-timira-<app type="orthographic"><lem resp="#ed">samūhēhi</lem><rdg source="#Bh">samūhēhim̐</rdg><rdg source="#BhD">samūhēhī</rdg><rdg wit="#J" source="#N">samūhēhiṁ</rdg></app> ṇijjia-<app type="orthographic"><lem source="#N #Bh">miaṁkaṁ</lem><rdg wit="#J">miaṅkaṁ</rdg></app> |</l>
+	    <l>sēvijjaï <app><lem wit="#J" type="pc" source="#N #Bh">vaaṇaṁ</lem><rdg wit="#J" type="ac">vaaṇāṁ</rdg></app> sāsa-gaṁdha<app type="orthographic"><lem resp="#ed">luddhēhi</lem><rdg source="#Bh">luddhēhim̐</rdg><rdg wit="#J" source="#N">luddhēhiṁ</rdg><rdg source="#BhD">luddhēhī</rdg></app> bhasalēhiṁ || 36<g type="filler" subtype="marginal"/><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>jyōtsnā-bhaya-śaraṇāgata-timira-samūhairnirjita-mr̥gāṅkam |</l><l>sēvyatē vadanaṁ śvāsa-gandhalubdhairbhramaraiḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b37">
+          <lg n="37" met="gāthā" xml:id="ADa.37">
+	    <l><pb n="4b"/><lb n="1"/>jā <app type="orthographic"><lem resp="#ed">sarisaēhi</lem><rdg source="#Bh">sarisaēhim̐</rdg><rdg source="#BhD">sarisaēhī</rdg><rdg wit="#J" source="#N">sarisaēhiṁ</rdg></app> <app type="orthographic"><lem source="#N #Bh">bajjhaï</lem><rdg wit="#J">vajjhaï</rdg></app> saddēhiṁ sā hu hōi sui-miliā |</l>
+	    <l><app type="orthographic"><lem resp="#ed">ekkāṇekka</lem><rdg wit="#J" type="pc" source="#N #Bh">ekkāṇikka</rdg><rdg wit="#J" type="ac">ekkaṇikka</rdg></app><space type="binding-hole"/>-via<add place="above">ppa</add>ṇa-bhēēṇa viappiā <app><lem wit="#J" source="#N #Bh">duvihā</lem><rdg source="#BhD">duvavihiā</rdg></app> || 37 ||<note type="chaya"><lg><l>yā sadr̥śairbadhyatē śabdaiḥ sā khalu bhavati śrutimilitā  |</l><l>ēkānēka-vikalpana-bhēdēna vikalpitā dvividhā ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b37-1-38">
+          <p n="37.1" xml:id="ADa.37-1">
+	    <s><hi rend="bold">sui-<app type="orthographic"><lem source="#Bh">miliōvamā</lem><rdg wit="#J" source="#N">miliuvamā</rdg></app></hi> jahā ||<note type="chaya"><p><s>śrutimilitōpamā yathā ||</s></p></note></s>
+	  </p>
+          <lg n="38" met="gāthā" xml:id="ADa.38">
+	    <l>daṭṭhūṇa para-kalattaṁ <app><rdgGrp type="orthographic"><lem source="#Bh" type="conj">chaṁdā</lem><rdg wit="#J">cchaṁdā</rdg><rdg source="#N3">chandā</rdg><rdg source="#BhD">caṁdā</rdg></rdgGrp><rdg source="#N2">chaṁdō</rdg></app>-vaḍiaṁ maṇō-ha<lb n="2"/>raṁ kavvaṁ |</l>
+	    <l>khijjaï khalō viaṁbhaï dūsaï dōsaṁ <app type="substantive"><rdgGrp type="orthographic"><lem source="#Bh">a-pecchaṁtō</lem><rdg source="#N">a-pecchantō</rdg></rdgGrp><rdg wit="#J">apecchantaṁ</rdg></app> || 38 ||<note type="chaya"><lg><l>dr̥ṣṭvā para-kalatraṁ chandaḥ-patitaṁ manō-haraṁ kāvyam |</l><l>khidyatē khalō vijr̥mbhatē duṣyati dōṣamaprēkṣan ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b38-1-39">
+          <p n="38.1" xml:id="ADa.38-1">
+	    <s><hi rend="bold">ekka<space type="binding-hole"/>ttha-<app><lem wit="#J" type="pc">viappiōvamā</lem><rdg wit="#J" type="ac">viapiōvamā</rdg></app></hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>ēkārtha-vikalpitōpamā yathā ||</s></p></note></s>
+	  </p>
+          <lg n="39" met="gāthā" xml:id="ADa.39">
+	    <l>paribhamaṇa-vaï-<app type="substantive"><lem source="#Bh" type="conj">ṇiaḍḍhia</lem><rdg wit="#J">ṇivuvvia</rdg><rdg source="#N">ṇivuccia</rdg></app>-<app type="substantive"><lem wit="#J" source="#N">saṁpīḍia</lem><rdg source="#Bh">saṁpiṁḍia</rdg></app>-<app type="orthographic"><lem source="#N #Bh">bahala</lem><rdg wit="#J">vahala</rdg></app>-rēṇu-<app type="substantive"><lem resp="#ed" type="conj">vicchuriā</lem><rdg wit="#J">ṇiacchaṁvā</rdg><rdg source="#N2">ṇichaaṁvā</rdg><rdg source="#Bh #N3">ṇiacchaā</rdg><note xml:lang="eng"><foreign xml:lang="pra-Latn">ṇiachāā</foreign> would be closer to J’s reading, but grammatically difficult.</note></app> |</l>
+	    <l><app type="substantive"><lem type="conj" resp="#ed">ṇaara-aṇaḍa vva hāvā</lem><rdg wit="#J">ṇahasuaṇakhaṁsāava</rdg><rdg source="#N">ṇahasu aṇaḍavaṁsāava</rdg><rdg source="#Bh">ṇahasu aṇaḍataṁsā iva</rdg></app><g type="filler" subtype="marginal"/><lb n="3"/> vāāvattā <app><rdgGrp type="orthographic"><lem resp="#ed">muṇijjaṁti</lem><rdg source="#N2">muṇijjaṁtti</rdg><rdg wit="#J">muṇijjaṁnti</rdg></rdgGrp><rdg source="#Bh #N3">muṇijjaṁtē</rdg></app> || 39 ||<note type="chaya"><lg><l>paribhramaṇa-vr̥ti-nikr̥ṣṭa-saṁpīḍita-bahala-rēṇu-vicchuritāḥ |</l><l>nagara-jārā iva jaṅghālā vātāvartā jñāyantē ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b39-1-40">
+	  <p n="39.1" xml:id="ADa.39-1">
+	    <s><hi rend="bold"><app type="orthographic"><lem source="#N #Bh">bahuhā</lem><rdg wit="#J">vahuhā</rdg></app>-<app><lem source="#Bh #N3" type="conj">viappiōvamā</lem><rdg wit="#J" source="#N1 #N2">viapiuvamā</rdg></app></hi> jahā ||<note type="chaya"><p><s>bahudhā-vikalpitōpamā yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="40" met="gāthā" xml:id="ADa.40">
+	    <l>sūra<g type="filler" subtype="marginal"/><g type="filler" subtype="marginal"/><space type="binding-hole"/>mmi dāva-<app type="substantive"><lem source="#Bh #N3">jalaṇē</lem><rdg wit="#J">jalaśa</rdg><rdg source="#N2">jalaï</rdg><rdg source="#N1">jalasa</rdg></app> vva <app type="substantive"><lem source="#Bh" type="conj">vōliē</lem><rdg wit="#J" source="#N">vōliu</rdg></app> <app type="substantive"><lem source="#Bh #N3" type="conj">ṇaha-alaṁ</lem><rdg wit="#J" source="#N1 #N2">ṇahaaraṁ</rdg></app> <app type="substantive"><lem type="conj" resp="#ed">vaṇa-saraṁ va</lem><rdg wit="#J" source="#N2 #N3">vaarasaṁ va</rdg><rdg source="#Bh" type="conj">vaarasaṁvayō</rdg><rdg source="#N1">saṁva</rdg></app> |</l>
+	    <l><app><lem source="#Bh" type="conj">pacchā</lem><rdg wit="#J" source="#N">pacchi</rdg></app> <app type="substantive"><lem wit="#J" source="#N1 #Bh">masi-ṇi</lem><rdg source="#N2 #N3">maṇisi</rdg></app>arēṇa va tamēṇa <app><rdgGrp type="orthographic"><lem wit="#J" source="#N">kasiṇīkaaṁ</lem><rdg source="#Bh">kasiṇīkayaṁ</rdg></rdgGrp><rdg source="#BhD">kasaṇīkāyaṁ</rdg></app> <app><lem source="#N2 #Bh #N3" type="conj">saalaṁ</lem><rdg wit="#J" source="#N2">saasaṁ</rdg><rdg source="#N1">saüsaṁ</rdg></app> || 40<app type="orthographic"><lem resp="#ed"> ||</lem><rdg wit="#J"> |</rdg></app><note type="chaya"><lg><l>sūryē dāva-jvalaṇa ivātikrāntē nabhastalaṁ vana-sara iva |</l><l>paścānmaṣi-nikarēṇēva tamasā kr̥ṣṇīkr̥taṁ sakalam ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b40-1">
+	  <p n="40.1" xml:id="ADa.40-1">
+	    <s><lb n="4"/>uvamālakkhaṇaṁ samattaṁ || cha ||<note type="chaya"><p><s>upamālakṣaṇaṁ samāptam ||</s></p></note></s>
+	  </p>
+        </div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="rūpaka">
+	<head type="toc" xml:id="identification"><supplied resp="#ed">rūvaaṁ</supplied><label type="roman">rūvaaṁ</label></head>
+	<div type="block" xml:id="b41-42">
+	  <lg n="41" xml:id="ADa.41">
+	    <l><app><lem wit="#J" source="#N">uvamāṇēṇuvamēassa</lem><rdg source="#Bh">uvamāṇēṇuvaṁēassa</rdg><rdg source="#BhD">uvamāṇēṇuvaṁessa</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">jattha rūvijjaē</lem><rdg wit="#J" source="#N">jaṁ ca <del rend="strikeout">vi</del>rūvijja<space type="binding-hole"/>ē</rdg><rdg source="#Bh">jaṁ nirūvijjaē</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">ṇiaṁ rūvaṁ</lem><rdg wit="#J" source="#N2">virūviaṁsu</rdg><rdg source="#Bh" type="conj">ṇirūvaṇaṁ khu</rdg><rdg source="#N3">virūviaṁ khu</rdg><note xml:lang="eng">Based on Bhāmaha, we can choose <foreign xml:lang="pra-Latn">ṇiaa°</foreign>, <foreign xml:lang="pra-Latn">ṇiaṁ</foreign> or <foreign xml:lang="pra-Latn">ṇiō</foreign> with <foreign xml:lang="pra-Latn">rūvaṁ</foreign>, <foreign xml:lang="pra-Latn">tattaṁ</foreign>, or <foreign xml:lang="pra-Latn">bhāvō</foreign>.</note></app> |</l>
+	    <l><app type="substantive"><lem wit="#J" source="#N #Bh">davva-guṇa</lem><note xml:lang="eng">Bhāmaha suggests <foreign xml:lang="pra-Latn">diṭṭhaguṇa°</foreign>.</note></app>-<app type="orthographic"><lem source="#N #Bh">sammaaṁ</lem><rdg wit="#J">saṁmaaṁ</rdg></app> taṁ bhaṇaṁti iha <app><lem wit="#J" source="#N">rūvaaṁ</lem><rdg source="#Bh">rūvaṁ</rdg></app> kaïṇō || 41<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>upamānēnōpamēyasya yatra rūpyatē nijaṁ rūvaṁ |</l><l>dravya-guṇa-sāmyakaṁ tadbhaṇantīha rūpakaṁ kavayaḥ ||</l></lg></note></l>
+	  </lg>
+	  <lg n="42" xml:id="ADa.42">
+	    <l>taṁ cia duvihaṁ jāaï samattha-<app type="substantive"><lem resp="#ed" type="conj">paa-attha</lem><rdg source="#Bh #N3">pāattha</rdg><rdg wit="#J" source="#N2">paattha</rdg></app>-vira<g type="filler" subtype="marginal"/><pb n="5a"/><lb n="1"/>aṇā-jaṇiaṁ |</l>
+	    <l>paḍhamaṁ <app><rdgGrp type="orthographic"><lem source="#N2">bīaṁ</lem><rdg wit="#J" source="#N3">vīaṁ</rdg></rdgGrp><rdg source="#Bh">biaṁ</rdg></app> ekkekka-dēsa-parisaṁṭhiaṁ hōi || 42<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>tadēva dvividhaṁ jāyatē samasta-padārtha-viracanā-janitam |</l><l>prathamaṁ dvitīyamēkaika-dēśa-parisaṁsthitaṁ bhavati ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b42-1-43">
+	  <p n="42.1" xml:id="ADa.42-1">
+	    <s><hi rend="bold">saala-<space type="binding-hole"/><app><lem wit="#J" source="#N">vatthū</lem><rdg source="#Bh">vatthu</rdg></app>-<app type="orthographic"><lem source="#Bh">rūvaaṁ</lem><rdg wit="#J" source="#N">rūaaṁ</rdg></app></hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#N">|</rdg></app><note type="chaya"><p><s>sakala-vastu-rūpakaṁ yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="43" xml:id="ADa.43">
+	    <l>gaaṇa-<app type="substantive"><rdgGrp type="orthographic"><lem resp="#ed">sarōaṁ</lem><rdg wit="#J" source="#N">sarō<add place="above">yaṁ</add></rdg></rdgGrp><rdg source="#Bh">saraṁ</rdg></app> pecchaha <app type="substantive"><lem resp="#ed" type="conj">miaṁka</lem><rdg wit="#J" source="#N #Bh">pāusammi</rdg></app>-taṇu-kiraṇa-<app><lem wit="#J" type="pc" source="#N #Bh">kēsara</lem><rdg wit="#J" type="ac">kēsari</rdg></app>-saṇāhaṁ |</l>
+	    <l>tārā-<app type="substantive"><lem resp="#ed" type="conj">kusumasavaṁ</lem><rdg wit="#J">kusumavvavaṇaṁ|</rdg><rdg source="#Bh">kusumavvavaṇaṁ</rdg><rdg source="#N">kusumamivavaṇaṁ</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">tama-hara-bhamara-ulaṁ</lem><rdg wit="#J" source="#Bh">mahabhara<lb n="2"/>ṇapaülaṁ</rdg><rdg source="#N">mahabharaṇamaülaṁ</rdg></app> <app><lem source="#N #Bh">samakkamaï</lem><rdg wit="#J">samakamaï</rdg></app> || <app><lem wit="#J" source="#Bh">43</lem><rdg source="#N">44</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>gagana-sarōjaṁ prēkṣadhvaṁ mr̥gāṅka-tanu-kiraṇa-kēsara-sanātham |</l><l>tārā-kusumasavaṁ tamō-bhara-bhramara-kulaṁ samākramatē ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b43-1-44">
+          <p n="43.1" xml:id="ADa.43-1">
+	    <s><hi rend="bold">ekkekka-<app type="orthographic"><lem source="#N #Bh">dēsa</lem><rdg wit="#J">dēśa</rdg></app>-rūvaaṁ</hi> jahā ||<note type="chaya"><p><s>ēkaika-dēśa-rūpakaṁ yathā ||</s></p></note></s>
+	  </p>
+	  <lg n="44" xml:id="ADa.44" met="gāthā">
+	    <l>aviraa-<app type="orthographic"><lem wit="#J" source="#Bh">pasa<space type="binding-hole"/>ri<add place="below">a</add></lem><rdg source="#N">pasariya</rdg></app>-dhārā-ṇivāa-<app type="orthographic"><lem wit="#J" source="#N">ṇiṭṭhavia</lem><rdg source="#Bh">niṭṭhavia</rdg></app>-paṁthia-samūhō |</l>
+	    <l><app><lem resp="#ed" type="conj">mārihii</lem><rdg wit="#J" source="#N #Bh">mārihaï</rdg></app> maṁ sa-daïaṁ <app type="substantive"><lem wit="#J" source="#N">pi</lem><rdg source="#Bh"/></app> <app type="orthographic"><lem wit="#J" source="#N">ṇikkivō</lem><rdg source="#Bh">nikkivō</rdg></app> pāusa-cilāō || <app><lem wit="#J" source="#Bh">44</lem><rdg source="#N">45</rdg></app> ||<note type="chaya"><lg><l>avirata-prasr̥ta-dhārā-nipāta-niṣṭhāpita-pathika-samūhaḥ |</l><l>māriṣyati māṁ sa-dayitāṁ niṣkr̥paḥ prāvr̥ṭkirātaḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b45">
+	  <lg n="45" xml:id="ADa.45" met="gāthā">
+	    <l>bhēā <lb n="3"/>ṇāmēhiṁ <app><lem wit="#J" source="#N2 #Bh">cia</lem><rdg source="#N3">ciaṁ</rdg></app> hari<app type="substantive"><lem resp="#ed" type="conj">acchāīhi</lem><rdg wit="#J" source="#N #Bh">acchāēhiṁ</rdg></app> rūvaāṇa <app type="orthographic"><lem source="#Bh">kaā</lem><rdg wit="#J" source="#N">kayā</rdg></app> |</l>
+	    <l><app type="substantive"><lem wit="#J" source="#N">atthō</lem><rdg source="#Bh">atthē</rdg></app> <app><lem wit="#J" cert="low">lahijjaï</lem><rdg source="#Bh">labbhijjaï</rdg><rdg source="#N">labhijjaï</rdg></app><g type="filler" subtype="marginal"/><space type="binding-hole"/> <app><lem wit="#J" type="pc" source="#N">ccia</lem><rdg wit="#J" type="ac" source="#Bh">cia</rdg></app> saalēara<app type="orthographic"><lem resp="#ed">rūvaāhiṁtō</lem><rdg wit="#J" source="#N">rūaāhintō</rdg><rdg source="#Bh">rūaāhiṁtō</rdg></app> || <app><lem wit="#J" source="#Bh">45</lem><rdg source="#N">43</rdg><note xml:lang="eng">This verse comes after 42 in <hi rend="bold">N</hi>.</note></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>bhēdā nāmabhirēva haryakṣādibhī rūpakāṇāṁ kr̥tāḥ |</l><l>arthō labhyata ēva sakalētara-rūpakābhyām ||</l></lg></note></l>
+	  </lg>
+	</div>
+      </div><!-- section !-->
+
+      <div type="section" n="dīpaka"> 
+	<head type="toc" xml:id="illumination"><supplied resp="#ed">dīvaaṁ</supplied><label type="roman">dīvaaṁ</label></head>
+	<div type="block" xml:id="b46">
+          <lg n="46" xml:id="ADa.46" met="gāthā">
+	    <l><app><lem wit="#J" source="#Bh">dīvijjaṁti</lem><rdg source="#N2">dīvijjati</rdg><rdg source="#N3">dīvijjaï</rdg></app> paāiṁ ekkāē <app><lem resp="#ed">ccēa</lem><rdg wit="#J" source="#N #Bh">cēa</rdg></app> jattha kiriāē |</l>
+	    <l>muha-<app type="orthographic"><lem source="#N #Bh">majjhaṁta</lem><rdg wit="#J">majjhanta</rdg></app>-gaāē<lb n="4"/> <app type="substantive"><lem wit="#J" source="#Bh #N3">taṁ</lem><rdg source="#N2">ṇaṁ</rdg></app> bhaṇṇaï <app><lem source="#N #Bh" type="conj">dīvaaṁ</lem><rdg wit="#J" source="#N">dīviaṁ</rdg></app> tivihaṁ || 46<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>dīpyantē padānyēkayaiva yatra kriyayā |</l><l>mukha-madhyānta-gatayā taṁ bhaṇanti dīpakaṁ trividham ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b46-1-47">
+          <p n="46.1" xml:id="ADa.46-1">
+	    <s><hi rend="bold">muha-<app><lem source="#N #Bh">dīvaaṁ</lem><rdg wit="#J">ddīvaaṁ</rdg></app></hi> jahā ||<note type="chaya"><p><s>mukha-dīpakaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="47" xml:id="ADa.47" met="gāthā">
+	    <l><app type="orthographic"><lem source="#N2 #Bh">bhūsijjaṁti</lem><rdg wit="#J" source="#N3">bhūsijjanti</rdg></app> <app><lem source="#Bh" type="conj">gaïṁdā</lem><rdgGrp type="orthographic"><rdg wit="#J" source="#N">gaaṁ<space type="binding-hole"/>dā</rdg><rdg source="#Ra">gayaṁdā</rdg></rdgGrp></app> maēṇa suhaḍā <app type="substantive"><lem wit="#J" source="#N">u</lem><rdg source="#Bh #Ra"/></app> asi-<app><lem source="#N2">pahārēṇa</lem><rdg wit="#J" source="#Ra">ppahārēṇa</rdg><rdg source="#Bh #N3">ppaharēṇa</rdg></app> |</l>
+	    <l><app type="substantive"><rdgGrp type="orthographic"><lem wit="#J">garua-raēṇaṁ</lem><rdg source="#Ra">garuyaraēṇaṁ</rdg></rdgGrp><rdg source="#N">gaïturaēṇaṁ</rdg><rdg source="#Bh">gaüa(?)taraēṇa</rdg></app> <app><rdgGrp type="orthographic"><lem wit="#J" source="#N">turaā</lem><rdg source="#Ra">turayā</rdg></rdgGrp><rdg source="#Bh">turaṁgā</rdg></app> sōhagga-<app type="substantive"><lem wit="#J" source="#N #Bh">guṇēṇa</lem><rdg source="#Ra">guṇēhiṁ</rdg></app> <app type="orthographic"><lem source="#N #Bh #Ra">mahilāō</lem><rdg wit="#J">mahilāu</rdg></app> || 47<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>bhūṣyantē gajēndrā madēna subhaṭāstvasi-prahārēṇa  |</l><l>guru-rayēṇa turagāḥ saubhāgya-guṇēna mahilāḥ ||</l></lg></note><note type="reference">Quoted in <title>Rasāulagāhākōsō</title> no. 148 (no. 25 in the <foreign xml:lang="pra-Latn">bālālāyaṇṇavajjā</foreign>) = <hi rend="bold">Ra</hi>.</note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b47-1-48">
+          <p n="47.1" xml:id="ADa.47-1">
+	    <s><app><lem wit="#J" source="#N">majjha</lem><rdg source="#Bh">majjah</rdg><rdg source="#BhD">majja</rdg></app>-<app><lem source="#N #Bh">dīvaaṁ</lem><rdg wit="#J">dīviaṁ</rdg></app> ja<pb n="5b"/><lb n="1"/>hā ||<note type="chaya"><p><s>madhya-dīpakaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="48" xml:id="ADa.48" met="gāthā">
+	    <l>su<app><lem wit="#J" source="#N #Bh">kavīṇa</lem><rdg source="#BhD">kaviṇa</rdg></app> jasō sūrāṇa <app type="substantive"><lem source="#N #Bh" type="conj">dhīrimā</lem><rdg wit="#J">vīrimā</rdg></app> <app><lem wit="#J" source="#N #Bh">īhiaṁ</lem><rdg source="#BhD">ihiaṁ</rdg></app> <app type="orthographic"><lem resp="#ed">ṇariṁdāṇa</lem><rdg source="#Bh">nariṁdāṇa</rdg><rdg wit="#J">ṇarindāṇa</rdg><rdg source="#N">ṇariṁdāṇaṁ</rdg></app> |</l>
+	    <l>kēṇa khalijja<space type="binding-hole"/>ï pisuṇāṇa <app><lem wit="#J" source="#N">dummaī</lem><rdg source="#Bh">dummaï</rdg></app> <app type="orthographic"><lem resp="#Bh">bhīruāṇa</lem><rdg wit="#J" source="#N">bhīru<add place="above">yā</add>ṇa</rdg></app> bhaaṁ || 48<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>sukavīnāṁ yaśaḥ śūrāṇāṁ dhīrimēhitaṁ narēndrāṇām |</l><l>kēna skhālyatē piśunānāṁ durmatirbhīrukānāṁ bhayam ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b48-1-49">
+          <p n="48.1" xml:id="ADa.48-1">
+	    <s><hi rend="bold"><app type="orthographic"><lem source="#Bh">aṁta</lem><rdg wit="#J" source="#N">anta</rdg></app>-<app><lem source="#N #Bh" type="conj">dīvaaṁ</lem><rdg wit="#J">dīviaṁ</rdg></app></hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>anta-dīpakaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="49" xml:id="ADa.49" met="gāthā">
+	    <l>satthēṇa <app type="orthographic"><lem source="#N #Bh">buhā</lem><rdg wit="#J"><add place="above">vuhā</add></rdg></app> dāṇēṇa patthivā gurutavēṇa jaï-ṇi<lb n="2"/>vahā |</l>
+	    <l>raṇa-sāhasēṇa suhaḍā <app><lem wit="#J" source="#N" type="pc">mahī</lem><rdg wit="#J" type="ac" source="#Bh">mahi</rdg></app>-alē <app><lem wit="#J" source="#N">pāaḍā</lem><rdg source="#Bh">pāaḍa</rdg></app> <app type="orthographic"><lem source="#N #Bh">hōṁti</lem><rdg wit="#J">honti</rdg></app> || 49 ||<note type="chaya"><lg><l>śāstrēṇa budhā dānēna pārthivā guru-tapasā yati-nivahāḥ |</l><l>raṇa-sāhasēna subhaṭā mahītalē prakaṭā bhavanti ||</l></lg></note></l>
+	  </lg>
+	</div>
+      </div><!-- section !-->
+
+      <div type="section" n="rōdhānuprāsa">
+	<head type="toc" xml:id="suppressionalliteration"><supplied resp="#ed">rōhō aṇuppāsō a</supplied><label type="roman">rōhō aṇuppāsō a</label></head>
+        <div type="block" xml:id="b50">
+          <lg n="50" xml:id="ADa.50" met="gāthā">
+	    <l>a<space type="binding-hole"/>ddha-bhaṇiaṁ <app type="orthographic"><lem source="#N #Bh">ṇiruṁbhaï</lem><rdg wit="#J">ṇirumbhaï</rdg></app> jassiṁ <app><lem wit="#J" source="#N">juttīa</lem><rdg source="#Bh">juttia</rdg></app> hōi sō rōhō |</l>
+	    <l>paa-vaṇṇa-<app><lem wit="#J" type="pc" source="#N #Bh">bhēa</lem><rdg wit="#J" type="ac">bhia</rdg></app>-bhiṇṇō jāaï duvihō <app type="orthographic"><lem wit="#J" source="#N">aṇuppāsō</lem><rdg source="#Bh">anuppāsō</rdg></app> ||<lb n="3"/> 50 ||<note type="chaya"><lg><l>ardha-bhaṇitaṁ nirunaddhi yasmin yuktyā bhavati sa rōdhaḥ |</l><l>pada-varṇa-bhēda-bhinnō jāyatē dvividhō ’nuprāsaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b50-1-51">
+          <p n="50.1" xml:id="ADa.50-1">
+	    <s><hi rend="bold">rōhō</hi> jahā ||<note type="chaya"><p><s>rōdhō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="51" xml:id="ADa.51" met="gāthā">
+	    <l>kō ṇa valaï tēṇa <app><lem wit="#J" source="#N #Bh">viṇā</lem><rdg source="#BhD">viṇa</rdg></app> mā <app><lem source="#N #Bh">bhaṇasu</lem><rdg wit="#J">bhaṇasū</rdg></app> <app type="orthographic"><lem resp="#ed">a-pulaïēhi</lem><rdg wit="#J" source="#N #Bh">apulaïē<space type="binding-hole"/>hiṁ</rdg></app> pāsēhiṁ |</l>
+	    <l>aïrahasa-jaṁpiāiṁ <app type="orthographic"><lem source="#Bh">havaṁti</lem><rdg wit="#J" source="#N">havanti</rdg></app> pacchā <app type="substantive"><lem wit="#J" source="#Bh">avacchāiṁ</lem><rdg source="#N">apatthāiṁ</rdg></app> || 51<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>kō na valatē tēna vinā mā bhaṇā-pulakitaiḥ pārśvaiḥ |</l><l>atirabhasa-jalpitāni bhavanti paścādapathyāni ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b51-1-52">
+          <p n="51.1" xml:id="ADa.51-1">
+	    <s><hi rend="bold"><app type="substantive"><lem source="#N #Bh" type="conj">paāṇuppāsō</lem><rdg wit="#J">pāāṇuppāsō</rdg><rdg source="#BhD">paāṇujāsō</rdg></app></hi> jahā ||<note type="chaya"><p><s>padānuprāsō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="52" xml:id="ADa.52" met="gāthā">
+	    <l>sasi-muhi muha<g type="filler" subtype="marginal"/><lb n="4"/>ssa <app type="substantive"><lem source="#Bh">lacchiṁ</lem><rdg source="#N">lacchīṁ</rdg><rdg wit="#J" source="#Gha #Dwi">lacchī</rdg></app> <app type="substantive"><lem wit="#J" source="#N #Bh">thaṇa-sāliṇi</lem><rdg source="#Gha">ghaṇa-sāliṇa</rdg><rdg source="#Dwi">ghaṇāliṇa</rdg></app> <app type="substantive"><lem wit="#J" source="#N #Bh">thaṇa-haraṁ pi</lem><rdg source="#Gha">dhaṇa-vaṇṇayam</rdg><rdg source="#Dwi">thaṇa</rdg><note xml:lang="eng"><hi rend="bold">Dwi</hi> reads <foreign xml:lang="san-Latn">stananitamba</foreign> in his <hi>chāyā</hi>.</note></app> <app type="substantive"><rdgGrp type="orthographic"><lem source="#Bh">pecchaṁtō</lem><rdg wit="#J">pecchantō</rdg></rdgGrp><rdg source="#N">pecchaṁtī</rdg><rdg source="#Gha">aṇukaraï</rdg><rdg source="#Dwi">cakkajuaṁ</rdg></app> |</l>
+	    <l><app><rdgGrp type="orthographic"><lem wit="#J" source="#N #Bh">taṇuāaï taṇuōa<space type="binding-hole"/>ri</lem><rdg source="#BhD">taṇuāaïṁ taṇuōari</rdg></rdgGrp><rdg source="#Gha #Dwi">taṇuōari taṇuāaï</rdg></app> <app><lem source="#Bh #Gha #Dwi">halia-suō</lem><rdgGrp type="orthographic"><rdg wit="#J">halisuu</rdg><rdg source="#N">halisuō</rdg></rdgGrp></app> <app type="substantive"><lem wit="#J" source="#N #Bh #Gha">kahasu</lem><rdg source="#Dwi">kuṇaü</rdg></app> <app type="substantive"><lem wit="#J" source="#N #Bh #Gha">jaṁ</lem><rdg source="#Dwi"/></app> juttaṁ || 52<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>śaśi-mukhi mukhasya lakṣmīṁ stana-śālini stana-bharamapi prēkṣamāṇaḥ |</l><l>tanūbhavati tanvudari halika-sutaḥ kathaya yadyuktam ||</l></lg></note><note type="reference" xml:lang="eng">Quoted in <title xml:lang="san-Latn">Śr̥ṅgāraprakāśaḥ</title> vol. 2 p. 1266 (ed. Dwivedi = <hi rend="bold">Dwi</hi>); see Kulkarni (1988: 216) and Kulkarni (1994: 451), who reports A. M. Ghatage’s reconstruction = <hi rend="bold">Gha</hi>).</note></l>
+	  </lg>
+	</div>
+	<div type="block" xml:id="b52-1-53">
+          <p n="52.1" xml:id="ADa.52-1">
+	    <s><hi rend="bold">vaṇṇāṇuppāsō</hi> jahā ||<note type="chaya"><p><s>varṇānuprāsō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="53" xml:id="ADa.53" met="gāthā">
+	    <l><app type="orthographic"><lem source="#Bh">vāaṁti</lem><rdg wit="#J" source="#N">vāanti</rdg></app> sa-jala-jala-hara-jala-lava-<app type="orthographic"><lem wit="#J" source="#N">saṁvalaṇa</lem><rdg source="#Bh">saṁvalana</rdg></app>-<app><lem wit="#J" source="#N1 #N2 #Bh">sīala</lem><rdg source="#N3">sīaala</rdg></app><pb n="6a"/><lb n="1"/>pphaṁsā |</l>
+	    <l><app type="substantive"><lem wit="#J" source="#Bh #N3">phullaṁdhua</lem><rdg source="#N1 #N2">phullaṁdhuaṁ</rdg></app>-<app type="substantive"><lem wit="#J" source="#N2 #N3">dhua</lem><rdg source="#N1">dhuaṁ</rdg><rdg source="#Bh">dhuva</rdg></app>-kusu<app type="substantive"><lem resp="#ed" type="conj">ma-jjharaṁta</lem><rdg source="Bh">muchalaṁta</rdg><rdgGrp type="orthographic"><rdg source="#N">ma-cchalaṁta</rdg><rdg wit="#J">ma-cchalanta</rdg></rdgGrp></app>-gaṁdhuddhurā <app><lem wit="#J" source="#N">pavaṇā</lem><rdg source="#Bh">pavaṇa</rdg></app> || 53<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>vānti sa-jala-jaladhara-jala-lava-saṁvalana-śītala-sparśāḥ |</l><l>bhramara-dhuta-kusuma-kṣarad-gandhōddhurāḥ pavanāḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+      </div><!-- section !-->
+      
+      <div type="section" n="atiśaya">
+	<head type="toc" xml:id="exaggeration"><supplied resp="#ed">aïsaō</supplied><label type="roman">aïsaō</label></head>
+	<div type="block" xml:id="b54">
+          <lg n="54" xml:id="ADa.54" met="gāthā">
+	    <l>jattha ṇi<g type="filler" subtype="marginal"/><space type="binding-hole"/>mittā<app type="orthographic"><lem source="#Bh">hiṁtō</lem><rdg wit="#J" source="#N">hintō</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">lōāikkaṁta</lem><rdgGrp type="orthographic"><rdg wit="#J" source="#N">lōāekkanta</rdg><rdg source="#Bh">lōāekkaṁta</rdg></rdgGrp></app>-gōaraṁ vaaṇaṁ |</l>
+	    <l>viraïjjaï sō tassa a <app><lem wit="#J" source="#N2 #N3 #Bh">aïsaa</lem><rdg source="#N1">aïsaü</rdg></app>ṇāmō alaṁkārō || 54<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>yatra nimittēbhyō lōkātikrāntagōvaraṁ vacanaṁ |</l><l>viracyatē sa tasya cātiśayanāmō ’laṁkāraḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+	<div type="block" xml:id="b54-1-55">
+          <p n="54.1" xml:id="ADa.54-1">
+	    <s><hi rend="bold"><app><lem source="#Bh #N3">aï</lem><rdg wit="#J" source="#N1 #N2"><add place="above">a</add>ti</rdg></app><app><lem wit="#J" source="#N2 #N3 #Bh">saālaṁkā<lb n="2"/>rō</lem><rdg source="#N1">sālaṁkarō</rdg></app></hi> jahā ||<note type="chaya"><p><s>atiśayālaṁkārō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="55" xml:id="ADa.55" met="gāthā">
+	    <l>jaï gaṁdha-<app type="substantive"><lem wit="#J" source="#N #Bh">milia</lem><rdg source="#N2" type="conj">miliaṁ</rdg></app>-<app type="substantive"><lem wit="#J" source="#Bh">bhamaraṁ ṇa</lem><rdg source="#N2 #N3">bhamarāṇa</rdg><rdg source="#N1">bharamaṁ ṇa</rdg></app> hōi <app type="substantive"><lem wit="#J" source="#N #Bh">avaaṁsa</lem><rdg source="#N2" type="conj">avaaṁsaṁ</rdg></app>-caṁpaa-pasūaṁ |</l>
+	    <l>tā<space type="binding-hole"/> kēṇa <app><lem wit="#J" type="pc" source="#N #Bh">vi</lem><rdg wit="#J" type="ac">va</rdg></app>bhāvijjaï <app type="substantive"><lem resp="#ed" type="conj">kavōla</lem><rdgGrp type="orthographic"><rdg source="#Bh">kaōla</rdg><rdg wit="#J" source="#N1">kaüla</rdg></rdgGrp><rdg source="#N2 #N3">kaühala</rdg></app><app type="substantive"><lem resp="#ed" type="conj">miliā</lem><rdg wit="#J" source="#N #Bh">miliaṁ</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">pahā</lem><rdg wit="#J" source="#N #Bh">pahaṁ</rdg></app> <app><lem wit="#J" source="#N2 #N3 #Bh">tissā</lem><rdg source="#N1">tissō</rdg></app> || 55<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>yadi gandha-milita-bhramaraṁ na bhaviṣyadavataṁsa-campaka-prasūtam |</l><l>tataḥ kēna vibhāviṣyata kapōla-militā prabhā tasyāḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section (atiśaya) !-->
+
+      <div type="section" n="viśēṣa">
+	<head type="toc" xml:id="distinction"><supplied resp="#ed">visēsō</supplied><label type="roman">visēsō</label></head>
+	<div type="block" xml:id="b56">
+          <lg n="56" xml:id="ADa.56" met="gāthā">
+	    <l>vigaē vi <app type="substantive"><lem wit="#J" source="#Bh #N3">ekka</lem><rdg source="#N1 #N2">pakkha</rdg></app><app><lem wit="#J" source="#N">dēsē</lem><rdg source="#Bh">dēsa</rdg></app> guṇaṁtarēṇaṁ tu <app type="substantive"><lem wit="#J" source="#N1 #Bh">saṁthuī</lem><rdg source="#N2 #N3">saṁvuī</rdg></app> jattha |</l>
+	    <l><app><lem wit="#J" source="#N #Bh">kīraï</lem><rdg source="#BhD">kōraï</rdg></app> <app><lem wit="#J" source="#N2 #N3 #Bh">vi<lb n="3"/>sēsa</lem><rdg source="#N1">visasē</rdg></app><app><rdgGrp type="orthographic"><lem wit="#J" source="#N3">paaḍaṇa</lem><rdg source="#Bh">payaḍaṇa</rdg></rdgGrp><rdg source="#N2">paaḍaṇaṁ</rdg><rdg source="#N1">paaüṇa</rdg></app><app type="orthographic"><lem wit="#J" source="#N1 #N2 #Bh">kajjēṇaṁ</lem><rdg source="#N3">kajjēṇa</rdg></app> <app><lem wit="#J" source="#N #Bh">sō</lem><rdg source="#BhD">sā</rdg></app> visēsō tti || 56 ||<note type="chaya"><lg><l>vigatē ’pyēkadēśē guṇāntarēṇa tu saṁstutiryatra |</l><l>kriyatē viśēṣaprakaṭaṇakāryēṇa sa viśēṣa iti ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b56-1-57">
+          <p n="56.1" xml:id="ADa.56-1">
+	    <s><hi rend="bold"><app><lem wit="#J" source="#N">visēsālaṁkārō</lem><rdg source="#Bh">viśēṣālaṁkārō</rdg></app></hi><space type="binding-hole"/> jahā ||<note type="chaya"><p><s>viśēṣālaṁkārō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="57" xml:id="ADa.57" met="gāthā">
+	    <l><app type="orthographic"><lem wit="#J" source="#N">ṇa</lem><rdg source="#Bh">na</rdg></app> <app type="substantive"><lem wit="#J" type="pc" source="#N #Bh">vi</lem><rdg wit="#J" type="ac">va</rdg></app> taha ṇisāsu sōhaï piāṇa <app type="orthographic"><lem source="#N #Bh">taṁbōla</lem><rdg wit="#J">taṁvōla</rdg></app>-<app><lem wit="#J" source="#N1 #Bh">rāa</lem><rdg source="#N2 #N3">rāka</rdg></app>-<app type="substantive"><lem source="#Bh">pacchaïō</lem><rdg source="#N">pavvaïō</rdg><rdg wit="#J">pavvaïu</rdg></app> |</l>
+	    <l>jaha piaama-<app><rdgGrp type="orthographic"><lem source="#N">pīō</lem><rdg wit="#J">pīu</rdg></rdgGrp><rdg source="#Bh">piō</rdg></app> <app><lem wit="#J" source="#N">paṁḍurō</lem><rdg source="#Bh">paṁḍarō</rdg></app> vi aharō <app type="orthographic"><lem wit="#J" source="#N">pahā<lb n="4"/>ammi</lem><rdg source="#Bh">pahāyammi</rdg></app> || 57<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>nāpi tathā niśāsu śōbhatē priyānāṁ tāmbūla-rāga-pracchannaḥ |</l><l>yathā priyatama-pītaḥ pāṇḍurō ’pyadharaḥ prabhātē ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section (viśēṣa) !-->
+
+
+      <div type="section" n="ākṣēpa">
+	<head type="toc" xml:id="dismissal"><supplied resp="#ed">akkhēvō</supplied><label type="roman">akkhēvō</label></head>
+	<div type="block" xml:id="b58">
+          <lg n="58" xml:id="ADa.58" met="gāthā">
+	    <l><app><lem wit="#J" source="#N2 #N3 #Bh">jattha</lem><rdg source="#N1">jatthā</rdg></app> <app type="orthographic"><lem wit="#J" source="#N">ṇisēhō</lem><rdg source="#Bh">nisēhō</rdg></app> vva <app type="substantive"><lem resp="#ed" type="conj">samīhiassa</lem><rdg wit="#J" source="#Bh #N1">sasīhia</rdg><rdg source="#N2 #N3" type="conj">saṁsīhia</rdg></app> <app><lem wit="#J" source="#N #Bh">kīraï</lem><rdg source="#BhD">kōraï</rdg></app> visēsa-taṇhāē |<g type="filler" subtype="marginal"/><space type="binding-hole"/></l>
+	    <l>sō <app><lem wit="#J" type="pc" source="#N #Bh">akkhēvō</lem><rdg wit="#J" type="ac">akkhēva</rdg></app> duvihō <app type="substantive"><lem resp="#ed" type="conj">hōṁtāvakkaṁta</lem><rdg source="#Bh">hōṁtavakkaṁta</rdg><rdg source="#BhD">hōṁtavikkaṁta</rdg><rdg wit="#J">hontāpakkanta</rdg><rdgGrp type="orthographic"><rdg source="#N1 #N2">hōṁtā ekkaṁta</rdg><rdg source="#N3">hontā-ekkanta</rdg></rdgGrp></app>-bhēēṇa || 58<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>yatra niṣēdha iva samīhitasya kriyatē viśēṣa-tr̥ṣṇayā |</l><l>sa ākṣēpō dvividhō bhavadapakrānta-bhēdēna ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b58-1-59">
+          <p n="58.1" xml:id="ADa.58-1">
+	    <s><hi rend="bold"><app type="orthographic"><lem source="#N #Bh">hōṁta</lem><rdg wit="#J">honta</rdg></app><app><lem source="#Bh">kkhēvō</lem><rdg source="#N">kkhēō</rdg><rdg wit="#J">khēu</rdg></app></hi> jahā ||<note type="chaya"><p><s>bhavadākṣēpō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="59" xml:id="ADa.59" met="gāthā">
+	    <l>jaï vaccasi <app type="substantive"><lem wit="#J" source="#N">tā</lem><rdg source="#Bh">taha</rdg></app> vaccasu <app type="substantive"><lem source="#Bh">maha</lem><rdg wit="#J" source="#N">mahu</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">guru</lem><rdg source="#Bh" type="conj">garu</rdg><rdg wit="#J">garuadāha</rdg><rdg source="#N">garuadā(dī)ha</rdg><note xml:lang="eng">I follow Bhayani in taking <foreign xml:lang="pra-Latn">dāha</foreign> as an intrusive gloss.</note></app><pb n="6b"/><lb n="1"/>-virahaggi-<app><lem wit="#J" source="#N2">tāvia</lem><rdg source="#Bh #N3">tavia</rdg></app>-<app><lem wit="#J" source="#N2">taṇūē</lem><rdg source="#Bh #N3">taṇuē</rdg></app> |</l>
+	    <l>vaccaï taï samaaṁ cia ahavā kaha jaṁpiaṁ <space type="binding-hole"/><app type="substantive"><lem resp="#ed" type="conj">ēaṁ</lem><rdg wit="#J" source="#N #Bh">ēsā</rdg></app> || 59 ||<note type="chaya"><lg><l>yadi vrajasi tatō vraja mama guru-virahāgni-tapta-tanvāḥ |</l><l>vrajati tadā sahaiva athavā kathaṁ jalpitamidam ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b59-1-60">
+          <p n="59.1" xml:id="ADa.59-1">
+	    <s><hi rend="bold"><app type="substantive"><lem source="#Bh" type="conj">avakkaṁta</lem><rdg wit="#J">pakkanta</rdg><rdg source="#N">ekkanta</rdg></app><app><lem source="#Bh" type="conj">kkhēvō</lem><rdg source="#N">kkhēō</rdg><rdg wit="#J">khēu</rdg></app></hi> jahā ||<note type="chaya"><p><s>apakrāntākṣēpō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="60" xml:id="ADa.60" met="gāthā">
+	    <l>khagga-<app><lem source="#N #Bh">ppahāra</lem><rdg wit="#J">pahāra</rdg></app>-daḍha-dalia-<app type="substantive"><lem resp="#ed" type="conj">riu-camū-diraa</lem><rdg source="#Bh" type="conj">riudalassa gaa</rdg><rdg wit="#J">riuṁ dalia</rdg><rdg source="#N">riu dalia</rdg></app>-kuṁbha-vīḍhassa |</l>
+	    <l><app type="substantive"><lem wit="#J" source="#N">tua</lem><rdg source="#Bh">tuha</rdg></app> <app type="orthographic"><lem wit="#J" source="#N">ṇatthi</lem><rdg source="#Bh">natthi</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">aṁtaō</lem><rdg wit="#J" source="#N">antakō</rdg><rdg source="#Bh">ettha kō</rdg></app> mahi<lb n="2"/>harāṇa <app type="substantive"><lem source="#N #Bh">saṁcālaṇō</lem><rdg wit="#J">saṁcālaṇē</rdg></app> hojja || 60<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>khaḍga-prahāra-dr̥ḍha-dalita-ripu-camū-dvirada-kumbha-pīṭhasya |</l><l>tava nāstyantakō mahīdharāṇāṁ saṁcālanō bhavēt ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="jāti">
+	<head type="toc" xml:id="asitis"><supplied resp="#ed">jāī vaïrēgō a</supplied><label type="roman">jāī vaïrēgō a</label></head>
+	<div type="block" xml:id="b61">
+          <lg n="61" xml:id="ADa.61" met="gāthā">
+	    <l>hōi <app type="orthographic"><lem source="#N #Bh">sahāō</lem><rdg wit="#J">sahāu</rdg></app> jāī <app><lem source="#Bh">vaïrēgō</lem><rdg wit="#J">vērēgō</rdg><rdg source="#N">vēraggō (vaïrēō)</rdg><rdg source="#BhD">vairēgō</rdg></app> uṇa vi<g type="filler" subtype="marginal"/><space type="binding-hole"/>sēsa-karaṇēṇa |</l>
+	    <l><app type="substantive"><lem resp="#ed" type="conj">aṇṇēṇa jaṇēhi saā</lem><rdg wit="#J" source="#N">uaṇēṇamaṇēhīsaā</rdg><rdg source="#Bh" type="conj">uaṇēnamōhī (?) saā</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">aṇṇēṇaṁ bajjhaï</lem><rdg source="#Bh">aṇēṇaṁ cc (?) bajjhaï</rdg><rdg source="#N">annēṇaṁ bujjhaï</rdg><rdg wit="#J">avvēṇaṁvajjhaï</rdg></app> kaīhiṁ || 61 ||<note type="chaya"><lg><l>bhavati svabhāvō jātirvyatirēkaḥ punarviśēṣa-karaṇēna |</l><l>anyēna janaiḥ sadānyēna badhyatē kavibhiḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b61-1-62">
+          <p n="61.1" xml:id="ADa.61-1">
+	    <s><hi rend="bold">jāī</hi> jahā ||<note type="chaya"><p><s>jātiryathā ||</s></p></note></s>
+	  </p>
+          <lg n="62" xml:id="ADa.62" met="gāthā">
+	    <l>sira-dharia-<app><lem wit="#J" source="#N">kalasa</lem><rdg source="#Bh">kalasā</rdg></app>-<app type="substantive"><lem source="#Bh">ghōli<lb n="3"/>ra</lem><rdg wit="#J">tōli<lb n="3"/>ra</rdg><rdg source="#N2">tōli(ṇi)rā</rdg><rdg source="#N3">tōlia</rdg></app>-<app type="orthographic"><lem source="#Bh">bāhā</lem><rdg wit="#J" source="#N">vāhā</rdg></app>-jualāi gāma-<app><lem wit="#J" source="#N">taruṇīē</lem><rdg source="#Bh">taruṇiē</rdg></app> |</l>
+	    <l>maṇṇaï vilāsa-diṭṭhō <app type="substantive"><lem resp="#ed" type="conj">uvaṭṭhiaṁ</lem><rdg wit="#J">bhaïṭṭhiaṁ</rdg><rdg source="#Bh">bhaïṭṭhiaaṁ</rdg><rdg source="#N">bhaïṭṭhiaṁ(ō)</rdg></app><space type="binding-hole"/> pāmarō puhaviṁ || 62 ||<note type="chaya"><lg><l>śirō-dhr̥ta-kalaśa-ghūrṇanaśīla-bāhā-yugalayā grāma-taruṇyā |</l><l>manyatē vilāsa-dr̥ṣṭa upasthitāṁ pāmaraḥ pr̥thvīm ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b62-1-63">
+          <p xml:id="ADa.62-1" n="62.1">
+	    <s><app><lem wit="#J" source="#Bh"><hi rend="bold">vaïrēgō</hi></lem><rdgGrp type="orthographic"><rdg source="#N2">vaïrāgō (vaïrēō)</rdg><rdg source="#N3">baïrāgō (vaïrēō)</rdg></rdgGrp></app> jahā ||<note type="chaya"><p><s>vyatirēkō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="63" xml:id="ADa.63" met="gāthā">
+	    <l>dūsaha-<app><lem wit="#J" source="#Bh">paāva</lem><rdg source="#N">paā(bhā)va</rdg></app>-pasarō <app type="substantive"><lem resp="#ed" type="conj">sommō</lem><rdg wit="#J" source="#N #Bh">sōmō</rdg></app> <app><lem wit="#J" source="#Bh">saï</lem><rdg source="#N">sa(ja)i</rdg></app> <app><lem wit="#J" source="#Bh #N3">akhalia</lem><rdg source="#N2">aravalia</rdg></app>-<app><lem resp="#ed" type="conj">ppahō</lem><rdg wit="#J" source="#N #Bh">pahō</rdg></app> <app><lem wit="#J" source="#Bh">taṁsi</lem><rdg source="#N">tāsiṁ</rdg></app> |</l>
+	    <l><app><lem wit="#J" source="#N">ti</lem><rdg source="#Bh">tē</rdg></app><lb n="4"/>vva-jaḍā uṇa <app><lem resp="#ed" type="conj">doṇṇi vi</lem><rdg wit="#J" source="#N2">doṇṇa vi</rdg><rdg source="#Bh #N3">doṇha vi</rdg></app> ravi-<app type="substantive"><lem resp="#ed" type="conj">raaṇiarā</lem><rdg wit="#J" source="#Bh">raaraa</rdg><rdg source="#N">raa(ha)raa</rdg></app> haa-cchāā || 63<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>duḥsaha-pratāpa-prasaraḥ saumyaḥ sadāskhalita-pathastvamasi |</l><l>tīvra-jaḍau punaḥ dvāvapi ravi-rajanikarau hata-cchāyau ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="rasika">
+	<head type="toc" xml:id="emotional"><supplied resp="#ed">rasiō pajjāabhaṇiī a</supplied><label type="roman">rasiō pajjāabhaṇiī a</label></head>
+	<div type="block" xml:id="b64">
+          <lg n="64" xml:id="ADa.64" met="gāthā">
+	    <l>phuḍa-<app><lem wit="#J" source="#N #Bh" type="pc">siṁgārā</lem><rdg wit="#J" type="ac">siṁgāra</rdg></app>i-ra<g type="filler" subtype="marginal"/><space type="binding-hole"/>sō <app type="orthographic"><lem source="#N #Bh">rasiō</lem><rdg wit="#J">rasiu</rdg></app> aha bhaṇṇaē alaṁkārō |</l>
+	    <l>aṇṇa-<app><lem source="#N #Bh">vavaēsa</lem><rdg wit="#J">vavaēsu</rdg></app>-bhaṇiē viṇimmiō hōi <app type="orthographic"><lem source="#N #Bh">pajjāō</lem><rdg wit="#J">pajjāu</rdg></app> || 64<g ref="#filler"/> ||<note type="chaya"><lg><l>sphuṭa-śr̥ṅgārādi-rasō rasikō ’tha bhaṇyatē ’laṁkāraḥ |</l><l>anya-vyapadēśa-bhaṇitē vinirmitō bhavati paryāyaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b64-1-65">
+          <p xml:id="ADa.64-1" n="64.1">
+	    <s><pb n="7a"/><lb n="1"/><hi rend="bold"><app type="orthographic"><lem source="#N #Bh">rasiō</lem><rdg wit="#J">rasiu</rdg></app></hi> jahā ||<note type="chaya"><p><s>rasikō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="65" xml:id="ADa.65" met="gāthā">
+	    <l>dūī-viaḍḍha-vaaṇāṇu<app><lem resp="#ed" type="conj">baddha</lem><rdgGrp type="orthographic"><rdg source="#Bh">baṁdha</rdg><rdg wit="#J">vaṁdha</rdg></rdgGrp><rdgGrp type="orthographic"><rdg source="#N2">baṁdhā</rdg><rdg source="#N3">vaṁdhā</rdg></rdgGrp></app>-<app type="substantive"><lem resp="#ed" type="conj">hiaā</lem><rdg source="#Bh" type="conj">iarā</rdg><rdg source="#N">iaraṁ</rdg><rdg wit="#J">iara</rdg></app> viaṁbhiuṁ <app><lem resp="#ed" type="conj">thaḍḍhā</lem><rdg source="#N #Bh">thaddhā</rdg><rdg wit="#J">cchaḍḍhā</rdg></app> |</l>
+	    <l>paḍaï sa<space type="binding-hole"/>üṇṇassa <app><lem wit="#J" source="#N2">urē</lem><rdg source="#Bh" type="conj">uarē</rdg><rdg source="#N3">ua</rdg></app> <app type="orthographic"><lem source="#Bh #N3">rasaṁta</lem><rdg wit="#J" source="#N2">rasanta</rdg></app>-rasaṇā kuraṁgacchī || 65<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>dūtī-vidagdha-vacanānubaddhahr̥dayā vijr̥mbhya stabdhā |</l><l>patati sa-puṇyasyōrasi rasadraśanā kuraṅgākṣī ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b65-1-66">
+          <p xml:id="ADa.65-1" n="65.1">
+	    <s><hi rend="bold">pajjāa<app type="substantive"><lem resp="#ed" type="conj">bhaṇiī</lem><rdg wit="#J" source="#N">bhaṇaï</rdg><rdg source="#Bh">bhaṇṇaï</rdg></app></hi> jahā ||<note type="chaya"><p><s>paryāya-bhaṇitiryathā ||</s></p></note></s>
+	  </p>
+          <lg n="66" xml:id="ADa.66" met="gāthā">
+	    <l>garuāṇa <app type="substantive"><lem wit="#J" source="#Bh #N3">cōriāē</lem><rdg source="#N2">ggō (thō) riāē</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">ramaṁti tē</lem><rdg source="#Bh #N3">ramaṁti(ē)</rdg><rdg wit="#J">ramanti</rdg><rdg source="#N2">ramaṁti (ti)</rdg></app> <app type="substantive"><lem source="#Bh">paaḍa</lem><rdg wit="#J" source="#N">paaḍē</rdg></app>-<app><rdgGrp type="orthographic"><lem resp="#ed">raa</lem><rdg wit="#J" source="#N2">raya</rdg></rdgGrp><rdg source="#Bh #N3">raï</rdg></app>-rasaṁ ka<lb n="2"/>ttō |</l>
+	    <l>mā kuṇasu tassa dōsaṁ suṁdari visamaṭṭhiē kajjē || 66<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>gurūṇāṁ cōrikayā ramantē tē prakaṭa-rata-rasaṁ kutra |</l><l>mā kārṣīstasya dōṣaṁ sundari viṣamasthitē kāryē ||</l></lg></note></l>
+	  </lg>
+	</div>
+      </div><!-- section !-->
+
+      <div type="section" n="yathasamkhya">
+	<head type="toc" xml:id="matching"><supplied resp="#ed">jahāsaṁkhaṁ</supplied><label type="roman">jahāsaṅkhaṁ</label></head>
+	<div type="block" xml:id="b67">
+          <lg n="67" xml:id="ADa.67" met="gāthā">
+	    <l><app type="substantive"><lem resp="#ed" type="conj">jaha-bhaṇiaṁ bahuāṇaṁ</lem><rdg wit="#J" source="#Bh #N3">jahaṇia<space type="binding-hole"/>bhaṇṇaï vahuā</rdg><rdg source="#N2">jahaṇiaṁ bhaṇṇaï bahuā</rdg></app> parivāḍī-paaḍaṇaṁ <app><lem source="#N" wit="#J">jahāsaṁkhaṁ</lem><rdg source="#Bh">jahasaṁkhaṁ</rdg></app> |</l>
+	    <l>kiṁ puṇa <app type="orthographic"><lem source="#Bh">biuṇaṁ</lem><rdg wit="#J" source="#N">vi<add place="below">u</add>ṇa</rdg></app> <app><lem source="#Bh">tiuṇaṁ</lem><rdg wit="#J" source="#N2">ttiguṇaṁ</rdg><rdg source="#N3">tiguṇaṁ</rdg></app> caügguṇaṁ hōi <app type="orthographic"><lem wit="#J" source="#N">kavvammi</lem><rdg source="#Bh">kavvaṁmi</rdg></app> || 67 ||<note type="chaya"><lg><l>yathā-bhaṇitaṁ bahūnāṁ paripāṭi-prakaṭanaṁ yathāsaṁkhyam |</l><l>kiṁ punardviguṇaṁ triguṇaṁ caturguṇaṁ bhavati kāvyē ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b67-1-68">
+          <p xml:id="ADa.67-1" n="67.1">
+	    <s><hi rend="bold"><app><lem source="#Bh">biuṇō jahā ||</lem><rdg wit="#J" source="#N">viguṇō<g type="filler" subtype="marginal"/><lb n="3"/> jahā ||</rdg><rdg source="#BhD"/></app></hi><note type="chaya"><p><s>dviguṇō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="68" xml:id="ADa.68" met="gāthā">
+	    <l>haṁ<add place="below">sa</add>-sasi-kamala-<app type="orthographic"><lem resp="#ed">kuvalaa</lem><rdg wit="#J" source="#N #Bh #Ra">kuvalaya</rdg></app>-bhasala-muṇālāṇa <app type="substantive"><rdgGrp type="orthographic"><lem wit="#J" source="#N #Bh">ṇijjiā</lem><rdg source="#BhD">nijjiā</rdg></rdgGrp><rdg source="#Ra">ṇiggayā</rdg></app> lacchī |</l>
+	    <l><space type="binding-hole"/><app><lem wit="#J" source="#N #Bh">tissā</lem><rdg source="#Ra">tassā</rdg></app> gaï-muha-<app type="orthographic"><lem wit="#J" source="#N #Bh">karaala</lem><rdg source="#Ra">karayala</rdg></app>-<app type="orthographic"><lem wit="#J" source="#N #Bh">lōaṇa</lem><rdg source="#Ra">lōyaṇa</rdg></app>-<app type="orthographic"><lem wit="#J" source="#N #Bha">dhammella</lem><rdg source="#Ra">dhammilla</rdg></app>-<app><rdgGrp type="orthographic"><lem source="#N #Bh #Ra">bāhāhiṁ</lem><rdg wit="#J" type="pc">vāhāhiṁ</rdg></rdgGrp><rdg wit="#J" type="ac">vāhēhiṁ</rdg></app> || 68 ||<note type="chaya"><lg><l>haṁsa-śaśi-kamala-kuvalaya-bhr̥ṅga-mr̥ṇālānāṁ nirjitā lakṣmī |</l><l>tasyā gati-mukha-karatala-lōcana-dhammilla-bāhubhiḥ ||</l></lg></note><note type="reference" xml:lang="eng">Quoted in <title xml:lang="pra-Latn">Rasāulagāhākōsō</title> no. 138 (no. 11 in the <foreign xml:lang="pra-Latn">bālālāyaṇṇavajjā</foreign>) = <hi rend="bold">Ra</hi>.</note></l>
+	  </lg>
+        </div>
+
+	<div type="block" xml:id="b68-1-69">
+          <p xml:id="ADa.68-1" n="68.1">
+	    <s><hi rend="bold"><app><lem wit="#J" type="pc" source="#Bh">tiuṇō</lem><rdg wit="#J" type="ac">tiuṇa</rdg><rdg source="#N">taüṇō</rdg></app></hi> jahā ||<note type="chaya"><p><s>triguṇō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="69" xml:id="ADa.69" met="gāthā">
+	    <l>jō vahaï vimala-vellahala-kasaṇa-<lb n="4"/>sia-<app type="substantive"><lem resp="#ed" type="conj">sari-umā</lem><rdg wit="#J" source="#N">sarisiā</rdg><rdg source="#Bh" type="conj">sariā</rdg></app>-visa-<app><lem source="#Bh" type="conj">miaṁkaṁ</lem><rdgGrp type="orthographic"><rdg wit="#J" source="#N2">miaṁkō</rdg><rdg source="#N3">miyaṁkō</rdg></rdgGrp></app> |</l>
+	    <l><app type="substantive"><lem resp="#ed" type="conj">muddhaṁka-kaṁdharā</lem><rdg wit="#J">muddhaddhakhaṁparā</rdg><rdg source="#N2">muddhaddharayaṇīkara</rdg><rdg source="#Bh">muddhaddharaaṇiara</rdg><rdg source="#N3">muddhaddharayaṇīara</rdg></app>-<app type="orthographic"><lem wit="#J" source="#N #Bh">maüli</lem><rdg source="#BhD">mauli</rdg></app>-<app type="substantive"><lem source="#Bh #N3" type="conj">saṁsiaṁ</lem><rdg wit="#J" source="#N2">saṁsiē</rdg></app> <app><lem wit="#J" type="pc" source="#N #Bh">taṁ</lem><rdg wit="#J" type="pc">tē</rdg></app><g type="filler" subtype="marginal"/><space type="binding-hole"/> sivaṁ <app><lem resp="#ed">ṇamaha</lem><rdg wit="#J" source="#N #Bh">ṇavaha</rdg></app> || 69 ||<note type="chaya"><lg><l>yō vahati vimala-kōmala-kr̥ṣṇa-sita-saridumā-viṣa-mr̥gāṅkam |</l><l>mūrdhāṅka-kandharā-mauli-saṁśritaṁ śivaṁ namata ||</l></lg></note></l>
+	  </lg>
+        </div>
+
+	<div type="block" xml:id="b69-1-70">
+          <p xml:id="ADa.69-1" n="69.1">
+	    <s><hi rend="bold">caügguṇō</hi> jahā ||<note type="chaya"><p><s>caturguṇō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="70" xml:id="ADa.70" met="gāthā">
+	    <l><app><lem wit="#J" source="#N">tīē</lem><rdg source="#Bh">tiē</rdg></app> sama-maüa-<app type="orthographic"><lem resp="#ed">dīhēhi</lem><rdg wit="#J" source="#N #Bh">dīhēhiṁ</rdg></app> <app><lem resp="#ed" type="conj">ṇimmalātaṁba</lem><rdg source="#Bh">ṇimmalataṁba</rdg><rdg source="#N">ṇimmalāaṁba</rdg><rdg wit="#J">ṇimmalā<del rend="strikeout">i</del>aṁca</rdg></app>-dhavala-sōhēhiṁ |</l>
+	    <l>ḍasaṇā<g type="filler" subtype="marginal"/><pb n="7b"/><lb n="1"/>hara-ṇaaṇēhiṁ <app type="orthographic"><lem resp="#ed">jiāi</lem><rdg wit="#J" source="#N #Bh">jiāiṁ</rdg></app> maṇi-<app><lem wit="#J">javaa</lem><rdg source="#N">javaya</rdg><rdg source="#Bh">jāvaa</rdg><note xml:lang="eng">Possibly <foreign xml:lang="san-Latn">jāva°</foreign>, as <foreign xml:lang="pra-Latn">javaa°</foreign>/<foreign xml:lang="san-Latn">yavaka°</foreign> is unattested.</note></app>-kamalāiṁ || 70<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>tasyāḥ sama-mr̥du-dīrghairnirmalātāmra-dhavala-śōbhaiḥ |</l><l>daśanādhara-nayanairjitāni maṇi-yāvaka-kamalāni ||</l></lg></note></l>
+	  </lg>
+        </div>
+      </div>
+
+      <div type="section" n="samāhita">
+	<head type="toc" xml:id="coming-together"><supplied resp="#ed">samāhiō virōhō a</supplied><label type="roman">samāhiaṁ virōhō a</label></head>
+	<div type="block" xml:id="b71">
+          <lg n="71" xml:id="ADa.71" met="gāthā">
+	    <l><app type="substantive"><lem source="#Bh #N3" type="conj">aṇavekkhia</lem><rdg wit="#J">attakhia</rdg><rdg source="#N2">anna (ṇavē) kkhia</rdg></app>-<app><lem wit="#J" source="#Bh #N3">patta</lem><rdg source="#N2">patra (vanna? patta?)</rdg></app>-sa<space type="binding-hole"/>hāa-<app><lem source="#N #Bh">saṁpaāē</lem><rdg wit="#J">saṁpa<del rend="strikeout">yā</del>āē</rdg></app> <app><lem source="#N #Bh" type="conj">samāhiō</lem><rdg wit="#J">samāhiaṁ</rdg></app> hōi |</l>
+	    <l>guṇa-kiriāṇa virōhēṇa <app><lem source="#N #Bh">ēsa</lem><rdg wit="#J">asa</rdg></app> <app><lem source="#N #Bh">bhaṇiō</lem><rdg wit="#J">bhaṇiaṁ</rdg></app> virōhō tti || 71 ||<note type="chaya"><lg><l>anapēkṣita-prāpta-sahāya-saṁpadā samāhitō bhavati |</l><l>guṇa-kriyānāṁ virōdhēnaiṣa bhaṇitō virōdha iti ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b71-1-72">
+          <p xml:id="ADa.71-1" n="71.1">
+	    <s><hi rend="bold">samā<lb n="2"/>hiō</hi> jahā<app type="orthographic"><lem resp="#ed"> ||</lem><rdg wit="#J"> |</rdg></app><note type="chaya"><p><s>samāhitō yathā |</s></p></note></s>
+	  </p>
+
+          <lg n="72" xml:id="ADa.72" met="gāthā">
+	    <l><app type="orthographic"><lem source="#Bh">accaṁta</lem><rdg wit="#J" source="#N">accanta</rdg></app>-kuvia-<app><lem wit="#J" source="#Bh">pia<add place="above">a</add>ma</lem><rdg source="#N">piaava (ma)</rdg></app>-<app type="orthographic"><lem source="#Bh #N3">pasāaṇatthaṁ</lem><rdg wit="#J" source="#N2">pasāyaṇatthaṁ</rdg></app> <app><lem source="#Bh" type="conj">paattamāṇīē</lem><rdg wit="#J" source="#N">paaḍamāṇīē</rdg><rdg source="#BhD">paattamāṇiē</rdg></app> |</l>
+	    <l>ui<space type="binding-hole"/>ō <app><lem wit="#J" source="#N #Bh">caṁdō</lem><rdg source="#BhD">caṁḍō</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">vitaō</lem><rdg wit="#J" source="#N">vitatō</rdg><rdg source="#N">vi tatō</rdg><rdg source="#Bh">vi tattō</rdg></app> a pasariō malaa-gaṁdhavahō || 72<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>atyanta-kupita-priyatama-prasādanārthaṁ pravartamānāyām |</l><l>uditaścandrō vitataśca prasr̥tō malaya-gandhavahaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b72-1-73">
+          <p xml:id="ADa.72-1" n="72.1">
+	    <s><hi rend="bold">virōhō</hi> jahā ||<note type="chaya"><p><s>virōdhō yathā |</s></p></note></s>
+	  </p>
+          <lg n="73" xml:id="ADa.73" met="gāthā">
+	    <l>tujjha jasō hara-sasahara-samujjalō sa<lb n="3"/>ala-<app type="substantive"><lem wit="#J">pavaṇia</lem><rdg source="#Bh">ṇavaṇia</rdg><rdg source="#N">(ya)va(ya?)ṇia</rdg></app><app><lem resp="#ed" type="conj">diḍhō</lem><rdg wit="#J" source="#N #Bh">diḍhaṁ</rdg></app> <app><lem wit="#J" source="#N3">vi</lem><rdg source="#Bh">pi</rdg><rdg source="#N2">mavi</rdg></app> |</l>
+	    <l><app><lem wit="#J" source="#Bh #N3">maïlaï</lem><rdg source="#N2">maïlaṁ (i)</rdg></app> <app><lem resp="#ed">ṇavaraṁ</lem><rdg wit="#J">ṇavaï</rdg><rdg source="#Bh #N3">ṇavara</rdg><rdg source="#N2">ṇa(ha)vaï</rdg></app> vara-<app><lem wit="#J" source="#N #Bh">vēri</lem><rdg source="#BhD">vērī</rdg></app>-vīra-vahu-vaaṇa-<app><lem wit="#J" source="#Bh">ka<space type="binding-hole"/>malāiṁ</lem><rdg source="#N">kamalāhaṁ</rdg></app> || 73<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>tava yaśō hara-śaśadhara-samujjvalaḥ sakala-pravaṇita-dr̥ṣṭō ’pi |</l><l>malinayati kēvalaṁ vara-vairi-vadhū-vadana-kamalāni ||</l></lg></note></l>
+	  </lg>
+        </div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="sandeha">
+	<head type="toc" xml:id="doubt"><supplied resp="#ed">saṁdēhō</supplied><label type="roman">sandēhō</label></head>
+        <div type="block" xml:id="b74">
+          <lg n="74" xml:id="ADa.74" met="gāthā">
+	    <l>uvamāṇēṇa <app type="orthographic"><lem resp="#ed">sarūvaṁ</lem><rdg wit="#J" source="#N #Bh">sarūaṁ</rdg></app> <app><lem wit="#J" source="#N2">bhaṇiūṇaṁ</lem><rdg source="#Bh #N3">bhaṇiūṇa</rdg></app> <app type="substantive"><lem wit="#J" source="#N #BhD">bhassaē</lem><rdg source="#Bh">bhasssaē</rdg><rdg resp="#ed" type="conj">bhaṇṇaē</rdg></app> jahiṁ <app type="orthographic"><lem source="#N #Bh">bhēō</lem><rdg wit="#J">bhēu</rdg></app> |</l>
+	    <l>thui-karaṇēṇaṁ saṁdēha-saṁsiō<g type="filler" subtype="marginal"/> sō hu saṁ<lb n="4"/>dēhō || 74<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>upamānēna sarūpaṁ bhaṇitvā bhāṣyatē yatra bhēdaḥ |</l><l>stutikaraṇēṇa saṁdēhasaṁśritaḥ sa khalu saṁdēhaḥ ||</l></lg></note></l>
+	  </lg>
+        </div>
+
+	<div type="block" xml:id="b74-1-75">
+          <p xml:id="ADa.74-1" n="74.1">
+	    <s><hi rend="bold">saṁdēhō</hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>saṁdēhō yathā |</s></p></note></s>
+	  </p>
+          <lg n="75" xml:id="ADa.75" met="gāthā">
+	    <l>kiṁ kamalamiṇaṁ <app type="substantive"><lem source="#Ji">ṇa hu taṁ</lem><rdg resp="#N #Bh" type="conj">(ṇō) taṁ</rdg><rdg wit="#J">taṁ</rdg></app> sa<app type="substantive"><lem wit="#J" source="#N #Bh">kēsaraṁ</lem><rdg source="#Ji">kaṁṭayaṁ</rdg></app> kiṁ sa<g type="filler" subtype="marginal"/><space type="binding-hole"/>sī ṇa <app type="substantive"><lem wit="#J" source="#N #Bh">tattha</lem><rdg source="#Ji">ṇatthi</rdg></app> <app type="orthographic"><lem source="#N #Bh">maō</lem><rdg wit="#J">maü</rdg></app> |</l>
+	    <l>diṭṭhaṁ <app type="substantive"><lem wit="#J" source="#N #Bh">sahi tujjha</lem><rdg source="#Ji">piē tuha</rdg></app> muhaṁ sa<app type="substantive"><lem wit="#J" source="#N">saṁsaaṁ</lem><rdg source="#Ji">saṁkiyaṁ</rdg><rdg source="#Bh">saṁsaaṁi</rdg></app> <app type="substantive"><lem wit="#J" source="#N #Bh">ajja</lem><rdg source="#Ji">kajja</rdg><rdg source="#BhD">ajjha</rdg></app> taruṇēhiṁ || 75 ||<note type="chaya"><lg><l>kiṁ kamalamētattat sa-kēsaraṁ kiṁ śaśī na tatra mr̥gaḥ |</l><l>dr̥ṣṭaṁ sakhi tava mukhaṁ sa-saṁśayamadya taruṇaiḥ ||</l></lg></note><note type="reference" xml:lang="eng">Quoted in <title xml:lang="pra-Latn">Gāhārayaṇakōsō</title> v. 461 (= <hi rend="bold">Ji</hi>).</note></l>
+	  </lg>
+	</div>
+      </div>
+
+      <div type="section" n="vibhavana">
+	<head type="toc" xml:id="production"><supplied resp="#ed">vibhāvaṇā</supplied><label type="roman">vibhāvaṇā</label></head>
+        <div type="block" xml:id="b76">
+          <lg n="76" xml:id="ADa.76" met="gāthā">
+	    <l><app type="substantive"><lem resp="#ed" type="conj">ṇa tti</lem><rdgGrp type="orthographic"><rdg wit="#J" source="#N">ṇatthi</rdg><rdg source="#Bh">natthi</rdg></rdgGrp></app> <app type="substantive"><lem resp="#ed" type="conj">vihēuṁ</lem><rdgGrp type="orthographic"><rdg source="#N #Bh">vihēō</rdg><rdg wit="#J">vihēu</rdg></rdgGrp><rdg source="#BhD">viēhō</rdg></app> kiriā<app type="substantive"><lem resp="#ed" type="conj">rahiassa</lem><rdg wit="#J" source="#N #Bh">rasiassa</rdg></app><pb n="8a"/><lb n="1"/> vi hōi <app type="substantive"><lem source="#Bh">jattha</lem><rdg wit="#J">javva<del rend="strikeout">ï</del></rdg><rdg source="#N">jacca</rdg></app> phala<app type="substantive"><lem resp="#ed" type="conj">siddhī</lem><rdg wit="#J" source="#N #Bh">riddhī</rdg></app> |</l>
+	    <l>bhaṇṇaï vibhāvaṇā <app><lem source="#N">sā</lem><rdg wit="#J" source="#Bh">sō</rdg></app> kavvālaṁkāraïttē<space type="binding-hole"/>hiṁ || 76<app type="orthographic"><lem resp="#ed"> ||</lem><rdg wit="#J"> |</rdg></app><note type="chaya"><lg><l>nēti vidhāya kriyārahitasyāpi bhavati yatra phalasiddhiḥ |</l><l>bhaṇyatē vibhāvanā sā kāvyālaṁkārikaiḥ ||</l></lg></note></l>
+	  </lg>
+        </div>
+	<div type="block" xml:id="b76-1-77">
+          <p xml:id="ADa.76-1" n="76.1">
+	    <s><hi rend="bold">vibhāvaṇā</hi> jahā ||<note type="chaya"><p><s>vibhāvanā yathā ||</s></p></note></s>
+	  </p>
+          <lg n="77" xml:id="ADa.77" met="gāthā">
+	    <l>vaḍḍhaï a-sitta-mūlō <app type="substantive"><lem type="conj">aṇuppaaṁtō vi</lem><rdg wit="#J">aṇupaaṁtōi</rdg><rdg source="#N2">aṇupaaraṁtāi</rdg><rdg source="#Bh">apaō hōṁtō vi</rdg><rdg source="#N3">aṇupaō hōṁtō vi</rdg><note xml:lang="eng">The conjecture is due to Csaba Dezső.</note></app> pasaraï ṇahammi<app type="orthographic"><lem source="#N #Bh"> |</lem><rdg source="#J"/></app></l>
+	    <l><app type="substantive"><lem resp="#ed" type="conj">agahagaō vi akaṇhō</lem><rdg source="#N">saggaṁ gaō vi akaṇhō</rdg><rdg wit="#J"><space quantity="1" unit="syllable"/>gaüviakaṇhō</rdg><rdg source="#Bh">gaō via kaṇhō</rdg></app> adhōa-<lb n="2"/>vimalō jasō tujjha || 77<app type="orthographic"><lem source="#N #Bh"> ||</lem><rdg wit="#J"> |</rdg></app><note type="chaya"><lg><l>vardhatē ’sikta-mūlamanutpatannapi prasarati nabhasi |</l><l>a-graha-gatō ’pyakr̥ṣṇō adhauta-vimalō yaśastava ||</l></lg></note></l>
+	  </lg>
+	</div>
+      </div><!-- section !-->
+
+      <div type="section" n="bhava">
+	<head type="toc" xml:id="feeling"><supplied resp="#ed">bhāvaō</supplied><label type="roman">bhāvaō</label></head>
+        <div type="block" xml:id="b78">
+          <lg n="78" xml:id="ADa.78" met="gāthā">
+	    <l><app type="orthographic"><lem source="#Bh #N3">aṇṇō</lem><rdg source="#N2" wit="#J">annō</rdg></app> <app type="orthographic"><lem resp="#ed">ccia</lem><rdg wit="#J" source="#N #Bh">cia</rdg></app> <app><lem source="#Bh #N3">uttaraō</lem><rdg wit="#J" source="#N2">utaralli</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">jaṁ bhāvejjaï</lem><rdg source="#Bh #N3">a jattha bhāvaï</rdg><rdg wit="#J" source="#N2">aājaasāvāi</rdg></app> <app type="substantive"><lem source="#Bh #N3">sa bhāvaō</lem><rdg source="#N2" wit="#J">taṁ<space type="binding-hole"/>sasaṁ</rdg></app> <app type="substantive"><lem source="#Bh #N3">bhaṇiō</lem><rdg source="#N2">jaṇiuṁ</rdg><rdg wit="#J">jaṇiu</rdg></app> |</l>
+	    <l><app><lem source="#Bh #N3">duvihō</lem><rdg wit="#J" source="#N2">ḍivihō</rdg></app> <app><lem wit="#J" source="#N2">hōi</lem><rdg source="#Bh #N3">hu hōi</rdg></app> jaha <app><lem wit="#J" source="#N2">tahā</lem><rdg source="#Bh #N3">taha</rdg></app> <app type="substantive"><lem source="#Bh #N3">sāhijjaṁtaṁ</lem><rdg wit="#J">sāhiaṁbhaṁ</rdg><rdg source="#N2">sāhiaṁ taṁ</rdg></app> ṇisāmēha || 78 ||<note type="chaya"><lg><l>anya ēva uttarataḥ yadbhāvyatē sa bhāvakō bhaṇitaḥ |</l><l>dvividhō bhavati yathā tathā śiṣyamānaṁ niśāmayata ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b79">
+          <lg n="79" xml:id="ADa.79" met="gāthā">
+	    <l><app><lem source="#Bh">kassa i</lem><rdg wit="#J">kasaï</rdg><rdg source="#N">kataï</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">vaaṇēhi</lem><rdgGrp type="orthographic"><rdg wit="#J" source="#N">vaaṇāi</rdg><rdg source="#Bh">vaaṇāim̐</rdg><rdg source="#BhD">vaṇaāī</rdg></rdgGrp></app> <app><lem source="#N">jahiṁ</lem><rdg wit="#J" source="#Bh">tahiṁ</rdg></app> <app type="substantive"><lem wit="#J" source="#N">asuēhiṁ</lem><rdg source="#Bh">hu suēhiṁ</rdg></app> <app type="orthographic"><lem resp="#ed">uttarēhi</lem><rdg source="#Bh">uttarēhim̐</rdg><rdg source="#BhD">uttarēhī</rdg><rdg wit="#J" source="#N">uttarēhiṁ</rdg></app><g type="filler" subtype="marginal"/><lb n="3"/> <app type="orthographic"><lem source="#N">ṇajjaṁti</lem><rdg wit="#J">ṇajjanti</rdg><rdg source="#Bh">najjaṁti</rdg></app> |</l>
+	    <l><app type="substantive"><lem resp="#ed" type="conj">hiaaṁtarammi</lem><rdg wit="#J">sāuhiṁ tarammi</rdg><rdg source="#N">sōuhiṁ tarammi</rdg><rdg source="#Bh" type="conj">abbhiṁtarammi</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">ahiaṁ</lem><rdg wit="#J" source="#N">uhiṁa</rdg><rdg source="#Bh">ṇiahiaa</rdg></app> <app><lem resp="#ed">gūḍhā bhāvā</lem><rdg wit="#J" source="#N #Bh">gūḍhabhāvō</rdg></app> <app type="substantive"><lem source="#N">sa āuttō</lem><rdg wit="#J">aā uttō</rdg><rdg source="#Bh">tahā uttō</rdg></app> || 79 ||<note type="chaya"><lg><l>kasyacidvacanairyatrāśrutairuttarairjñāyantē |</l><l>hr̥dayāntarē ’dhikaṁ gūḍhā bhāvāḥ sa āvr̥ttaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b80">
+          <lg n="80" xml:id="ADa.80" met="gāthā">
+	    <l><app type="substantive"><lem resp="#ed" type="conj">aṇṇaṁ</lem><rdg wit="#J" source="#N #Bh">jassa</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">bhaṇiūṇa</lem><rdg wit="#J" source="#N"><space type="binding-hole"/>haṇaīhiṁ</rdg><rdgGrp type="orthographic"><rdg source="#Bh">bhaṇiīhim̐</rdg><rdg source="#BhD">bhaṇiīhī</rdg></rdgGrp></app> <app type="substantive"><lem resp="#ed" type="conj">taō aṇṇō</lem><rdg wit="#J">aṇṇōṇaṇṇō</rdg><rdg source="#Bh">aṇṇō aṇṇō</rdg><rdg source="#N">aṇṇaṇō ṇa ’ṇṇō</rdg></app> <app><lem source="#Bh">paaḍijjaē</lem><rdg wit="#J" source="#N">paaḍiajaē</rdg></app> jahiṁ atthō |</l>
+	    <l>aṇṇāvaēsa-ṇāmō <app type="substantive"><lem resp="#ed" type="conj">sō siṭṭhō</lem><rdg source="#N" type="conj">sō siddhō</rdg><rdg wit="#J" source="#Bh">siṭṭhō</rdg></app> <app type="substantive"><lem source="#Bh">sattha</lem><rdg wit="#J" source="#N">attha</rdg></app>ārēhiṁ || 80 ||<note type="chaya"><lg><l>anyadbhaṇitvā tatō ’nyō prakaṭīkriyatē yatrārthaḥ |</l><l>anyāpadēśa-nāmaḥ śiṣṭaḥ śāstrakāraiḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b80-1-81">
+          <p xml:id="ADa.80-1" n="80.1">
+	    <s><hi rend="bold"><app><lem resp="#ed" type="conj">āuālaṁkārō</lem><rdg wit="#J" source="#Bh">āualaṁ<lb n="4"/>kārō</rdg><rdg source="#N">ātura alaṁkārō</rdg></app></hi> jahā ||<note type="chaya"><p><s>āvr̥ttālaṅkārō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="81" xml:id="ADa.81" met="gāthā">
+	    <l>hā hā vihūa-<app type="substantive"><lem resp="#ed" type="conj">kara-kisalaāhi</lem><rdg source="#Bh">karaalaā</rdg><rdg wit="#J" source="#N">karaalā</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">lahiūṇa aṁsuaṁ</lem><rdg source="#Bh">lahia aṁsuaṁ</rdg><rdg wit="#J">lahiasuaṁ</rdg><rdg source="#N">lahiaṁ suaṁ</rdg></app> <app><lem wit="#J">ḍaddhaṁ</lem><rdg source="#N #Bh">ḍaḍḍhaṁ</rdg></app> |</l>
+	    <l>paḍiā gō<g type="filler" subtype="marginal"/><space type="binding-hole"/>lā-<app type="substantive"><lem resp="#ed" type="conj">ūrē</lem><rdg wit="#J" source="#N">turēṇa</rdg><rdg source="#Bh">ūrē ṇaṁ</rdg></app> <app><lem resp="#ed" type="conj">sarasa-misēṇaṁ</lem><rdg wit="#J" source="#N">sarasēṇa misēṇa</rdg><rdg source="#Bh">sarasēṇa misēṇaṁ</rdg></app> halia-<app><lem wit="#J" source="#N">soṇhā</lem><rdg source="#Bh">suṇhā</rdg></app> || 81<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>hā hā vidhūta-kara-kisalābhyāṁ labdhvāṁśukaṁ daggham |</l><l>patitā gōdāvarī-pūrē sarasa-miṣēṇa halika-snuṣā ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b81-1-82">
+          <p xml:id="ADa.81-1" n="81.1">
+	    <s><hi rend="bold">aṇṇāvaēsō</hi> jahā ||<note type="chaya"><p><s>anyāpadēśō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="82" xml:id="ADa.82" met="gāthā">
+	    <l><app type="substantive"><lem source="#Bh">aṇṇassa baṁdha</lem><rdgGrp type="orthographic"><rdg source="#N">aṇṇē saṁbaṁdha</rdg><rdg wit="#J">aṇṇē saṁvaṁdha</rdg></rdgGrp><rdg source="#BhD">aṇṇaassa baṁdha</rdg></app> bhōiṇi <app type="substantive"><lem resp="#ed" type="conj">ṇava-vacchara-se<pb n="8b"/>lliaṁ</lem><rdg wit="#J">ṇavavacchaale<pb n="8b"/><lb n="1"/>llaaṁ</rdg><rdg source="#N">ṇavavacchaaseṇṇaaṁ</rdg><rdg source="#Bh">ṇavavacchaaselliaṁ</rdg><rdg source="#BhD">ṇavavaccaaaselliaṁ</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">baïllammi</lem><rdgGrp type="orthographic"><rdg source="#N #Bh">baïllassa</rdg><rdg wit="#J">vaïllassa</rdg></rdgGrp></app> |</l>
+	    <l>ālōa<app type="substantive"><lem source="#N #Bh" type="conj">metta</lem><rdg wit="#J" source="#N">vatta</rdg><rdg source="#BhD">mettā</rdg></app><app><lem resp="#ed">suhaō</lem><rdg wit="#J" source="#N #Bh">suhavō</rdg></app> <app><lem wit="#J" source="#N #BhD">ṇa</lem><rdg source="#Bh">ṇō</rdg></app> kajja<app type="substantive"><lem source="#N #Bh">karaṇa</lem><rdg wit="#J">kara</rdg></app>kkhamō ēsō || 82<space type="binding-hole"/><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>anyasya badhāna bhōjini nava-vatsara-vatsikāṁ balīvardē |</l><l>ālōka-mātra-subhagō na kārya-karaṇa-kṣama ēṣaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+      
+      <div type="section" n="arthantaranyasaparikara">
+	<head type="toc" xml:id="corroboration"><supplied resp="#ed">atthaṁtaraṇṇāsō aṇṇapariarō a</supplied><label type="roman">atthantaraṇṇāsō aṇṇapariarō a</label></head>
+	<div type="block" xml:id="b83">
+          <lg n="83" xml:id="ADa.83" met="gāthā">
+	    <l><supplied resp="#ed">atthaṁtara-ṇāsō hōi khēvaṇaṁ</supplied> puvva-bhaṇia-<app type="substantive"><lem resp="#ed" type="conj">sarisassa</lem><rdg wit="#J" source="#N #Bh">sarisammi</rdg></app><supplied resp="#ed"> |</supplied></l>
+	    <l><app type="substantive"><lem resp="#ed" type="conj">vatthūṇaṁ</lem><rdg wit="#J">vatthūṇā</rdg><rdg source="#Bh">vatthummi</rdg><rdg source="#N">vatthuṇṇi</rdg></app> bhaṇaṇaṁ <app><lem wit="#J">taha <del rend="strikeout">ṇa</del><add place="above">a</add></lem><rdg source="#N">taha aṇṇa?</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">pariarē</lem><rdg wit="#J" source="#N">pariarō</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">aṇṇa</lem><rdg wit="#J">ṇasaa</rdg><rdg source="#N">ṇa sa</rdg></app><app type="orthographic"><lem source="#N">pariariō</lem><rdg wit="#J">pariariu</rdg></app><app><note xml:lang="eng">Bhayani reconstructed this verse as follows: <foreign xml:lang="pra-Latn">puvvabhaṇiasarisammi vatthummi | tassa vivariaatthabhaṇaṇaṁ sō aṇṇō ||</foreign>.</note></app><supplied resp="#ed"> || 83 ||</supplied><note type="chaya"><lg><l>arthāntaranyāsō bhavati kṣēpaṇaṁ pūrva-bhaṇita-sadr̥śasya |</l><l>vastūnāṁ bhaṇanaṁ tathā ca parikarē anyaparikr̥taḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+	<div type="block" xml:id="b83-1-84">
+          <p xml:id="ADa.83-1" n="83.1">
+	    <s><hi rend="bold"><app><lem source="#N" type="conj">atthaṁtara-ṇāsō</lem><rdg wit="#J">atthaṁvaṇāsō</rdg></app></hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>arthāntaranyāsō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="84" xml:id="ADa.84" met="gāthā">
+	    <l><app><lem source="#N #Bh">vipphuraï</lem><rdg wit="#J">viphuraï</rdg></app> <app type="orthographic"><lem wit="#J" source="#N #Bh"><add place="above">ravī</add></lem></app> u<lb n="2"/>aāalammi ṇahu attha-mahihara-<app><lem resp="#ed">siraṭṭhō</lem><rdg wit="#J" source="#N #Bh">siratthō</rdg></app><supplied resp="#ed"> |</supplied></l>
+	    <l>tēaṁsiṇō vi tēaṁ lahaṁ<g type="filler" subtype="marginal"/><space type="binding-hole"/>ti <app><lem source="#N #Bh">ṭhāṇaṁ</lem><rdg wit="#J">ṭṭhāṇaṁ</rdg></app> lahēūṇa || <app><lem source="#Bh #N3">84</lem><rdg wit="#J" source="#N2">83</rdg></app> ||<note type="chaya"><lg><l>visphurati ravirudayācalē na khalvastamahīdhara-śiraḥ-sthaḥ |</l><l>tējasvinō ’pi tējō labhantē sthānaṁ labdhvā ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b84-1-85">
+          <p xml:id="ADa.84-1" n="84.1">
+	    <s><hi rend="bold">aṇṇapariarō</hi> jahā ||<note type="chaya"><p><s>anyaparikarō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="85" xml:id="ADa.85" met="gāthā">
+	    <l><app><rdgGrp type="orthographic"><lem wit="#J">turiāi</lem><rdg source="#N">turiyāi</rdg></rdgGrp><rdg source="#Bh">turiyāē</rdg></app> <app><rdgGrp type="orthographic"><lem resp="#ed">turia</lem><rdg source="#N #Bh" type="conj">turiya</rdg></rdgGrp><rdg wit="#J">ria</rdg></app>-gamaṇō <app type="orthographic"><lem source="#N #Bh">ṇiaṁba</lem><rdg wit="#J">ṇiaṁva</rdg></app>-bha<del rend="strikeout">ma</del>ra-<app><rdgGrp type="orthographic"><lem wit="#J">maṁtharāi</lem><rdg source="#N">mantharāi</rdg></rdgGrp><rdg source="#Bh">maṁtharāē</rdg></app> <app type="substantive"><lem wit="#J" source="#N">khalia</lem><rdg source="#Bh">salīla</rdg></app>-<app type="orthographic"><lem source="#N #Bh">paō</lem><rdg wit="#J">paü</rdg></app> |</l>
+	    <l><lb n="3"/>maggēṇa tīa vaccaï <app><lem source="#Bh">pellāvellīē</lem><rdg wit="#J" source="#N">pellāvallīa</rdg><rdg source="#BhD">pellāvellāē</rdg></app> <app><lem wit="#J" type="pc">taruṇa</lem><rdg wit="#J" type="ac" source="#N #Bh">taruṇi</rdg></app>-<app><lem resp="#ed" type="conj">aṇō</lem><rdg wit="#J" source="#N #Bh">jaṇō</rdg></app> || <app><lem source="#Bh #N3">85</lem><rdg wit="#J" source="#N2">84</rdg></app> ||<note type="chaya"><lg><l>tvaritāyāstvarita-gamanō nitamba-bhara-mantharāyāḥ skhalita-padaḥ |</l><l>mārgēṇa tasyā vrajatyākulatayā taruṇa-janaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="sahoktiurja">
+      	<head type="toc" xml:id="concomitance"><supplied resp="#ed">sahottī ujjā a</supplied><label type="roman">sahottī ujjā a</label></head>
+	<div type="block" xml:id="b86">
+          <lg n="86" xml:id="ADa.86" met="gāthā">
+	    <l><app type="orthographic"><lem source="#N #Bh">bahu</lem><rdg wit="#J">vahu</rdg></app>-vatthu cci<space type="binding-hole"/>a kiriā-samakāla-paāsaṇaṁ <app type="substantive"><lem resp="#ed" type="conj">sahotti tti</lem><rdg wit="#J" source="#N">sahōutti</rdg><rdg source="#Bh">u sahaütti</rdg></app> |</l>
+	    <l>guru-<app type="substantive"><lem resp="#ed" type="conj">vīra-āi</lem><rdg source="#Bh">vīraāē</rdg><rdg wit="#J" source="#N">vīrajāi</rdg></app><app><lem source="#N #Bh">raïō</lem><rdg wit="#J">raïā</rdg></app> jāaï ujjā-alaṁkārō || <app><lem source="#Bh #N3">86</lem><rdg wit="#J" source="#N2">85</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>bahu-vastvēva kriyā-sama-kāla-prakāśanaṁ sahōktiriti |</l><l>guru-vīryādi-racitō jāyata ūrjōlaṁkāraḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b86-1-87">
+          <p xml:id="ADa.86-1" n="86.1">
+	    <s><hi rend="bold"><app><lem source="#Bh">ujjā</lem><rdg wit="#J">sujjha</rdg><rdg source="#N">ujjā (?ddhā)</rdg></app><app><lem wit="#J" source="#N">laṁ<lb n="4"/>kārō</lem><rdg source="#Bh"/></app></hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>ūrjōlaṁkārō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="87" xml:id="ADa.87" met="gāthā">
+	    <l><app><lem source="#Bh">vīsatthō</lem><rdg wit="#J" source="#N">vīsattha</rdg></app> <app><lem source="#N #Bh">ccia</lem><rdg wit="#J">vvia</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">geṇhaü</lem><rdg source="#N #Bh" wit="#J">geṇhasu</rdg></app> <app><lem source="#N #Bh" type="conj">vaïri</lem><rdg wit="#J">vaïvi</rdg></app>-<app><lem wit="#J" type="ac">aṇō</lem><rdg wit="#J" type="pc">aṇā</rdg><rdg source="#N #Bh">aṇē</rdg></app> vegga-<app><lem wit="#J" source="#N">ṇiviḍiaṁ</lem><rdg source="#BhD">(?)viḍiaṁ</rdg><rdg source="#Bh">ṇivaḍiaṁ</rdg></app> kha<g type="filler" subtype="marginal"/><space type="binding-hole"/>ggaṁ |</l>
+	    <l><app type="substantive"><rdgGrp type="orthographic"><lem resp="#ed">paharaṁtaṁ</lem><rdg wit="#J">paharantaṁ</rdg></rdgGrp><rdg source="#N">paharaṁttaṁ</rdg><rdg source="#Bh">paharaṁtē</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">paḍipaharaṁ ṇa</lem><rdg wit="#J">paḍiapaharaṇa</rdg><rdg source="#N">paḍiapaharaṇaṁ</rdg><rdg source="#Bh">paḍipaharaṇa</rdg></app> <app type="substantive"><lem wit="#J" source="#N">muṇaï</lem><rdg source="#Bh">muṇa</rdg><rdg source="#BhD">muṇā</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">vivaīsu</lem><rdg wit="#J" source="#N #Bh">karēsu</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">ṇa samatthaṁ</lem><rdg source="#N">ṇāsasamatthaṁ</rdg><rdg source="#Bh">ṇa sāmatthaṁ</rdg><rdg wit="#J">ṇa samamaṁttha</rdg></app> || <app><lem source="#Bh #N3">87</lem><rdg wit="#J" source="#N2">86</rdg></app> ||<note type="chaya"><lg><l>viśvasta ēva gr̥hāṇa vairi-janō vēga-nibiḍaṁ khaḍgam |</l><l>praharantaṁ pratiprahāraṁ na jānāti vipatsu na samartham ||</l></lg></note></l>
+	  </lg>
+	</div>
+
+	<div type="block" xml:id="b87-1-88">
+          <p xml:id="ADa.87-1" n="87.1">
+	    <s><hi rend="bold">sahottī</hi> jahā ||<note type="chaya"><p><s>sahōktiryathā ||</s></p></note></s>
+	  </p>
+          <lg n="88" xml:id="ADa.88" met="gāthā">
+	    <l><app><lem wit="#J" source="#N">ṇiddāi</lem><rdg source="#Bh">ṇiddāē</rdg></app> <app><lem wit="#J" source="#Bh">samā</lem><rdg source="#N2">samāṁ</rdg><rdg source="#N3">samaṁ</rdg></app> lajjā sarīra-<pb n="9a"/><lb n="1"/><app><lem resp="#ed">sōhāi</lem><rdg source="#N" type="conj">sōbhāi</rdg><rdg source="#Bh">sōhāē</rdg><rdg wit="#J" source="#N">sontāi</rdg></app> saha gaā kittī |</l>
+	    <l><app><lem wit="#J" source="#Bh">samaaṁ</lem><rdg source="#N">samaē</rdg></app> <app type="substantive"><lem source="#Bh">taha</lem><rdg wit="#J" source="#N2">tuha</rdg><rdg source="#N3">tuhaṁ</rdg></app> aṇu <app><lem wit="#J" source="#N #Bh">raaṇī</lem><rdg source="#BhD">ra</rdg></app> tīē <app><lem source="#N #Bh">vaḍḍhaṁti</lem><rdg wit="#J">vaṭṭanti</rdg></app> <app><lem source="#N #Bh">ṇīsāsā</lem><rdg wit="#J">ṇīsā<space type="binding-hole"/>sa</rdg></app> || <app><lem source="#Bh #N3">88</lem><rdg wit="#J" source="#N2">87</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>nidrayā samā lajjā śarīra-śōbhayā saha gatā kīrtiḥ |</l><l>samaṁ tathānu rajaṇī tasyā vardhantē niḥśvāsāḥ ||</l></lg></note></l>
+	  </lg>
+	</div>
+      </div>
+
+      <div type="section" n="apahnuti">
+      	<head type="toc" xml:id="denial"><supplied resp="#ed">avaṇhuī pēmāisaō a</supplied><label type="roman">avaṇhuī pēmāisaō a</label></head>
+	<div type="block" xml:id="b89">
+          <lg n="89" xml:id="ADa.89" met="gāthā">
+	    <l><app type="substantive"><lem resp="#ed" type="conj">uvamāi jattha</lem><rdg wit="#J">uvaamāittha</rdg><rdg source="#Bh">uvamā jattha</rdg><rdg source="#N2">uamā ittha</rdg><rdg source="#N3">uamā jattha</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">kīraï ṇiṇhavaṇaṁ</lem><rdg wit="#J">ṇiṇhaviaṇaaḍā</rdg><rdg source="#N">ṇiṇhavia ṇiaḍā</rdg><rdg source="#Bh">ṇiṇhavaï thaḍā</rdg></app> sā avaṇhuī hōi |</l>
+	    <l><app type="substantive"><lem resp="#ed" type="conj">pīīē aïsaēṇaṁ</lem><rdg wit="#J" source="#N">pīīaīsaēṇaṁ</rdg><rdg source="#Bh">pīīē a aïsaēṇaṁ</rdg></app> <app type="orthographic"><lem source="#Bh #N">pēmāisaō</lem><rdg wit="#J">pēmaāisaü</rdg></app> bhaṇēavvō || <app><lem source="#Bh #N3">89</lem><rdg wit="#J" source="#N2">88</rdg></app> ||<note type="chaya"><lg><l>upamayā yatra krīyatē nihnavanaṁ sāpahnutirbhavati |</l><l>prītyātiśayēna prēmātiśayō bhaṇitavyaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block -->
+	<div type="block" xml:id="b89-1-90">
+          <p xml:id="ADa.89-1" n="89.1">
+	    <s><hi rend="bold">a<lb n="2"/>vaṇhuī</hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>apahnutiryathā ||</s></p></note></s>
+	  </p>
+          <lg n="90" xml:id="ADa.90" met="gāthā">
+	    <l>ṇa hu ucca-<app><lem source="#Bh">viḍava</lem><rdg wit="#J" source="#N">viḍaa</rdg></app>-saṁṭhia-pahiṭṭha-<app><lem wit="#J" source="#N #Bh">kalaaṁṭhi</lem><rdg source="#BhD">kalaaṁḍhi</rdg></app>-kala-rava-ppasa<space type="binding-hole"/>rō |</l>
+	    <l>suvvaï vaṇa-<app type="substantive"><lem wit="#J" source="#Bh">vilasira</lem><rdg source="#N">vilasia</rdg></app>-<app><lem source="#Bh">puppha</lem><rdg wit="#J" source="#N">phuppha</rdg></app>-cāva-mahurō ravō ēsō || <app><lem source="#Bh #N3">90</lem><rdg wit="#J" source="#N2">89</rdg></app> ||<note type="chaya"><lg><l>na khalu ucca-viṭapa-saṁsthita-prahr̥ṣṭa-kalakaṇṭhi-kala-rava-prasarō |</l><l>śrūyatē vana-vilāsi-puṣpa-cāpa-madhurō rava ēṣaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b90-1-91">
+          <p xml:id="ADa.90-1" n="90.1">
+	    <s><hi rend="bold"><app type="orthographic"><lem source="#N #Bh">pēmāisaō</lem><rdg wit="#J">pēmāisaü</rdg></app></hi> jahā ||<note type="chaya"><p><s>prēmātiśayō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="91" xml:id="ADa.91" met="gāthā">
+	    <l>sahasā tuammi diṭṭhē jō <app type="orthographic"><lem source="#N #Bh">jāō</lem><rdg wit="#J">jā<lb n="3"/>u</rdg></app> <app><lem wit="#J" source="#Bh #N3">tīa</lem><rdg source="#N2">tīē</rdg></app> <app type="orthographic"><lem source="#N #Bh">paharisāisaō</lem><rdg wit="#J">paharisāisaü</rdg></app> |</l>
+	    <l>sō jaï puṇō vi hōsaï <app type="orthographic"><lem wit="#J" source="#Bh">suṁdara</lem><rdg source="#N">sundara</rdg></app> tua <app><lem source="#Bh">daṁsaṇē</lem><rdg wit="#J" source="#N">daṁsaṇu</rdg></app><g type="filler" subtype="marginal"/><space type="binding-hole"/> ccēa || <app><lem source="#Bh #N3">91</lem><rdg wit="#J" source="#N2">90</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>sahasā tvayi dr̥ṣṭē yō jātastasyāḥ praharṣātiśayaḥ |</l><l>sa yadi punarapi bhaviṣyati sundara tava darśana ēva ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+      </div><!-- section !-->
+
+
+      <div type="section" n="udatta">
+	<head type="toc" xml:id="lofty"><supplied resp="#ed">udattaṁ pariattaṁ ca</supplied><label type="roman">udattaṁ pariattaṁ ca</label></head>
+	<div type="block" xml:id="b92">
+          <lg n="92" xml:id="ADa.92" met="gāthā">
+	    <l><app><lem wit="#J" source="#N2 #Bh">riddhī</lem><rdg source="#BhD #N3">riddhi</rdg></app>-mahāṇubhāva<app type="orthographic"><lem source="#Bh">ttaṇēhi</lem><rdg source="#N" wit="#J">ttaṇēhiṁ</rdg></app> duvihō vi jāaï udattō |</l>
+	    <l>sō <app><lem source="#N" wit="#J">pariattō</lem><rdg source="#Bh">pariuttō</rdg></app> gheppaï jattha <app type="substantive"><lem source="#N #Bh">visiṭṭhaṁ</lem><rdg wit="#J">visaṭhaṁ</rdg></app> ṇiaṁ dāuṁ<lb n="4"/> || <app><lem source="#Bh #N3">92</lem><rdg source="#N2" wit="#J">91</rdg></app> ||<note type="chaya"><lg><l>r̥ddhi-mahānubhāvatvābhyāṁ dvividhō jāyatē udāttaḥ |</l><l>saḥ parivr̥ttō gr̥hyatē yatra viśiṣṭaṁ nijaṁ dātvā ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b92-1-93">
+          <p n="92.1" xml:id="ADa.92-1">
+	    <s><hi rend="bold">riddhī-<app><lem source="#N">udattō</lem><rdg source="#Bh">udāttō</rdg><rdg wit="#J">uddattō</rdg></app></hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>r̥ddhyudāttō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="93" xml:id="ADa.93" met="gāthā">
+	    <l>tuha ṇarasēhara <app><lem resp="#ed" type="conj">viphuria</lem><rdg source="#Bh #N" wit="#J">vipphuria</rdg></app>-raaṇa-<app type="substantive"><lem source="#N #Bh" type="conj">kiraṇa</lem><rdg wit="#J">kari<add place="below">ṇa</add></rdg></app>-ṇi<space type="binding-hole"/>ara-ṇāsia-tamāiṁ |</l>
+	    <l>bhiccāṇa vi dīva-sihā-<app type="orthographic"><lem source="#Bh">maïlāi</lem><rdg source="#N" wit="#J">maïlāiṁ</rdg></app> ṇa <app type="orthographic"><lem source="#N2 #Bh">hōṁti</lem><rdg wit="#J" source="#N3">honti</rdg></app> bhavaṇāiṁ || <app><lem source="#Bh #N3">93</lem><rdg wit="#J" source="#N2">92</rdg></app> ||<note type="chaya"><lg><l>tava naraśēkhara visphurita-ratna-kiraṇa-nikara-nāśita-tamāṁsi |</l><l>bhr̥tyānāmapi dīpa-śikhā-malināni na bhavanti bhavanāni ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b93-1-94">
+          <p n="93.1" xml:id="ADa.93-1">
+	    <s><hi rend="bold"><app><lem resp="#ed" type="conj">mahāṇubhāva-jaṇi</lem><rdg source="#Bh">mahāṇubhāvattajāi</rdg><rdg source="#N" wit="#J">mahāṇubhāvajāi</rdg></app>udattō</hi> jahā ||<note type="chaya"><p><s>mahānubhāva-janitōdāttō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="94" xml:id="ADa.94" met="gāthā">
+	    <l><pb n="9b"/><lb n="1"/>vellahala-<app type="substantive"><lem source="#N #Bh" type="conj">ramaṇi</lem><rdg wit="#J">ramaṇa</rdg></app>-<app type="orthographic"><lem source="#N #Bh" wit="#J">tha<add place="above">ṇa</add>hara</lem></app>-paḍipellia-viaḍa-vaccha-pīḍhā vi |</l>
+	    <l>ṇa calaṁti<g type="filler" subtype="marginal"/><space type="binding-hole"/> mahāsattā <app><lem wit="#J" source="#N #Bh">maaṇassa</lem><rdg source="#BhD">maūṇassa</rdg></app> <app><lem source="#N #Bh" wit="#J" type="pc">sirē</lem><rdg wit="#J" type="ac">siri</rdg></app> paaṁ <app type="substantive"><lem wit="#J" source="#N">kāuṁ</lem><rdg source="#Bh">dāuṁ</rdg></app> || <app><lem source="#Bh #N3">94</lem><rdg source="#N2" wit="#J">93</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>kōmala-ramaṇī-stana-bhara-paripīḍita-vikaṭa-vakṣaḥ-pīṭhā api |</l><l>na calanti mahā-sattvā madanasya śarasi padaṁ kr̥tvā ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b94-1-95">
+          <p n="94.1" xml:id="ADa.94-1">
+	    <s><hi rend="bold">pariattō</hi> jahā ||<note type="chaya"><p><s>parivr̥ttō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="95" xml:id="ADa.95" met="gāthā">
+	    <l>sasi-muhi muha-paṁkaa-<app type="orthographic"><lem source="#Bh">kaṁti</lem><rdg source="#N" wit="#J">kanti</rdg></app>-<app><lem source="#N" wit="#J">pasara</lem><rdg source="#Bh">ppasara</rdg></app>-<app type="substantive"><lem resp="#ed" type="conj">karaṇa-kkamē</lem><rdg wit="#J">karaṇaka<lb n="2"/>mmaṁ</rdg><rdg source="#N">karaṇakkama</rdg><rdg source="#Bh">kiraṇakkaṁ?</rdg></app> vilāsēṇa |</l>
+	    <l>diṭṭhiṁ dāūṇa <app type="substantive"><lem wit="#J">taē</lem><rdg source="#N #Bh">taō</rdg></app> <app><lem source="#N">gahiāi</lem><rdg wit="#J">gahiāiṁ</rdg><rdg source="#Bh">gahiaï</rdg><rdg source="#BhD">gahiaïṁ</rdg></app> juāṇa hiaāiṁ || <app><lem source="#Bh #N3">95</lem><rdg source="#N2" wit="#J">9<space type="binding-hole"/>4</rdg></app> ||<note type="chaya"><lg><l>śaśi-mukhi mukha-paṅkaja-kānti-prasara-karaṇa-kramē vilāsēna |</l><l>dr̥ṣṭiṁ dattvā tvayā gr̥hītāni yūnāṁ hr̥dayāni ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="uttara">
+	<head type="toc" xml:id="supreme"><supplied resp="#ed">uttarō</supplied><label type="roman">uttarō</label></head>
+	<div type="block" xml:id="b96">
+          <lg n="96" xml:id="ADa.96" met="gāthā">
+	    <l>davva-<app><lem source="#N #Bh">kiriā</lem><rdg wit="#J">kiria</rdg></app>-guṇāṇaṁ pahāṇaā <app><lem wit="#J" type="pc" source="#N #Bh">jēsu</lem><rdg wit="#J" type="ac">jisu</rdg></app> kīraï kaīhiṁ |</l>
+	    <l><app><lem wit="#J" type="pc" source="#N #Bh">davvuttara</lem><rdg wit="#J" type="ac">ddavvuttara</rdg></app>-kiriuttara-guṇuttarā <app><lem wit="#J" type="pc" source="#N #Bh">tē</lem><rdg wit="#J" type="ac">lē</rdg></app> alaṁkārā || <app><lem source="#Bh #N3">96</lem><rdg wit="#J" source="#N2">95</rdg></app> <supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>dravya-kriyā-guṇānāṁ pradhānatā yēṣu kriyatē kavibhiḥ |</l><l>dravyōttara-kriyōttara-guṇōttarāstē ’laṅkārāḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b96-1-97">
+          <p n="96.1" xml:id="ADa.96-1">
+	    <s><lb n="3"/><hi rend="bold">davvuttarō</hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J"><add place="above">|</add>|</rdg></app><note type="chaya"><p><s>dravyōttarō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="97" xml:id="ADa.97" met="gāthā">
+	    <l>vara-kari-turaṁga-maṁdira-<app type="substantive"><lem wit="#J">āṇāaṇa</lem><rdg source="#N #Bh">āṇāara</rdg></app>-<app><lem wit="#J">sivaa</lem><rdg source="#N #Bh">sēvaa</rdg></app>-kaṇaa-<app type="orthographic"><lem wit="#J" source="#N">ra<g type="filler" subtype="marginal"/><space type="binding-hole"/>aṇāiṁ</lem><rdg source="#Bh">raaṇāi</rdg></app> |</l>
+	    <l><app type="orthographic"><lem source="#N #Bh">ciṁtia</lem><rdg wit="#J">cintia</rdg></app>-mettāiṁ <app><lem source="#N #Bh" wit="#J" type="pc">cia</lem><rdg wit="#J" type="ac">ccia</rdg></app> <app type="orthographic"><lem source="#Bh #N3">havaṁti</lem><rdg source="#N2" wit="#J">havanti</rdg></app> dēvē <app type="orthographic"><lem wit="#J" source="#N">pasaṇṇammi</lem><rdg source="#Bh">pasaṇṇaṁmi</rdg></app> || <app><lem source="#Bh #N3">97</lem><rdg source="#N2" wit="#J">96</rdg></app><app type="orthographic"><lem source="#N #Bh"> ||</lem><rdg wit="#J"> |</rdg></app><note type="chaya"><lg><l>vara-kari-turaṅga-mandirājñājana-sēvaka-kanaka-ratnāni |</l><l>cintita-mātrāṇyēva bhavanti daivē prasannē ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b97-1-98">
+          <p n="97.1" xml:id="ADa.97-1">
+	    <s><hi rend="bold"><app type="orthographic"><lem wit="#J" source="#N">kiriuttarō</lem><rdg source="#Bh">kiriyuttarō</rdg></app></hi> jahā ||<note type="chaya"><p><s>kriyōttarō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="98" xml:id="ADa.98" met="gāthā">
+	    <l>mā ruaü <app><lem source="#N #Bh">mā kisāaü</lem><rdg wit="#J">mā kisāaü mā<lb n="4"/> kisāaü</rdg><rdg source="#BhD">mā kīsāu</rdg></app> mā <app type="substantive"><lem source="#Bh">jhijjaü</lem><rdg wit="#J">jhjhijjaü</rdg><rdg source="#N">khijjaü</rdg></app> mā vihiṁ <app><lem source="#N #Bh">uālahaü</lem><rdg wit="#J">uālahiu</rdg><rdg source="#BhD">ulāhaü</rdg></app> |</l>
+	    <l>jā ṇikkiva tuha <app type="orthographic"><lem source="#N #Bh">bahu</lem><rdg wit="#J">vahu</rdg></app>-<space type="binding-hole"/>vallahassa varaī <app type="substantive"><lem wit="#J" type="pc" source="#Bh">piḍē</lem><rdg wit="#J" type="ac">paḍi</rdg><rdg source="#N">paḍē</rdg><rdg source="#BhD">piḍa</rdg></app> paḍiā || <app><lem source="#Bh #N3">98</lem><rdg source="#N2" wit="#J">97</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>mā rōdīnmā kr̥śāyatāṁ mā khidyatāṁ mā vidhimupālabdha |</l><l>yā niṣkr̥pa tava bahu-vallabhasya varākyadhīnatāyāṁ patitā ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+
+	<div type="block" xml:id="b98-1-99">
+          <p n="98.1" xml:id="ADa.98-1">
+	    <s><hi rend="bold">guṇuttarō</hi> jahā ||<note type="chaya"><p><s>guṇōttarō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="99" xml:id="ADa.99" met="gāthā">
+	    <l>sasi-<app type="substantive"><lem source="#N #Bh">somma</lem><rdg wit="#J">sōma</rdg></app> sarala sajjaṇa <app type="substantive"><lem wit="#J">saccavaaṁ</lem><rdg source="#N #Bh">saccavaa</rdg></app> suhaa <app><lem source="#N2 #Bh">sucaria</lem><rdg wit="#J" source="#N3">suvaria</rdg></app> <app type="substantive"><lem source="#N #Bh">sa<pb n="10a"/>lajja</lem><rdg wit="#J" type="ac">sū<pb n="10a"/><lb n="1"/>lajjā</rdg><rdg wit="#J" type="pc">sū<pb n="10a"/><lb n="1"/>lajja</rdg></app> |</l>
+	    <l>diṭṭhō si jahiṁ <app type="substantive"><lem wit="#J" source="#N">rūaṁ</lem><rdg source="#Bh">tuaṁ</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">tattha saaṁ kaha ṇu hu ṇariṁda</lem><rdg wit="#J" source="#Bh">tettāi kaha ṇu ṇa ṇariṁdā</rdg><rdg source="#N">tē tāi kahaṁ ṇu ṇa ṇariṁda</rdg></app> || <app><lem source="#Bh #N3">99</lem><rdg source="#N2" wit="#J">98</rdg></app> ||<note type="chaya"><lg><l>śaśi-saumya sarala sajjana satyavadan subhaga sucarita salajja |</l><l>dr̥ṣṭō ’si yatra rūpaṁ tatra sakaṁ (svayaṁ) kathaṁ nu khalu narēndra ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="slesa">
+	<head type="toc" xml:id="embrace"><supplied resp="#ed">silēsō</supplied><label type="roman">silesō</label></head>
+	<div type="block" xml:id="b100">
+          <lg n="100" xml:id="ADa.100" met="gāthā">
+	    <l><app type="substantive"><lem resp="#ed" type="conj">uvamāṇē</lem><rdg source="#N">uvamāē</rdg><rdg wit="#J">uamāē</rdg><rdg source="#Bh">uamāṇaṁ</rdg></app> <space type="binding-hole"/> <app><lem source="#N2">uvamēaṁ</lem><rdg source="#Bh" wit="#J">uamēaṁ</rdg><rdg source="#N3">uvamēēṁ</rdg></app> <app type="substantive"><lem resp="#ed">rūvijjaï</lem><rdg wit="#J" source="#N">rūijjaï</rdg><rdg source="#Bh">raïjjaï</rdg></app> <app type="substantive"><lem wit="#J" source="#N">jēṇa</lem><rdg source="#Bh">tēṇa</rdg></app> sō <app><lem source="#Bh">silēsō</lem><rdg wit="#J" source="#N">silēsa</rdg></app> tti |</l>
+	    <l>sō uṇa sahotti<app><lem resp="#ed">uvamā</lem><rdg wit="#J" source="#N #Bh">uamā</rdg></app><app><lem wit="#J" type="pc" source="#N #Bh">hēūhiṁtō</lem><rdg wit="#J" type="ac">hēuhiṁtō</rdg></app> muṇēavvō || <app><lem source="#Bh #N3">100</lem><rdg wit="#J" source="#N2">99</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>upamāṇōpamēyaṁ rūpyatē yēna sa ślēṣa iti |</l><l>sa punaḥ sahōktyupamā-hētubhyō jñātavyaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b100-1-101">
+          <p n="100.1" xml:id="ADa.100-1">
+	    <s><hi rend="bold">sahotti-<app><lem source="#Bh #N">silēsō</lem><rdg wit="#J">si<g type="filler" subtype="marginal"/><lb n="2"/>lē<add place="above">sō</add></rdg></app></hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>sahōkti-ślēṣō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="101" xml:id="ADa.101" met="gāthā">
+	    <l>pīṇā ghaṇā <app type="substantive"><lem wit="#J" source="#N #Bh">a dūraṁ</lem><rdg source="#Ji">sudūraṁ</rdg></app> <app type="orthographic"><lem wit="#J" source="#N #Bh">samuṇṇaā</lem><rdg source="#Ji">samuṇṇayā</rdg></app> <app type="substantive"><lem wit="#J" source="#N #Bh">ṇaha</lem><rdg source="#Ji">maha</rdg></app><app type="substantive"><lem source="#Bh">vivattia</lem><rdg source="#N" wit="#J">viattia</rdg><rdg source="#Ji">viyaṁbhia</rdg></app><app><rdgGrp type="orthographic"><lem wit="#J" source="#N">cchāā</lem><rdg source="#Ji">cchāyā</rdg></rdgGrp><rdg source="#Bh">chāā</rdg></app> |</l>
+	    <l>mēhā <g type="filler" subtype="marginal"/><space type="binding-hole"/><app type="substantive"><rdgGrp type="orthographic"><lem resp="#ed">thaṇā a</lem><rdg source="#Ji">thaṇā ya</rdg></rdgGrp><rdg source="#Bh">thaṇaā vi</rdg><rdg wit="#J">thaṇaāiṁ</rdg><rdg source="#N">ghaṇaāiṁ</rdg></app> <app type="substantive"><lem wit="#J" source="#N #Bh">tuha</lem><rdg source="#Ji">sē</rdg></app> <app type="substantive"><rdgGrp type="orthographic"><lem source="#Bh">ṇiṭṭhavaṁti</lem><rdg wit="#J">niṭṭhavanti</rdg></rdgGrp><rdg source="#N2">ṇiddhavatti</rdg><rdg source="#N3">ṇiṭṭhavatti</rdg><rdg source="#Ji">nivvaviṁti</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">taṇhāuraṁ lōaṁ</lem><rdg wit="#J">| taṇhāurō lōu</rdg><rdg source="#N #Bh">taṇhāurō lōō</rdg><rdg source="#Ji">taṇhāuraṁ hiyayaṁ</rdg></app> || <app><lem source="#Bh #N3">101</lem><rdg wit="#J" source="#N2">100</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>pīnā ghanāśca dūraṁ samunnatā nabhō-vivartita-cchāyāḥ (nakha°) |</l><l>mēghāḥ stanē tava niṣṭhāpayanti (niṣṭhāpayataḥ) tr̥ṣṇāturaṁ lōkaṁ ||</l></lg></note><note type="reference" xml:lang="eng">Quoted in <title xml:lang="pra-Latn">Gāhārayaṇakōsō</title> v. 294 (= <hi rend="bold">Ji</hi>).</note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b101-1-102">
+          <p n="101.1" xml:id="ADa.101-1">
+	    <s><hi rend="bold">uvamā-silēsō</hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>upamā-ślēṣō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="102" xml:id="ADa.102" met="gāthā">
+	    <l>dūrāhiṁ cia ṇajjaï <app type="substantive"><lem source="#Bh" wit="#J">ḍhakkā</lem><rdg source="#N">rakkhā</rdg></app>-<app><lem resp="#ed" type="conj">saddēṇa</lem><rdg wit="#J" source="#Bh #N">saddassa</rdg><rdg source="#N2" type="conj">saddasaṁ</rdg></app> sū<lb n="3"/>iaṁ gamaṇaṁ |</l>
+	    <l>lahuia-mahihara-<app type="substantive"><lem type="conj">sattāṇa matta</lem><rdg wit="#J" source="#N #Bh">sattāṇumatta</rdg><note xml:lang="eng">The conjecture is due to Csaba Dezső.</note></app>-<app><lem wit="#J" source="#N">hatthīṇa</lem><rdg source="#Bh">hatthiṇa</rdg></app> va <app><lem wit="#J" source="#N2 #Bh">pahūṇa</lem><rdg source="#N3">pahūṇaṁ</rdg></app> || <app><lem source="#Bh #N3">102</lem><rdg wit="#J" source="#N2">101</rdg></app> ||<note type="chaya"><lg><l>dūrādēva jñāyatē ḍhakkā-śabdasya sūcitaṁ gamanam |</l><l>laghūkr̥ta-mahīdhara-sattvānāṁ matta-hastīnāmiva prabhūnām ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b102-1-103">
+          <p n="102.1" xml:id="ADa.102-1">
+	    <s><space type="binding-hole"/><hi rend="bold"><app><lem wit="#J" source="#N2 #Bh">hēu</lem><rdg source="#N3">hētu</rdg></app>-silēsō</hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>hētu-ślēṣō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="103" xml:id="ADa.103" met="gāthā">
+	    <l><app type="substantive"><lem source="#N #Bh">hēlā</lem><rdg wit="#J">hilā</rdg></app>-<app type="substantive"><lem resp="#ed" type="conj">visaria</lem><rdg wit="#J" source="#N #Bh">visavia</rdg></app>-<app type="substantive"><lem resp="#ed" type="conj">ṇaaṇattaṇēṇa</lem><rdg wit="#J" source="#N #Bh">maaṇaggaṇēṇa</rdg></app> sama-<app type="substantive"><lem resp="#ed" type="conj">pecchiaṇṇa-jaṇaāē</lem><rdg wit="#J" source="#N">pecchaāiajaṇassa</rdg><rdg source="#Bh">pecchiāi a jaṇassa</rdg></app> |</l>
+	    <l>alia-<app><lem source="#N #Bh">parammuhaāē</lem><rdg wit="#J">paraṁmuhaāē</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">hē bhadda</lem><rdg source="#N #Bh">bhadda</rdg><rdg wit="#J">bhada</rdg></app> ṇa<lb n="4"/>aṇa<app type="substantive"><lem source="#Bh">pahē</lem><rdg wit="#J">pāhō</rdg><rdg source="#N">ppahō</rdg></app> taṁsi || <app><lem source="#Bh #N3">103</lem><rdg wit="#J" source="#N2">102</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>vēga-visr̥ta-nayanatvēna (hēlā°) sama-prēkṣitānya-janatayā (śrama°) |</l><l>ali-parāṅmukhatayā (alīka°) ca hē bhadra nayana-pathē tvamasi ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="vyapadesastuti">
+	<head type="toc" xml:id="pretextualpraise"><supplied resp="#ed">vavaēsathuī</supplied><label type="roman">vavaēsathuī</label></head>
+	<div type="block" xml:id="b104">
+	  <lg n="104" xml:id="ADa.104" met="gāthā">
+	    <l><app><lem source="#N #Bh" type="conj">accubbhaḍa</lem><rdg wit="#J">acubhaṁḍa</rdg></app>-guṇa-saṁthui-<app><lem source="#N #Bh">vavaēsa</lem><rdg wit="#J">vaccasēsa</rdg></app>-vasēṇa savi<space type="binding-hole"/>saā jattha |</l>
+	    <l>kīraï <app><rdgGrp type="orthographic"><lem source="#N" type="conj">ṇiṁdāi</lem><rdg source="#Bh">niṁdāi</rdg></rdgGrp><rdg wit="#J">ṇiddāi</rdg></app> <app type="substantive"><lem source="#Bh">thuī</lem><rdg wit="#J">tthia</rdg><rdg source="#N">tthiā</rdg></app> sā vavaēsa-<app><lem source="#N #Bh">tthuī ṇāmaṁ</lem><rdg wit="#J">tthuiṇāmaṁ</rdg></app> || <app><lem source="#Bh #N3">104</lem><rdg wit="#J" source="#N2">103</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>atyudbhaṭa-guṇa-saṁstuti-vyapadēśa-vaśēna saviṣayā yatra |</l><l>kriyatē nindāyāḥ stutiḥ sā vyapadēśastutirnāma ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b104-1-105">
+          <p n="104.1" xml:id="ADa.104-1">
+	    <s><hi rend="bold">vavaēsa<app><lem wit="#J" source="#Bh">thuī</lem><rdg source="#N">tthuī</rdg></app></hi> jahā ||<note type="chaya"><p><s>vyapadēśastutiryathā ||</s></p></note></s>
+	  </p>
+          <lg n="105" xml:id="ADa.105" met="gāthā">
+	    <l>akulīṇē <app type="substantive"><lem source="#N #Bh" type="conj">paaï</lem><rdg wit="#J">paata</rdg></app><app type="substantive"><lem source="#N #Bh">jaḍē</lem><rdg wit="#J">juḍē</rdg></app> a<pb n="10b"/><lb n="1"/>kajjavaṁkē <app type="substantive"><lem resp="#ed" type="conj">jiē</lem><rdg source="#N #Bh" wit="#J">jīē</rdg><note xml:lang="eng">Bhayani translates <foreign xml:lang="pra-Latn">jiē</foreign>.</note></app> <app type="orthographic"><lem wit="#J" source="#N">sasaṁkammi</lem><rdg source="#Bh">sasaṁkaṁmi</rdg></app> ||</l>
+	    <l>tujjha jasō ṇarasēhara <app type="substantive"><lem resp="#ed" type="conj">kijjaï suaṇēhi ṇiṁdāi</lem><rdg wit="#J" source="#N #Bh">kijja suaṇā<space type="binding-hole"/>viaṇāmāi</rdg></app> || <app><lem source="#Bh #N3">105</lem><rdg wit="#J" source="#N2">104</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>akulīnē prakr̥ti-jaḍē ’kārya-vakrē jitē śaśāṅkē |</l><l>yuṣmākaṁ yaśō naraśēkhara kriyatē sujanairnindayā ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="samayogita">
+	<head type="toc" xml:id="balance"><supplied resp="#ed">samajōiā</supplied><label type="roman">samajōiā</label></head>
+	<div type="block" xml:id="b106">
+          <lg n="106" xml:id="ADa.106" met="gāthā">
+	    <l>guṇa-sarisattaṇa-taṇhāi <app type="substantive"><lem source="#N #Bh">jattha</lem><rdg wit="#J">javva</rdg></app> hīṇassa <app type="substantive"><lem resp="#ed" type="conj">guruarēṇa</lem><rdg wit="#J" source="#N #Bh">guruaēṇa</rdg><rdg source="#BhD">guruaṇa</rdg></app> <app><lem source="#N #Bh">samaṁ |</lem><rdg wit="#J">samaṁ hōi |</rdg></app></l>
+	    <l><app type="substantive"><lem source="#N #Bh">hōi sama-kāla</lem><rdg wit="#J">sama-kāla</rdg><rdg resp="#ed" type="conj">sama-kaj</rdg></app>-kiriā-<app type="substantive"><lem resp="#ed" type="conj">jōō</lem><rdg wit="#J" source="#N #Bh">jā sā</rdg></app> <lb n="2"/>samajōiā <app><lem resp="#ed">sā hu</lem><rdg wit="#J" source="#N #Bh">sāhu</rdg></app> || <app><lem source="#Bh #N3">106</lem><rdg wit="#J" source="#N2">105</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>guṇa-sadr̥śatva-taṣṇayā yatra hīnasya gurutarēṇa samam |</l><l>bhavati sama-kāla-kriyā-yōgaḥ samayōgitā sā khalu ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b106-1-107">
+          <p n="106.1" xml:id="ADa.106-1">
+	    <s><hi rend="bold"><app type="substantive"><lem resp="#ed" type="conj">samajōiā</lem><rdg wit="#J" source="#N">samajōiaṁ</rdg><rdg source="#Bh">samayōgitā</rdg></app></hi> jahā ||<note type="chaya"><p><s>samayōgitaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="107" xml:id="ADa.107" met="gāthā">
+	    <l><app type="substantive"><lem wit="#J" source="#N">saaṇassa</lem><rdg source="#Bh">maaṇassa</rdg></app> paraṁ rajjaṁ<g type="filler" subtype="marginal"/><space type="binding-hole"/> kīraï raï-tarala-<app><lem wit="#J" type="pc" source="#N #Bh">taruṇi</lem><rdg wit="#J" type="ac">taraṇi</rdg></app>-ṇivahassa |</l>
+	    <l>sama-āla-calia-maṇi-<app type="orthographic"><lem wit="#J #Bh">valaa</lem><rdg source="#N">valaya</rdg></app>-mēhalā-ṇēura-ravēṇa || <app><lem source="#Bh #N3">107</lem><rdg wit="#J" source="#N2">106</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>svajanasya paraṁ rājyaṁ kriyatē rati-tarala-taruṇi-nivahasya |</l><l>sama-kāla-calita-maṇi-valaya-mēkhalā-nūpura-ravēṇa ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="aprastutaprasanga">
+	<head type="toc" xml:id="outofcontext"><supplied resp="#ed">appatthuappasaṁgō aṇumāṇaṁ ca</supplied><label type="roman">appatthuappasaṅgō aṇumāṇaṁ ca</label></head>
+	<div type="block" xml:id="b108">
+          <lg n="108" xml:id="ADa.108" met="gāthā">
+	    <l>appatthua<g type="filler" subtype="marginal"/><lb n="3"/>ppasaṁgō ahiāra-vimukka-vatthuṇō bha<add place="below">ṇa</add>ṇaṁ |</l>
+	    <l>aṇumāṇaṁ liṁgēṇaṁ liṁ<g type="filler" subtype="marginal"/><space type="binding-hole"/>gī <app><lem wit="#J" source="#N #Bh">sāhijjaē</lem><rdg source="#BhD">sahijjaï</rdg></app> jattha || <app><lem source="#Bh #N3">108</lem><rdg wit="#J">107</rdg><rdg source="#N2">107–108</rdg></app><supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>aprastutaprasaṅgō ’dhikāra-vimukta-vastunō bhaṇanam |</l><l>anumānaṁ liṅgēna liṅgī sādhyatē yatra ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b108-1-109">
+          <p n="108.1" xml:id="ADa.108-1">
+	    <s><hi rend="bold">appatthua<app><lem wit="#J" type="pc" source="#N #Bh">ppasaṁgō</lem><rdg wit="#J" type="ac">pasaṁgō</rdg></app></hi> <app><lem source="#N #Bh">jahā</lem><rdg wit="#J">sahā</rdg></app> ||<note type="chaya"><p><s>aprastutaprasaṅgō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="109" xml:id="ADa.109" met="gāthā">
+	    <l>sāsu<app><lem resp="#ed">kkōvēṇa</lem><rdg wit="#J" source="#N #Bh">kkōēṇa</rdg></app> <app type="substantive"><lem wit="#J" type="pc">gaā<add place="below">ē</add> uaha</lem><rdg source="#N">gaā uahaṁ</rdg><rdg source="#Bh" wit="#J" type="ac">gaā uaha</rdg></app> <app type="orthographic"><lem wit="#J" source="#N2 #Bh">vahuāi</lem><rdg source="#N3">bahuāi</rdg></app> suṇṇa-dēvaülaṁ |</l>
+	    <l>pattō<lb n="4"/> dullaha-laṁbhō vi aṇṇa-<app type="orthographic"><lem source="#N #Bh">kajjāgaō</lem><rdg wit="#J">kajjāgaü</rdg></app> jārō || <app><lem wit="#J" source="#Bh #N3">109</lem><rdg source="#N2">108–109</rdg></app><app type="orthographic"><lem source="#N #Bh"> ||</lem><rdg wit="#J"> |</rdg></app><note type="chaya"><lg><l>śvaśrū-kōpēna gatayā paśyata vadhukayā śūnya-dēvakulam |</l><l>prāptō durlabha-lābhō ’pyanya-kāryāgatō jāraḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b109-1-110">
+          <p n="109.1" xml:id="ADa.109-1">
+	    <s><hi rend="bold">aṇumāṇaṁ</hi> jahā ||<note type="chaya"><p><s>anumānaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="110" xml:id="ADa.110" met="gāthā">
+	    <l>ṇū<space type="binding-hole"/>ṇaṁ tīa vi <app type="orthographic"><lem source="#Bh">sūaṁti</lem><rdg wit="#J" source="#N">sūanti</rdg></app> tēṇa saha <app><lem wit="#J" source="#N #Bh">vilasiaṁ</lem><rdg source="#BhD">vilāsiaṁ</rdg></app> <app type="substantive"><lem source="#Bh">haāsēṇa</lem><rdg wit="#J" source="#N">vaāsēṇa</rdg></app> |</l>
+	    <l><app><lem source="#N" wit="#J">ṇahavaa</lem><rdg source="#Bh">nahapaa</rdg></app>-pallava-<app type="substantive"><lem resp="#ed" type="conj">vilaïa</lem><rdgGrp type="orthographic"><rdg source="#Bh">laggāi</rdg><rdg source="#N" type="conj">laggāiṁ</rdg></rdgGrp><rdg wit="#J">llagā</rdg></app>-<app type="orthographic"><lem resp="#ed">saaṇijja-dalāi</lem><rdg source="#Bh">saaṇijja-dalāim̐</rdg><rdg source="#BhD">saaṇijja-dalāī</rdg><rdg source="#N" wit="#J">saaṇijjadalāiṁ</rdg></app> <app type="orthographic"><lem wit="#J" source="#N">aṁgāiṁ</lem><rdg source="#Bh">aṁgāi</rdg></app> || 110 ||<note type="chaya"><lg><l>nūnaṁ tasyā api sūcayanti tēna saha vilasitaṁ hatāśēna |</l><l>nakha-pada-pallava-vilagita-śayanīya-dalānyaṅgāni ||</l></lg></note></l>		
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="adarsa">
+	<head type="toc" xml:id="mirror"><supplied resp="#ed">āarisō</supplied><label type="roman">āarisō</label></head>
+	<div type="block" xml:id="b111">
+          <lg n="111" xml:id="ADa.111" met="gāthā">
+	    <l>ā<g type="filler" subtype="marginal"/><pb n="11a"/><lb n="1"/>arisammi <app type="substantive"><lem resp="#ed">vva jahiṁ</lem><rdg wit="#J">vajjasiṁ</rdg><rdg source="#N #Bh">va jāsiṁ</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">uccaraṇāṇaṁtara</lem><rdg wit="#J">ucchararōṇāṇantara</rdg><rdg source="#N">vitthararōyaṇāṇaṁ tu a</rdg><rdg source="#Bh">ucchararōṇaṇabhara</rdg></app>-<app><lem resp="#ed">pphuḍa</lem><rdg source="#N #Bh">phuḍa</rdg><rdg wit="#J">puḍa</rdg></app>-<app type="orthographic"><lem wit="#J" source="#Bh">cchāā</lem><rdg source="#N">cchāyā</rdg></app> |</l>
+	    <l><app type="orthographic"><lem source="#N #Bh">dīsaṁti</lem><rdg wit="#J">dīsanti</rdg></app> <app type="substantive"><lem resp="#ed" type="ed">paatthā</lem><rdg wit="#J" source="#N #Bh">paavvā</rdg></app> hi<space type="binding-hole"/>aa-<app type="substantive"><lem wit="#J" source="#N #BhD">hāriṇō</lem><rdg source="#Bh">hāriṇī</rdg></app> sō hu āarisō || 111<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>ādarśa iva yatrōccaraṇānantara-sphuṭa-cchāyāḥ |</l><l>dr̥śyantē padārthā hr̥daya-hāriṇaḥ sa khalvādarśaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b111-1-112">
+          <p n="111.1" xml:id="ADa.111-1">
+	    <s><hi rend="bold"><app><lem wit="#J" source="#N2 #Bh">āarisō</lem><rdg source="#N3">āārēsō</rdg></app></hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>ādarśō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="112" xml:id="ADa.112" met="gāthā">
+	    <l>kēli-<app type="substantive"><lem resp="#ed" type="conj">virāmō</lem><rdg wit="#J" source="#N #Bh">parāmō</rdg></app>sara<app type="substantive"><lem source="#N">māṇa</lem><rdg source="#Bh">maṇṇē</rdg><rdg wit="#J">maṇē</rdg></app>-<app><lem resp="#ed" type="conj">tujjha</lem><rdg source="#Bh">tuha</rdg><rdg source="#N" wit="#J">tua</rdg></app>-<app><lem source="#N">phaṁsūsavaṁ</lem><rdg wit="#J">phaṁsusavaṁ</rdg><rdg source="#Bh">phaṁsūavaṁ</rdg></app> <app><lem source="#Bh">apāvaṁtā</lem><rdg source="#N" wit="#J">apāantā</rdg></app> |</l>
+	    <l>hatthā<lb n="2"/> sē ṇaha-kiraṇa-<app><lem wit="#J" source="#Bh #N3">cchalēṇa</lem><rdg source="#N2">cchālēṇa</rdg></app> <app type="substantive"><lem wit="#J" source="#N2 #Bh">dhārāhi va</lem><rdg source="#N3">dharāhi va</rdg></app> <app type="substantive"><lem resp="#ed">ruaṁti</lem><rdgGrp type="orthographic"><rdg source="#Bh">ruvaṁti</rdg><rdg wit="#J">ruvanti</rdg></rdgGrp><rdg source="#N">tuvanti</rdg></app> || 112<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>kēli-virāmāvasaramānau tava sparśōtsavamaprāpnuvatau |</l><l>hastau tasyā nakha-kiraṇa-cchalēna dhārābhiriva ruditaḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+
+      <div type="section" n="utprekṣā">
+	<head type="toc" xml:id="seeingas"><supplied resp="#ed">uppekkhā</supplied><label type="roman">uppekkhā</label></head>
+	<div type="block" xml:id="b113">
+          <lg n="113" xml:id="ADa.113" met="gāthā">
+	    <l><app type="substantive"><lem wit="#J" source="#Bh">thēvō</lem><rdg source="#N">thōvō</rdg></app>vamāi sahiā <space type="binding-hole"/><app type="substantive"><lem source="#Bh" type="conj">asaṁta</lem><rdg source="#N" wit="#J">saṁta</rdg></app>-<app type="substantive"><lem resp="#ed" type="conj">kiriā</lem><rdg wit="#J" source="#N">kiraṇā</rdg><rdg source="#Bh">kāraṇā</rdg><rdg source="#BhD">kāraṇa</rdg></app>-guṇāṇujōēṇa |</l>
+	    <l><app><lem source="#N #Bh" type="conj">avivakkhia</lem><rdg wit="#J" source="#N">avivikkhia</rdg></app>-<app type="substantive"><lem resp="#ed" type="conj">sāmaṇṇā</lem><rdg source="#N3">sāmaṇṇē</rdg><rdg wit="#J" source="#N2">sāmassē</rdg><rdg source="#Bh">sāmatthā</rdg><rdg source="#N2" type="conj">sāmatthē</rdg></app> <app type="orthographic"><lem source="#Bh #N3" wit="#J">uppekkhā</lem><rdg source="#N2">oppekkhā</rdg></app> hōi sāisaā || 113 ||<note type="chaya"><lg><l>stōkōpamayā sahitāsatkriyāguṇānuyōgēna |</l><l>avivakṣita-sāmānyōtprēkṣā bhavati sātiśayā ||</l></lg></note></l>
+	  </lg>
+	</div>
+	<div type="block" xml:id="b113-1-114">
+          <p n="113.1" xml:id="ADa.113-1">
+	    <s><hi rend="bold"><app><lem wit="#J" source="#Bh">uppekkhā</lem><rdg source="#N">oppekkhā</rdg></app></hi> jahā ||<note type="chaya"><p><s>utprēkṣā yathā ||</s></p></note></s>
+	  </p>
+          <lg n="114" xml:id="ADa.114" met="gāthā">
+	    <l>dīsaï <lb n="3"/>pūria-saṁkhō vva malaa-māru<add place="below">a</add>-ṇarēṁda-saṁcalaṇē |</l>
+	    <l>dara-dalia-malliā-ma<g type="filler" subtype="marginal"/><space type="binding-hole"/>üla-lagga-muha-guṁjirō bhamarō || 114<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>dr̥śyatē pūrita-śaṅkha iva malaya-māruta-narēndra-saṁcalanē |</l><l>īṣaddalita-mallikā-mukula-lagna-mukha-guñjanaśīlō bhramaraḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="samsrsti">
+	<head type="toc" xml:id="mixture"><supplied resp="#ed">saṁsiṭṭhī āsīsā a</supplied><label type="roman">saṁsiṭṭī āsīsā a</label></head>
+        <div type="block" xml:id="b115">
+          <lg n="115" xml:id="ADa.115" met="gāthā">
+	    <l><app type="orthographic"><lem source="#Bh">vivihēhi</lem><rdg source="#N" wit="#J">vivihēhiṁ</rdg></app> <app type="orthographic"><lem source="#Bh">alaṁkārēhi</lem><rdg source="#N" wit="#J">alaṁkārēhiṁ</rdg></app> ekka-<app type="orthographic"><lem source="#Bh">miliēhi</lem><rdg source="#N" wit="#J">miliēhiṁ</rdg></app> hōi <app><lem wit="#J" source="#N3">saṁsiṭṭhī</lem><rdg source="#N2">saṁsiddhī</rdg><rdg source="#Bh">saṁsiṭṭhi</rdg></app> |</l>
+	    <l>āsīsālaṁ<lb n="4"/>kāraṁ āsivvāaṁ <app type="substantive"><lem wit="#J" source="#N">cia</lem><rdg source="#Bh">ca</rdg></app> <app type="orthographic"><lem source="#N #Bh">bhaṇaṁti</lem><rdg wit="#J">bhaṇanti</rdg></app> || 115<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>vividhairalaṅkārairēka-militairbhavati saṁsr̥ṣṭiḥ |</l><l>āśīralaṅkāramāśīrvādamēva bhaṇanti ||</l></lg></note></l>
+	  </lg>
+        </div><!-- block !-->
+	<div type="block" xml:id="b115-1-116">
+          <p n="115.1" xml:id="ADa.115-1">
+	    <s><hi rend="bold"><app><lem wit="#J">saṁsiṭṭhī</lem><rdg source="#N2">saṁsiddhō</rdg><rdg source="#Bh">saṁsiṭṭhi</rdg><rdg source="#N3">saṁsiḍhḍhī</rdg></app></hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>saṁsr̥ṣṭiryathā ||</s></p></note></s>
+	  </p>
+          <lg n="116" xml:id="ADa.116" met="gāthā">
+	    <l>tujjha muhaṁ <app type="substantive"><lem source="#Bh">sasi sasi</lem><rdg wit="#J" source="#N">sasi</rdg></app><space type="binding-hole"/>-muhi <app type="substantive"><lem source="#Bh">taha tujjhaṁba-ṇava</lem><rdg wit="#J" source="#N">tuha muhaṁ vaṇaa</rdg></app>-<app type="substantive"><lem source="#Bh">pallavā</lem><rdg source="#N2">pallava(pā)karī</rdg><rdg source="#N3">pallava-kara</rdg><rdg wit="#J">pallavapā</rdg></app> calaṇā |</l>
+	    <l>thaṇaā <app type="substantive"><lem source="#Bh">tuha</lem><rdg wit="#J" source="#N">suha</rdg></app> jala-<app><lem source="#Bh">kalasa vva</lem><rdg wit="#J">kalasaṁ va</rdg><rdg source="#N">kalasō vva</rdg></app> suṁdarā <app type="substantive"><lem source="#N #Bh">kaṁ ṇa</lem><rdg wit="#J">kaṁ si</rdg><rdg source="#N">kaṁ ti</rdg></app> <app type="orthographic"><lem source="#N #Bh">mōhaṁti</lem><rdg wit="#J">mōhanti</rdg></app> || 116<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>tava mukhaṁ śaśī śaśimukhaṁ tathā tavāmra-nava-pallavāścalanāḥ |</l><l>stanē tava jala-kalaśāviva sundari kaṁ na mōhayataḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b116-1-117">
+	  <p n="116.1" xml:id="ADa.116-1">
+	    <s><hi rend="bold"><app><lem source="#N #Bh">āsīsā<pb n="11b"/></lem><rdg wit="#J">āsīsāja<pb n="11b"/><lb n="1"/>ssa</rdg></app></hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>āśīryathā ||</s></p></note></s>
+	  </p>
+          <lg n="117" xml:id="ADa.117" met="gāthā">
+	    <l><app type="substantive"><lem resp="#ed" type="conj">āsī-sotthia-vaaṇāi</lem><rdg wit="#J" source="#N">āsīsaṁtā tassa i</rdg><rdg source="#Bh">āsīsā saṁtattassa vi</rdg></app> saala-<app type="orthographic"><lem source="#Bh">kalusāi</lem><rdg wit="#J" source="#N">kalusāiṁ</rdg></app> tumha <app type="orthographic"><lem source="#N #Bh">ṇāsaṁtu</lem><rdg wit="#J">ṇāsantu</rdg></app> |</l>
+	    <l>dia-<space type="binding-hole"/>guru-<app><lem resp="#ed" type="conj">tavassi</lem><rdg source="#N #Bh" wit="#J">tavasi</rdg></app>-<app><lem resp="#ed" type="conj">kuarī</lem><rdg wit="#J" type="pc">kuārī</rdg><rdg source="#Bh #N3">kuāriṁ</rdg><rdg source="#N2">kuāraṁ</rdg><rdg wit="#J" type="ac">kuāri</rdg></app>-<app type="substantive"><lem wit="#J" source="#N">saïaṇa</lem><rdg source="#Bh">siaaṇa</rdg></app>-<app type="orthographic"><lem wit="#J" source="#Bh">suaṇēhi</lem><rdg source="#N">suaṇēhiṁ</rdg></app> <app><lem source="#N" wit="#J">diṇṇāiṁ</lem><rdg source="#Bh">diṇṇā u</rdg></app> || 117<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>āśīḥ-svastika-vacanāni sakala-kaluṣāṇi vō nāśayantu |</l><l>dvija-guru-tapasvi-kumārī-satījana-sujanairdattāni ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="upamārūpakanidarśana">
+	<head type="toc" xml:id="comparisonidentification"><supplied resp="#ed">uvamārūvaaṁ ṇiarisaṇaṁ ca</supplied><label type="roman">uvamārūvaaṁ ṇiarisaṇaṁ ca</label></head>
+	<div type="block" xml:id="b118">
+          <lg n="118" xml:id="ADa.118" met="gāthā">
+	    <l>uvamārūvaamēaṁ <app><lem wit="#J" source="#N #Bh">viraïjjaï</lem><rdg source="#BhD">vijjaï</rdg></app> jattha <app type="orthographic"><lem source="#Bh #N3">rūvaē</lem><rdg source="#N2">rūyaē</rdg><rdg wit="#J">rūaē</rdg></app> uvamā |<g type="filler" subtype="marginal"/></l>
+	    <l><lb n="2"/><app><lem source="#Bh">ṇiarisaṇaṁ</lem><rdg source="#N" wit="#J">ṇiarisaṇā</rdg></app> hu <app><lem source="Bh" wit="#J">visiṭṭhaṁ</lem><rdg source="#N">visiṭṭhā</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">jaṁ dāviamujuvamā-rahiaṁ</lem><rdg wit="#J">caṁdāciaüjaüvamarahiāu</rdg><rdg source="#Bh" cert="low">caṁdāviajaōvamārahiā</rdg><rdg source="#N2">caṁdācia uvabhārahiāō</rdg><rdg source="#BhD" cert="low">caṁḍāviajaōvamārahiā</rdg><rdg source="#N3">candā cia uvamārahiāō</rdg></app> || 118 ||<note type="chaya"><lg><l>upamārūpakamētadviracyatē yatra rūpaka upamā |</l><l>nidarśanā khalu viśiṣṭaṁ yaddarśitamr̥jūpamā-rahitam |</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b118-1-119">
+	  <p xml:id="ADa.118-1" n="118.1">
+	    <s><hi rend="bold">uva<space type="binding-hole"/>mā-rūvaaṁ</hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>upamārūpakaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="119" xml:id="ADa.119" met="gāthā">
+	    <l>saṁpēsia-ṇaaṇa-sarā rasaṇā-rava-tarala-milia-<app><lem wit="#J" source="#Bh #N3">ghara</lem><rdg source="#N2">dhara</rdg></app>-<app><lem wit="#J" source="#N">haṁsā</lem><rdg source="#Bh">haṁsa</rdg></app> |</l>
+	    <l>khalia-juāṇā <app><lem wit="#J" source="#N"><add place="below">pa</add>saraï</lem><rdg source="#Bh">ṇisaraï</rdg></app> <app><rdgGrp type="orthographic"><lem resp="#ed">vammaha</lem><rdg wit="#J">vaṁma<g type="filler" subtype="marginal"/><lb n="3"/>ha</rdg></rdgGrp><rdg source="#N #Bh">mammaha</rdg><rdg source="#BhD">mammaï</rdg></app>-dhāḍi vva <app><lem wit="#J" source="#N #Bh">dhavalacchī</lem><rdg source="#BhD">dhavalacchi</rdg></app> || 119<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>saṁprēṣita-nayana-śarā raśanā-rava-tarala-milita-gr̥ha-haṁsā |</l><l>skhalita-yuvānā prasarati manmathākrāntiriva dhavalākṣī ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b119-1-120">
+          <p n="119.1" xml:id="ADa.119-1">
+	    <s><hi rend="bold">ṇiarisaṇaṁ</hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>nidarśanaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="120" xml:id="ADa.120" met="gāthā">
+	    <l><app type="orthographic"><lem source="#Bh">dāvaṁti</lem><rdg wit="#J" source="#N">dāvanti</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">jalaharā eṇhi</lem><rdg wit="#J" source="#N #Bh">jalaharā</rdg></app> sa<space type="binding-hole"/>ala-daṁsaṇa-vahaṁ samārūḍhā |</l>
+	    <l>khaṇa-<app type="orthographic"><lem source="#Bh">vihaḍaṁta</lem><rdg source="#N" wit="#J">vihaḍanta</rdg></app>-<app type="substantive"><lem source="#Bh">khaṇa</lem><rdg source="#N" wit="#J">ghaṇa</rdg></app>-<app type="substantive"><lem resp="#ed" type="conj">samuṇṇaā</lem><rdg source="#Bh">samuṇṇaï</rdg><rdg wit="#J">samuṇṇaī</rdg><rdg source="#N">samullaī</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">uaha</lem><rdg source="#Bh">dharaā</rdg><rdg wit="#J" source="#N">rahaa</rdg></app> kāla-<app><rdgGrp type="orthographic"><lem source="#Bh" wit="#J">kīlāu</lem><rdg source="#N2">kīlāō</rdg></rdgGrp><rdg source="#N3">kīḍāō</rdg></app> || 120<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>darśayanti jaladharā idānīṁ sakala-darśana-pathaṁ samārūḍhāḥ |</l><l>kṣaṇa-vighaṭamāna-kṣaṇa-samunnatāḥ paśyata kāla-krīḍāḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="utpreksavayava">
+	<head type="toc" xml:id="seeingascomponent"><supplied resp="#ed">uppekkhāvaavō</supplied><label type="roman">uppekkhāvaavō</label></head>
+	<div type="block" xml:id="b121">
+          <lg n="121" xml:id="ADa.121" met="gāthā">
+	    <l>hōi silēsa-<app><lem source="#N #Bh">chalēṇaṁ</lem><rdg wit="#J">cchalē<g type="filler" subtype="marginal"/><lb n="4"/>ṇaṁ</rdg></app> <app type="substantive"><lem source="#N #Bh" type="conj">majjaṁtī</lem><rdg wit="#J">majjantō</rdg><rdg source="#N">majjaṁtā</rdg></app> <app><rdgGrp type="orthographic"><lem resp="#ed">rūvaēṇa</lem><rdg wit="#J" source="#N #Bh">rūaēṇa</rdg></rdgGrp><rdg source="#BhD">rūaēṇa</rdg></app> a-<app><lem wit="#J" source="#N">phuḍēṇa</lem><rdg source="#Bh">phuḍēṇaṁ</rdg></app> |</l>
+	    <l>uppekkhā <app><lem wit="#J">ēsa</lem><rdg source="#Bh">ēsō</rdg><rdg source="#N">ēsā</rdg></app> <app><lem wit="#J" source="#N">suā</lem><rdg source="#Bh">suō</rdg></app> <app><lem source="#N #Bh">uppekkhā</lem><rdg wit="#J">upekkhā</rdg></app>vaa<space type="binding-hole"/>va<app><lem source="#N" wit="#J">ṇāmā</lem><rdg source="#Bh">ṇāmō</rdg></app> hu || 121<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>bhavati ślēṣa-cchalēna majjantī rūpakēṇāsphuṭēna |</l><l>utprēkṣaiṣā śrutōtprēkṣāvayavanāmā khalu ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b121-1-122">
+          <p n="121.1" xml:id="ADa.121-1">
+	    <s><hi rend="bold">uppekkhāvaavō</hi> jahā ||<note type="chaya"><p><s>utprēkṣāvayavō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="122" xml:id="ADa.122" met="gāthā">
+	    <l>sama-viasaṇa-<app><lem wit="#J" source="#N2 #Bh">saṁpuṇṇaṁ</lem><rdg source="#N3">saṁpuṇṇa</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">vaṇaṁ su</lem><rdg source="#N" wit="#J">vaṇēṇa</rdg><rdg source="#Bh">vaṇaṁ nu</rdg></app>kusumāṇa <app><lem wit="#J" source="#Bh">raaṇi</lem><rdg source="#N">raāṇi</rdg></app>-<app><rdgGrp type="orthographic"><lem resp="#ed">viramammi</lem><rdg source="#Bh #N3">viramaṁmi</rdg></rdgGrp><rdg source="#N2" wit="#J">viraaṁsi</rdg></app> |</l>
+	    <l><app type="substantive"><lem source="#N #Bh"><pb n="12a"/>ujjōvaï</lem><rdg wit="#J">a<pb n="12a"/><lb n="1"/>rujjōvaï</rdg></app> haa-<app><lem source="#ed">caṁdaṁ</lem><rdg source="#Bh">caṁdō</rdg><rdg source="#N" wit="#J">caṁdu</rdg><rdg source="#BhD">caṁḍō</rdg></app> <app type="substantive"><lem resp="#ed">jōikkhēṇaṁ</lem><rdg source="#Bh">jōikkhēṇa</rdg><rdg wit="#J">dōikhēṇa</rdg><rdg source="#N">dōikkhēṇa</rdg></app> <app><lem resp="#ed">piva</lem><rdg source="#Bh">va(?)</rdg><rdg source="#N" wit="#J">pa</rdg></app> <app><lem resp="#ed" type="conj">païṭṭhaṁ</lem><rdg wit="#J" source="#N #Bh">païṭṭhō</rdg></app> || 122<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>sama-vikasana-saṁpūrṇaṁ vanaṁ sukusumānāṁ rajanī-viramē |</l><l>udyōtatē hata-candraṁ jyōtiṣkēṇēva praviṣṭam ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="udbheda">
+	<head type="toc" xml:id="revelation"><supplied resp="#ed">ubbhēō</supplied><label type="roman">ubbhēō</label></head>
+	<div type="block" xml:id="b123">
+          <lg n="123" xml:id="ADa.123" met="gāthā">
+	    <l><app><lem source="#Bh #N3">sō</lem><rdg wit="#J" source="#N2">sā</rdg></app> <app><rdgGrp type="orthographic"><lem source="#Bh #N3">ubbhēō</lem><rdg wit="#J">ubhēu</rdg></rdgGrp><rdg source="#N2">ōbhēu</rdg></app> <app type="orthographic">&gt;<lem source="#Bh #N3">vatthūṇa</lem><rdg wit="#J" source="#N2">vaatthū</rdg></app> ja<g type="filler" subtype="marginal"/><space type="binding-hole"/>ttha vatthūhi hōi <app><lem source="#Bh #N3">ubbhēō</lem><rdg source="#N2">ōhēṁū</rdg><rdg wit="#J">uhēu</rdg></app> |</l>
+	    <l><app type="orthographic">&gt;<lem source="#N" wit="#J">abhaṇia</lem><rdg source="#Bh">bhaṇiō</rdg></app><app type="orthographic">&gt;<lem source="#Bh">kiṁpaa</lem><rdg wit="#J">kippia</rdg><rdg source="#N">kiṁppayaa</rdg></app><app><lem source="#Bh">gabbhō</lem><rdg source="#N" wit="#J">ggabhō</rdg></app> <app type="orthographic">&gt;<lem resp="#ed" type="conj">bīō</lem><rdg source="#Bh" type="conj">biiō</rdg><rdg source="#N">pīō</rdg><rdg wit="#J">pīu</rdg></app> <app type="orthographic">&gt;<lem source="#N #Bh" type="conj">taha</lem><rdg wit="#J">taṇa</rdg></app> ṇūṇa-saddēṇa || 123<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>sa udbhēdō vastūnāṁ yatra vastubhirbhavatyudbhēdaḥ |</l><l>abhaṇitakiṁpadagarbhō dvitīyastathā nūnaṁ-śabdēna ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b123-1-124">
+          <p n="123.1" xml:id="ADa.123-1">
+	    <s><hi rend="bold"><app type="substantive"><lem resp="#ed" type="conj">ubbhēō abhaṇia</lem><rdg source="#Bh">ubbhēō</rdg><rdg wit="#J">ubbhiabhaṇiaṁ</rdg><rdg source="#N">ubbhiō bhaṇiō</rdg></app>-kiṁpaa-<app><lem source="#N #Bh">gabbhō</lem><rdg wit="#J">gabhā</rdg></app><lb n="2"/></hi> jahā ||<note type="chaya"><p><s>udbhēda abhaṇitakiṁpadagarbhō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="124" xml:id="ADa.124" met="gāthā">
+	    <l><unclear reason="corrupt"><app><lem wit="#J" source="#N #BhD">ālī</lem><rdg source="#Bh">ālīṁ</rdg></app><app><lem wit="#J">viatthaṇa</lem><rdg source="#Bh">ṇiacchaṇa</rdg><rdg source="#N">viacchaṇaṁ</rdg></app><app><lem wit="#J">sālāṇīaṁ</lem><rdg source="#Bh">salōṇīaṁ</rdg><rdg source="#N">sālaṇīaṁ</rdg></app><app><lem wit="#J">halissa</lem><rdg source="#N #Bh">haliassa</rdg></app>amuṇiarasassa</unclear> |<g type="filler" subtype="marginal"/><space type="binding-hole"/></l>
+<!--
+Unspoken "what?"
+
+ālīvia = ādīptita, set on fire
+
+1   2      3    4     5       6       7
+ālīviatthaṇasalāṇīaṁ hali<a>ssa amuṇiarasassa
+
+ālīṇapioṭṭha nāsaṁ
+
+ālīḍhapiathaṇassa  
+ālīḍhapiatthaṇaassa ṇīa haliassa amuṇi-arasassa
+
+ṇivvāsiaṁ siravīraṁ ucchūṇa-muhaṁ viaḍḍhēṇaṁ
+
+
+1     2      3         4      5       67
+
+ṇivvāsia rasēṇaṁ ucchūṇa-muhaṁ viaḍḍhēṇaṁ
+
+
+When the farmer licked his wife's breast and didn't recognize the taste
+the clever man 
+
+!-->
+	    <l><unclear reason="corrupt">ṇivvāsiasira<app><lem wit="#J" source="#N">vīra</lem><rdg source="#Bh">cīra</rdg></app><app><lem wit="#J">mucchūṇaṁ</lem><rdg source="#Bh">muchuṇṇaṁ</rdg><rdg source="#N">micchūṇaṁ</rdg></app>muhaṁ<app><lem wit="#J" source="#N2">viaṭṭēṇaṁ</lem><rdg source="#Bh #N3">viaḍḍhēṇaṁ</rdg></app></unclear> || 124<supplied resp="#ed"> ||</supplied><note type="chaya"><p><s>[aspaṣṭamēva 123]</s></p></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b124-1-125">
+          <p n="124.1" xml:id="ADa.124-1">
+	    <s><hi rend="bold"><app><lem wit="#J" source="#N">ṇūṇaṁ-saddē</lem><rdg source="#Bh">ṇūṇaṁsaddē ubbhēō</rdg></app></hi> jahā ||<note type="chaya"><p><s>nūnaṁ-śabdē yathā ||</s></p></note></s>
+	  </p>
+          <lg n="125" xml:id="ADa.125" met="gāthā">
+	    <l><app><lem wit="#J" source="#N #Bh">dara</lem><rdg source="#BhD">darē</rdg></app>-ṇiggaaṁ ṇa pecchaï ṇūṇaṁ <app><lem wit="#J" source="#N #Bh">sahaāra</lem><rdg source="#BhD">sahaarā</rdg></app>-<app><lem source="#Bh">maṁjariṁ</lem><rdg wit="#J" source="#N">maṁ<lb n="3"/>jarī</rdg></app> <app type="orthographic">&gt;<lem resp="#ed" type="conj">ajjhā</lem><rdg wit="#J">ajjha</rdg><rdg source="#N #Bh">ajja</rdg></app> |</l>
+	    <l>tēṇa tuha vaccha <app type="orthographic">&gt;<lem resp="#ed">jōēi</lem><rdg source="#N #Bh" wit="#J" type="pc">lōaṇaṁ</rdg><rdg wit="#J" type="ac">lōaṇāṁ</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">ettiaṁ laḍaha</lem><rdg wit="#J">ahiu vaha</rdg><rdg source="#N">ahiō vaha</rdg><rdg source="#N" type="conj">ahiaṁ vahaï</rdg><rdg source="#Bh">ahiu vahu</rdg></app>-muha-aṁdaṁ || 125<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>īṣannirgatāṁ na prēkṣatē nūnaṁ sahakāra-mañjarīmasatī |</l><l>tēna tava vatsa prēkṣata ētāvadramya-mukha-candram ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="valitayamaka">
+	<head type="toc" xml:id="twinning"><supplied resp="#ed">valiaṁ jamaaṁ ca</supplied><label type="roman">valiaṁ jamaaṁ ca</label></head>
+	<div type="block" xml:id="b126">
+          <lg n="126" xml:id="ADa.126" met="gāthā">
+	    <l><app><lem wit="#J" source="#N #Bh">va<space type="binding-hole"/>ra</lem><rdg source="#N" type="conj">varaṁ</rdg></app>-vaaṇa-pālaṇaṁ kiṁ-paēṇa <app><lem wit="#J" source="#N #Bh">sahi</lem><rdg source="#N" type="conj">saha</rdg></app>-<app type="orthographic">&gt;<lem resp="#Bh" type="conj">dēsaṇaṁ</lem><rdg wit="#J" source="#N">risaṇaṁ</rdg></app> <app><lem source="#Bh">khu</lem><rdg wit="#J" source="#N">kha</rdg></app> <app><rdgGrp type="orthographic"><lem resp="#ed" type="conj">valiaṁ ti</lem><rdg wit="#J">valianti</rdg></rdgGrp><rdg source="#N">valaatti</rdg><rdg source="#Bh">valiō tti</rdg></app> |</l>
+	    <l>jamaaṁ sui-sama-<app type="orthographic">&gt;<lem source="#N2 #Bh" type="conj">bhiṇṇattha</lem><rdg wit="#J" source="#N">bhiṇṇaddha</rdg><rdg source="#N3">bhiṇaṇastha</rdg></app>-<app type="orthographic">&gt;<lem source="#Bh">vaṇṇa</lem><rdg source="#N" wit="#J">vaaṇē</rdg></app>-<app type="orthographic">&gt;<lem resp="#ed">puṇaruttaā</lem><rdg wit="#J" source="#N">puṇuruttaā</rdg><rdg source="#Bh">puṇaruttaaṁ</rdg></app> <app><lem wit="#J" source="#N2 #Bh">bhaṇi<lb n="4"/>aṁ</lem><rdg source="#N3">bhaṇia</rdg></app> || 126<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>vara-vacana-pālanaṁ kiṁ-padēna sakhī-dēśanaṁ valitamiti |</l><l>yamakaṁ śruti-sama-bhinnārtha-varṇa-punaruktatā bhaṇitam ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+	<div type="block" xml:id="b126-1-127">
+          <p n="126.1" xml:id="ADa.126-1">
+	    <s><hi rend="bold">valiālaṁkārō</hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>valitālaṅkārō yathā ||</s></p></note></s>
+	  </p>
+          <lg n="127" xml:id="ADa.127" met="gāthā">
+	    <l>kiṁ <app type="substantive"><lem source="#Bh" type="conj">tuha</lem><rdg wit="#J" source="#N2">tu</rdg><rdg source="#N3">nu</rdg></app> <app type="substantive"><rdgGrp type="orthographic"><lem resp="#ed">rūvēṇa</lem><rdg wit="#J" source="#N">rūēṇa</rdg></rdgGrp><rdg source="#Bh">ruassa</rdg></app> halā <app type="substantive"><lem resp="#ed" type="conj">rūvaṁ</lem><rdg wit="#J" source="#N">rūassa</rdg><rdg source="#Bh">ruasu</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">ciṁtāma</lem><rdg wit="#J"><del rend="strikeout">a</del>sa<space type="binding-hole"/>sāma</rdg><rdg source="#N">sasāma</rdg><rdg source="#N" type="conj">sa sāmi</rdg><rdg source="#Bh">tuaṁ sāmi</rdg></app><app type="substantive"><lem wit="#J" source="#N">ṇi vva</lem><rdg source="#Bh">ṇia</rdg></app> <app type="substantive"><lem wit="#J" source="#N #Bh">sattīē</lem><rdg source="#BhD">saṭṭhiē</rdg></app> |</l>
+	    <l><app type="substantive"><lem resp="#ed" type="conj">aṇṇāō</lem><rdg wit="#J" source="#N #Bh">assā</rdg><rdg source="#N" type="conj">assa</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">ujjhiadhaīō</lem><rdg wit="#J">ucchaadhaïu</rdg><rdg source="#Bh">ucchēadhaïu</rdg><rdg source="#N">occhaadhaïō</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">tassa</lem><rdg wit="#J" source="#N #Bh">tassa a</rdg></app> pāēsu <app type="orthographic"><lem source="#N">paḍiāu</lem><rdg wit="#J" source="#Bh">paḍiāu</rdg></app> || 127<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>kiṁ tava rūpēṇa sakhi rūpaṁ cintāmaṇiriva śaktēḥ |</l><l>anyā ujjhita-dhr̥tayastasya pādayōḥ patitāḥ ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b128">
+          <lg n="128" xml:id="ADa.128" met="gāthā">
+	    <l><app><lem source="#N #Bh">āī</lem><rdg wit="#J">āi</rdg></app>-<app><lem source="#N #Bh">majjhaṁta</lem><rdg wit="#J">majjanta</rdg></app>-gaaṁ <app><lem source="#Bh" type="conj">pāabbhāsō</lem><rdg wit="#J" source="#N">pāabhāsō</rdg></app><pb n="12b"/><lb n="1"/> tahāvali-<app type="orthographic"><lem source="#Bh #N3">ṇibaṁdhō</lem><rdg wit="#J">nivaṁdhō</rdg><rdg source="#N2">nibaṁdhō</rdg></app> |</l>
+	    <l><app><rdgGrp type="orthographic"><lem wit="#J" source="#N">ṇīsēsa</lem><rdg source="#Bh">nīsēsa</rdg></rdgGrp><rdg source="#BhD">nīlēsa</rdg></app>-pāa-raïaṁ <app type="substantive"><lem source="#Bh" type="conj">jāaï</lem><rdg wit="#J" source="#N">jāi</rdg></app> jamaaṁ ca <app><lem source="#N #Bh">paṁca-vihaṁ</lem><rdg wit="#J">paṁcaviham</rdg></app> ||<space type="binding-hole"/> 128<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>ādi-madhyānta-gataṁ pādābhyāsastathāvali-nibandhō |</l><l>niḥśēṣa-pāda-racitaṁ jāyatē yamakaṁ ca pañca-vidham ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b128-1-129">
+          <p n="128.1" xml:id="ADa.128-1">
+	    <s><hi rend="bold">pāāi-jamaaṁ</hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>pādādi-yamakaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="129" xml:id="ADa.129" met="gāthā">
+	    <l>mā ṇaṁ māṇaṁ <app type="orthographic"><lem source="#Bh">hārēhi</lem><rdg wit="#J" source="#N">hārēhiṁ</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">ṇiṁda ṇiṁdāruhassa</lem><rdg wit="#J" source="#N2">ṇiṁdadaaṁ addha</rdg><rdg source="#Bh #N3">ṇiddaadaïē aha</rdg></app> sālūrī |</l>
+	    <l>gaaṇā<app type="substantive"><lem resp="#ed" type="conj">gaaṇā</lem><rdg source="#N #Bh" wit="#J">hagēa</rdg><rdg source="#N" type="conj">hagēaṁ</rdg></app><app type="substantive"><lem resp="#ed" type="conj">a-saṇaṁ</lem><rdg wit="#J" source="#N #Bh">sāṇā</rdg></app> sāsā<app type="substantive"><lem resp="#ed" type="conj">sāsāuraṁ</lem><rdg wit="#J">sāsāu<lb n="2"/>rā</rdg><rdg source="#N">sāurā</rdg><rdg source="#Bh">sāurāṁ</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">rasiaṁ</lem><rdg wit="#J" source="#N #Bh">ramiaṁ</rdg></app> || 129 ||<note type="chaya"><lg><l>mainaṁ mānaṁ jīharō ninda nindya-dayitasya śālūrī |</l><l>gaganāgata-nāda-svanaṁ śvāsāśvāsāturaṁ rasitam |</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b129-1-130">
+          <p n="129.1" xml:id="ADa.129-1">
+	    <s><hi rend="bold"><app><rdgGrp type="orthographic"><lem source="#Bh">majjhaṁta</lem><rdg source="#N">majjhanta</rdg></rdgGrp><rdg wit="#J">majjanta</rdg></app>-jamaaṁ</hi> jahā <app type="orthographic"><lem resp="#ed">||</lem><rdg wit="#J">|</rdg></app><note type="chaya"><p><s>madhyānta-yamakaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="130" xml:id="ADa.130" met="galitaka">
+	    <l>jassa <app type="orthographic"><lem source="#Bh">pavaṁgamēhi</lem><rdg wit="#J" source="#N">pavaṁgamēhiṁ</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">kaa</lem><rdg wit="#J" source="#N #Bh">khaa</rdg></app>-samaṁ<space type="binding-hole"/> samaṁ</l>
+	    <l>diṭṭhaṁ <app type="substantive"><lem resp="#ed" type="conj">vimhaēṇa</lem><rdg wit="#J" source="#N2">vamhaēṇa</rdg><rdg source="#Bh #N3">taṇhāiēṇaṁ</rdg></app> <app><lem source="#Bh">ṇacciraṁ</lem><rdg wit="#J" source="#N2">ṇaccaciraṁ</rdg><rdg source="#N3">ṇicciraṁ</rdg></app> ciraṁ |</l>
+	    <l><app type="substantive"><lem resp="#ed">mahi-pariṇāha-</lem><rdg wit="#J">kadaroppaṇacāriaṁ uvaēaṇakaliaṁmahihā</rdg><rdg source="#N2">kadarō ppaṇa cāriaṁ uvapaaṇa kaliaṁ mahihā</rdg><rdg source="#Bh #N3">mahīharā</rdg><note xml:lang="eng"><ptr target="#J"/> anticipates the following verse. <ptr target="#Bh"/> (and <ptr target="#N3"/>) reverses <hi rend="italic">pāda</hi>s c and d, and reads <hi rend="italic">pāda</hi> e as the first <hi rend="italic">pāda</hi> of the next example.</note></app><app type="substantive"><lem resp="#ed">gaaṁ</lem><rdg wit="#J" source="#Bh #N3">ghāa</rdg><rdg source="#N2">dayā a</rdg></app> visaraṁta-aṁtaaṁ</l>
+	    <l>vi<lb n="3"/>mala-<app type="substantive"><rdgGrp><lem resp="#ed">phuraṁta</lem><rdg source="#Bh #N3">pphuraṁta</rdg></rdgGrp><rdg wit="#J" source="#N2">kuraṁta</rdg></app>-<app><lem resp="#ed">raaṇa</lem><rdg wit="#J" source="#N2">raaraaṇa</rdg><rdg source="#Bh">raraaṇa</rdg></app>-<app><lem source="#N #Bh">vijju</lem><rdg wit="#J">viju</rdg></app>jjalaṁ <app><lem resp="#ed">jalaṁ</lem><rdg wit="#J">jalaṁ || 130 ||</rdg></app></l>
+	    <l>sēū-<app type="orthographic"><lem source="#N #Bh">baddha</lem><rdg wit="#J">vaddha</rdg></app>-samuddaṁ <app type="substantive"><lem resp="#ed" type="conj">cala</lem><rdg wit="#J" source="#N #Bh">ta<space type="binding-hole"/>rala</rdg></app>-<app type="substantive"><lem resp="#ed" type="conj">maṇaṁ maṇaṁ</lem><rdg wit="#J" source="#N #Bh">lavammaṇaṁ</rdg></app><supplied resp="#ed"> || 130 ||</supplied><note type="chaya"><lg><l>yasya plavaṁgamaiḥ kr̥taśramaṁ samaṁ</l><l>dr̥ṣṭaṁ vismayēna nartanaśīlaṁ ciram |</l><l>mahīpariṇāhagataṁ visaradantakaṁ</l><l>vimala-sphuradratna-vidyudujjvalaṁ jalam |</l><l>sētu-baddha-samudraṁ calamanaskaṁ manāk ||</l></lg></note></l>
+	  </lg>
+	  <!-- extra: kadarōppaṇacāriaṁ uvaēaṇakaliaṁ !-->
+	</div><!-- block !-->
+	<div type="block" xml:id="b130-1-131">
+          <p n="130.1" xml:id="ADa.130-1">
+	    <s><app><lem source="#Bh"><hi rend="bold">pāabbhāsē jamaaṁ</hi> jahā ||</lem><rdg source="#N"/><rdg wit="#J">pāabhāsējamaaṁjahā||</rdg></app><note type="chaya"><p><s>pādābhyāsē yamakaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="131" xml:id="ADa.131" met="anuṣṭubh">
+	    <l><app type="substantive"><lem resp="#ed"><supplied resp="#ed">kaṁda-laṁghaṇa-vāriaṁ</supplied></lem><rdg wit="#J" source="#N #Bh"/><note xml:lang="eng">Based on <foreign xml:lang="pra-Latn">kadaroppaṇacāriaṁ</foreign>, read intrusively in the previous verse.</note></app><caesura/>
+	       <app type="substantive"><lem resp="#ed" type="conj">kaṁdalaṁ</lem><rdg wit="#J">kaṁdarō</rdg><rdg source="#N #Bh">kaṁdarā</rdg><rdg source="#BhD">darā</rdg></app> ghaṇa-<app><lem wit="#J" source="#N">vāriaṁ</lem><rdg source="#Bh">cāraṁ</rdg></app><supplied resp="#ed"> |</supplied></l>
+	    <l><app type="substantive"><lem resp="#ed"><supplied resp="#ed">uvāsaṇēṇaṁ kaliaṁ</supplied></lem><rdg wit="#J" source="#N #Bh"/><note xml:lang="eng">Based on <foreign xml:lang="pra-Latn">uvaēaṇakaliaṁ</foreign>, read intrusively in the previous verse.</note></app><caesura/>
+	       <app type="substantive"><lem resp="#ed" type="conj">uddhaüṇṇaaṇālaaṁ</lem><rdg wit="#J">odhdhaaṁpaṇaacālaaṁ</rdg><rdg source="#N2">odhvaaṁpaṇaacālaaṁ</rdg><rdg source="#Bh">ovvaṁ paaṇaṇālaaṁ</rdg><rdg source="#N3">ovvaṁ aṁ paṇaa ṇālaaṁ</rdg></app> || 131<supplied resp="#ed"> ||</supplied><note type="chaya"><lg><l>kanda-laṅghana-vāritaṁ kandalaṁ ghana-vāridam |</l><l>upāsanēna kalitamūrdhvōnnatanālakam ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b131-1-132">
+          <p n="131.1" xml:id="ADa.131-1">
+	    <s><hi rend="bold">āvalī-<app><lem source="#Bh">jamaaṁ</lem><rdg wit="#J" source="#N">jama<g type="filler" subtype="marginal"/><lb n="4"/>ō</rdg></app></hi> jahā ||<note type="chaya"><p><s>āvali-yamakaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="132" xml:id="ADa.132" met="gāthā">
+	    <!-- oh! raincloud! you have 
+		 !-->
+	    <!-- haṁbhō! vijjula! pajjaṇṇa! jalaa! jala-nibha.ra! ṇibbha.rēū.ṇa
+		 tumaṁ kaliō !-->
+	    <!-- haṁhō in 931 Weber: address to a friend (halā) !-->
+	    <!-- vijjala = mud !-->
+	    <l><unclear reason="corrupt">haṁbhōraṁvijjalapajalapajala<app><lem wit="#J" source="#N2">ṇibharē</lem><rdg source="#Bh #N3">ṇibbharē</rdg></app><app type="orthographic"><lem source="#Bh #N3">ṇibbharēūṇa</lem><rdg wit="#J">ṇibhbharēōṇa</rdg><rdg source="#N2">ṇibbharēōṇa</rdg></app></unclear> |</l>
+	    <l><unclear reason="corrupt"><app><lem wit="#J" source="#N">sāsā<space type="binding-hole"/>sāmē</lem><rdg source="#Bh">sārāsāmē</rdg></app><app><lem source="#N" wit="#J">sāsāmaṁ</lem><rdg source="#Bh">sāsāmē</rdg></app><app><lem wit="#J">saamōruṁ</lem><rdg source="#Bh">saamottuṁ</rdg><rdg source="#BhD">samaōtuṁ</rdg><rdg source="#N">saamōtuṁ</rdg></app><app><lem wit="#J">kaliuṁ</lem><rdg source="#N #Bh">kaliō</rdg></app></unclear> || 132 ||<note type="chaya"><p><s>[aspaṣṭamēva 132]</s></p></note></l>
+	  </lg>
+	</div><!-- block !-->
+
+	<div type="block" xml:id="b132-1-133">
+          <p n="132.1" xml:id="ADa.132-1">
+	    <s><hi rend="bold">saala-<app type="substantive"><lem source="#Bh">pāa</lem><rdg wit="#J" source="#N2">paa</rdg><rdg source="#N3">pada</rdg></app>-jamaaṁ</hi> jahā ||<note type="chaya"><p><s>sakala-pāda-yamakaṁ yathā ||</s></p></note></s>
+	  </p>
+          <lg n="133" xml:id="ADa.133" met="gāthā">
+	    <l>tuha kajjē <app><lem source="#N #Bh">sāha siā</lem><rdg wit="#J">sāhamiā</rdg></app> kēṇa kaā<pb n="13a"/><lb n="1"/> vaṁdaṇēṇa sāhasiā |</l>
+	    <l><app type="substantive"><lem source="#N2" wit="#J">bhaṇiūṇaṁ</lem><rdg source="#N3">bhaṇiūṇa</rdg><rdg source="#Bh">taṇṇiuṇaṁ</rdg></app> sā hasiā <app type="orthographic"><lem source="#Bh">sahiāhi</lem><rdg source="#N" wit="#J">sahiāhiṁ</rdg></app> <app><lem resp="#ed" type="conj">phuḍaṁ va</lem><rdg wit="#J" source="#N #Bh">phuḍaṁ</rdg></app> sāhasi<space type="binding-hole"/>ā || 133 ||<note type="chaya"><lg><l>tava kāryē kathaya syātkēna kr̥tā vandanēna sāhasitā |</l><l>bhaṇitvā sā hasitā sakhībhiḥ sphuṭamiva sāhasikā ||</l></lg></note></l>
+	  </lg>
+	</div><!-- block !-->
+      </div><!-- section !-->
+
+      <div type="section" n="upasamhara">
+	<head type="toc" xml:id="conclusion"><supplied resp="#ed">uvasaṁhārō</supplied><label type="roman">upasaṁhārō</label></head>
+	<div type="block" xml:id="b134">
+          <lg xml:id="ADa.134" n="134" met="gāthā">
+	    <l><app type="substantive"><lem resp="#ed" type="conj">aṇṇē vi ūha sēsē ṇa</lem><rdg wit="#J" source="#N2">aṁsēvi ūṇaa śēṣāṇa</rdg><rdg source="#Bh">aṇṇē vi ūṇaā sēsā ṇa</rdg><rdg source="#N3">aṁsē viūṇa asēsāṇaṁ</rdg><rdg source="#N1">ajaṁ viūṇa aṁsasāṇa</rdg></app> <app><rdgGrp type="orthographic"><lem source="#N2 #N3 #Bh">hōṁti</lem><rdg wit="#J">honti</rdg></rdgGrp><rdg source="#N1">hō ti</rdg></app> <app type="substantive"><lem resp="#ed" type="conj">sāmagga-atthiṇō</lem><rdg wit="#J" source="#N2">samaggaādhiṇō</rdg><rdg source="#N1">samagga ā dhiṇāṁ</rdg><rdg source="#Bh">samaggādhiṇō</rdg><rdg source="#N3">samagga adhiṇō</rdg></app> kavvē |</l>
+	    <l>tēṇa vi<app type="substantive"><lem resp="#ed" type="conj">attō</lem><rdg source="#Bh #N3">aṇṇō</rdg><rdg wit="#J" source="#N1 #N2">annō</rdg></app> bhāvō <app type="substantive"><lem resp="#ed">ēsa disa</lem><rdg source="#N #Bh" wit="#J">paēsō</rdg></app> <app><lem resp="#ed" type="conj">ccēa</lem><rdg source="#N">cēa</rdg><rdg wit="#J">vēa</rdg><rdg source="#Bh">ēa</rdg></app> <app><lem resp="#ed" type="conj">daṭṭhavvā</lem><rdg wit="#J" source="#N2 #N3 #Bh">daṭṭha<lb n="2"/>vvō</rdg><rdg source="#N1">daṭṭhavō</rdg></app> || 134 ||<note type="chaya"><lg><l>anyānapyūha śēṣānna bhavanti sāmagryādhayō kāvyē |</l><l>tēna vyaktō bhāva ēṣā digēva draṣṭavyā ||</l></lg></note></l>
+	  </lg>
+	  <ab type="trailer">iti alaṁkāra<app><lem source="#BhD #N3">darpaṇaṁ</lem><rdg wit="#J">darppaṇaṁ</rdg><rdg source="#N2 #N3">dappaṇaṁ</rdg><rdg source="#N1">darpaṇa</rdg><rdg source="#Bh">darpanaṁ</rdg></app> <app><lem source="#Bh">samāptaṁ</lem><rdg wit="#J" source="#N1">samattaṁ</rdg><rdg source="#N2 #N3">sammattaṁ</rdg></app> || <g ref="#final"/>|| śubhaṁ bhavatu ||<space type="binding-hole"/>||<g ref="#final"/>||</ab>
+	</div><!-- block !-->
+      </div><!-- section !-->
+    </body>
+  </text>
+</TEI>
